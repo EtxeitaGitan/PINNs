@@ -1,0 +1,14 @@
+Coste y precisión: PINN frente a métodos clásicos (generado por coste_pinn_vs_clasico.py)
+Clásicos medidos en: x86_64, Linux; PINN: tiempos de los logs (RTX 3060 Ti).
+
+Cavidad (directo, Re = 100):
+  diferencias finitas 129x129:   268.2 s (CPU)   max|u-Ghia| 0.0043  max|v-Ghia| 0.0084
+  PINN (fase 4):                 484.1 s (GPU)   max|u-Ghia| 0.0090  max|v-Ghia| 0.0070
+
+Burgers directo (malla 256 x 100):
+  Cole-Hopf (exacta):     17.7 s (CPU)   error 0 por construcción
+  PINN (fase 2):         206.7 s (GPU, mediana de 5)   error L2 mediano 8,9e-4
+
+Burgers inverso (2000 medidas, 1 % de ruido):
+  regresión clásica (fase 3b):  < 1 s, con la malla completa (25 600 puntos): error en nu 55 %, en lambda1 63 %
+  PINN (fase 3):         215.4 s (GPU, mediana de 70 entrenamientos)   error en nu: mediana 0,53 % (10 semillas)

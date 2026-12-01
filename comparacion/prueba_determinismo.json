@@ -1,0 +1,158 @@
+[
+  {
+    "dispositivo": "CPU",
+    "modo": "normal",
+    "semilla": 0,
+    "torch": "2.15.0+cu132",
+    "ejecuciones": [
+      {
+        "repeticion": 1,
+        "error nu %": 1.4148428495600103,
+        "error lambda1 %": 0.03298521041870117,
+        "nu": 0.003228134708479047,
+        "lambda1": 0.999670147895813,
+        "segundos": 217.0
+      },
+      {
+        "repeticion": 2,
+        "error nu %": 1.4148428495600103,
+        "error lambda1 %": 0.03298521041870117,
+        "nu": 0.003228134708479047,
+        "lambda1": 0.999670147895813,
+        "segundos": 224.9
+      }
+    ],
+    "identicas": true,
+    "diferencia_nu_puntos": 0.0
+  },
+  {
+    "dispositivo": "CPU",
+    "modo": "determinista",
+    "semilla": 0,
+    "torch": "2.15.0+cu132",
+    "ejecuciones": [
+      {
+        "repeticion": 1,
+        "error nu %": 1.4148428495600103,
+        "error lambda1 %": 0.03298521041870117,
+        "nu": 0.003228134708479047,
+        "lambda1": 0.999670147895813,
+        "segundos": 221.9
+      },
+      {
+        "repeticion": 2,
+        "error nu %": 1.4148428495600103,
+        "error lambda1 %": 0.03298521041870117,
+        "nu": 0.003228134708479047,
+        "lambda1": 0.999670147895813,
+        "segundos": 212.8
+      }
+    ],
+    "identicas": true,
+    "diferencia_nu_puntos": 0.0
+  },
+  {
+    "dispositivo": "NVIDIA GeForce RTX 3060 Ti",
+    "modo": "normal",
+    "semilla": 0,
+    "torch": "2.11.0+cu128",
+    "ejecuciones": [
+      {
+        "repeticion": 1,
+        "error nu %": 2.8259955725923014,
+        "error lambda1 %": 0.1243293285369873,
+        "nu": 0.0032730530947446823,
+        "lambda1": 0.9987567067146301,
+        "segundos": 132.4
+      },
+      {
+        "repeticion": 2,
+        "error nu %": 1.3447983319246988,
+        "error lambda1 %": 0.04617571830749512,
+        "nu": 0.0032259051222354174,
+        "lambda1": 0.999538242816925,
+        "segundos": 193.8
+      }
+    ],
+    "identicas": false,
+    "diferencia_nu_puntos": 1.4811972406676026
+  },
+  {
+    "dispositivo": "NVIDIA GeForce RTX 3060 Ti",
+    "modo": "determinista",
+    "semilla": 0,
+    "torch": "2.11.0+cu128",
+    "ejecuciones": [
+      {
+        "repeticion": 1,
+        "error nu %": 2.8259955725923014,
+        "error lambda1 %": 0.1243293285369873,
+        "nu": 0.0032730530947446823,
+        "lambda1": 0.9987567067146301,
+        "segundos": 145.7
+      },
+      {
+        "repeticion": 2,
+        "error nu %": 1.3447983319246988,
+        "error lambda1 %": 0.04617571830749512,
+        "nu": 0.0032259051222354174,
+        "lambda1": 0.999538242816925,
+        "segundos": 214.1
+      }
+    ],
+    "identicas": false,
+    "diferencia_nu_puntos": 1.4811972406676026
+  },
+  {
+    "dispositivo": "NVIDIA GeForce RTX 3060 Ti",
+    "modo": "limpiar",
+    "semilla": 0,
+    "torch": "2.11.0+cu128",
+    "ejecuciones": [
+      {
+        "repeticion": 1,
+        "error nu %": 2.8259955725923014,
+        "error lambda1 %": 0.1243293285369873,
+        "nu": 0.0032730530947446823,
+        "lambda1": 0.9987567067146301,
+        "segundos": 135.1
+      },
+      {
+        "repeticion": 2,
+        "error nu %": 1.3447983319246988,
+        "error lambda1 %": 0.04617571830749512,
+        "nu": 0.0032259051222354174,
+        "lambda1": 0.999538242816925,
+        "segundos": 194.0
+      }
+    ],
+    "identicas": false,
+    "diferencia_nu_puntos": 1.4811972406676026
+  },
+  {
+    "dispositivo": "NVIDIA GeForce RTX 3060 Ti",
+    "modo": "calentar",
+    "semilla": 0,
+    "torch": "2.11.0+cu128",
+    "ejecuciones": [
+      {
+        "repeticion": 1,
+        "error nu %": 1.3447983319246988,
+        "error lambda1 %": 0.04617571830749512,
+        "nu": 0.0032259051222354174,
+        "lambda1": 0.999538242816925,
+        "segundos": 199.6
+      },
+      {
+        "repeticion": 2,
+        "error nu %": 1.3447983319246988,
+        "error lambda1 %": 0.04617571830749512,
+        "nu": 0.0032259051222354174,
+        "lambda1": 0.999538242816925,
+        "segundos": 199.2
+      }
+    ],
+    "identicas": true,
+    "diferencia_nu_puntos": 0.0
+  }
+]

@@ -1,0 +1,11 @@
+[Adam] it      0  loss 1.290e+00  pde 1.29e+00  (1s)
+[Adam] it   1000  loss 2.401e-02  pde 2.40e-02  (24s)
+[Adam] it   1999  loss 1.434e-02  pde 1.43e-02  (45s)
+[L-BFGS] it      0  loss 1.595e-02  pde 1.60e-02  (45s)
+[L-BFGS] it   1000  loss 2.706e-04  pde 2.71e-04  (81s)
+[L-BFGS] it   2000  loss 8.520e-05  pde 8.52e-05  (118s)
+[L-BFGS] it   3000  loss 3.876e-05  pde 3.88e-05  (154s)
+[L-BFGS] it   4000  loss 2.187e-05  pde 2.19e-05  (191s)
+[L-BFGS final] it   4776  loss 1.584e-05  pde 1.58e-05  (219s)
+Training time: 218.9s
+Error L2 relativo frente a la solución exacta: 1.36e-03

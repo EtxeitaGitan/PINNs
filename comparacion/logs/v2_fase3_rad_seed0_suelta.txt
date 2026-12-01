@@ -1,0 +1,17 @@
+.venv\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\cuda\CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.194e-02  datos 9.18e-03  pde 2.76e-03  lambda1 0.4626  nu 0.00365  (26s)
+[Adam] it   1999  loss 6.668e-03  datos 4.93e-03  pde 1.74e-03  lambda1 0.6185  nu 0.00409  (52s)
+[L-BFGS] it      0  loss 7.258e-03  datos 4.91e-03  pde 2.35e-03  lambda1 0.6185  nu 0.00409  (52s)
+[L-BFGS] it   1000  loss 1.413e-04  datos 6.41e-05  pde 7.72e-05  lambda1 0.9943  nu 0.00381  (98s)
+[L-BFGS] it   2000  loss 6.952e-05  datos 4.01e-05  pde 2.94e-05  lambda1 0.9973  nu 0.00330  (145s)
+[L-BFGS] it   3000  loss 5.186e-05  datos 3.86e-05  pde 1.32e-05  lambda1 1.0009  nu 0.00333  (192s)
+[L-BFGS] it   4000  loss 4.592e-05  datos 3.78e-05  pde 8.13e-06  lambda1 0.9994  nu 0.00329  (239s)
+[L-BFGS final] it   4464  loss 4.447e-05  datos 3.71e-05  pde 7.39e-06  lambda1 0.9998  nu 0.00326  (261s)
+Training time: 260.5s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99981 (real 1)        -> error 0.02 %
+nu      = 0.003263 (real 0.003183) -> error 2.51 %
+Error L2 relativo de la solución reconstruida: 2.50e-03

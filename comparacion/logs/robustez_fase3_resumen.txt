@@ -1,0 +1,38 @@
+Estudio de robustez de la fase 3 (generado por comparacion/robustez_fase3.py)
+Entorno: {'device': 'NVIDIA GeForce RTX 3060 Ti', 'torch': '2.11.0+cu128', 'adam_iters': 2000, 'lbfgs_iters': 8000, 'n_f': 10000, 'un proceso por ejecución': True}
+
+Error en ν (%) y en λ1 (%) por condición. RIC = rango intercuartílico (percentiles 25–75).
+
+[etapa 1] original ruido 0 %, N = 2000
+    ν : n = 10  mediana  0.513  RIC  0.190 –  0.618  rango  0.008 –  2.576
+    λ1: n = 10  mediana  0.034  RIC  0.022 –  0.053  rango  0.005 –  0.078
+    ν por semilla: s0 2.58, s1 0.0078, s2 0.491, s3 0.535, s4 0.0937, s5 0.0604, s6 0.479, s7 0.721, s8 0.637, s9 0.561
+[etapa 1] original ruido 1 %, N = 2000
+    ν : n = 10  mediana  0.527  RIC  0.158 –  1.273  rango  0.086 –  2.826
+    λ1: n = 10  mediana  0.082  RIC  0.052 –  0.121  rango  0.005 –  0.217
+    ν por semilla: s0 2.83, s1 0.897, s2 0.0863, s3 0.211, s4 0.141, s5 1.93, s6 0.128, s7 0.836, s8 0.218, s9 1.4
+[etapa 1] original ruido 5 %, N = 2000
+    ν : n = 10  mediana  1.153  RIC  0.692 –  4.355  rango  0.081 –  6.575
+    λ1: n = 10  mediana  0.188  RIC  0.088 –  0.519  rango  0.056 –  0.733
+    ν por semilla: s0 1.15, s1 5.27, s2 1.67, s3 0.0808, s4 0.705, s5 6.58, s6 1.15, s7 0.688, s8 0.554, s9 5.25
+[etapa 3] rad      ruido 1 %, N = 2000
+    ν : n = 10  mediana  0.985  RIC  0.206 –  1.375  rango  0.052 –  3.387
+    λ1: n = 10  mediana  0.079  RIC  0.035 –  0.122  rango  0.006 –  0.249
+    ν por semilla: s0 2.51, s1 1.38, s2 0.891, s3 0.052, s4 0.132, s5 3.39, s6 0.428, s7 1.08, s8 0.123, s9 1.35
+[etapa 2] original ruido 1 %, N = 250
+    ν : n = 10  mediana  2.683  RIC  0.780 –  6.526  rango  0.302 – 26.054
+    λ1: n = 10  mediana  0.181  RIC  0.122 –  0.234  rango  0.012 –  0.308
+    ν por semilla: s0 0.362, s1 5.99, s2 0.302, s3 0.742, s4 0.894, s5 26.1, s6 1.73, s7 13.1, s8 3.64, s9 6.71
+[etapa 2] original ruido 1 %, N = 500
+    ν : n = 10  mediana  1.269  RIC  0.588 –  1.759  rango  0.103 –  4.101
+    λ1: n = 10  mediana  0.106  RIC  0.039 –  0.171  rango  0.006 –  0.457
+    ν por semilla: s0 0.732, s1 1.78, s2 0.914, s3 0.54, s4 0.103, s5 4.1, s6 0.528, s7 3.7, s8 1.62, s9 1.68
+[etapa 2] original ruido 1 %, N = 1000
+    ν : n = 10  mediana  0.406  RIC  0.312 –  0.662  rango  0.219 –  2.625
+    λ1: n = 10  mediana  0.057  RIC  0.030 –  0.096  rango  0.004 –  0.198
+    ν por semilla: s0 0.545, s1 0.702, s2 0.745, s3 0.325, s4 0.308, s5 2.63, s6 0.307, s7 0.219, s8 0.326, s9 0.486
+
+RAD frente a original (ruido 1 %, N = 2000), emparejado por semilla (10 semillas):
+    RAD da menos error en ν en 5 de 10 semillas
+    mediana de (RAD − original): +0.117 puntos porcentuales
+    prueba de Wilcoxon de rangos con signo (bilateral): p = 0.322

@@ -1,0 +1,208 @@
+
+===== original/seed0
+.venv\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\cuda\CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (1s)
+[Adam] it   1000  loss 1.088e-02  datos 9.18e-03  pde 1.71e-03  lambda1 0.4626  nu 0.00365  (21s)
+[Adam] it   1999  loss 4.889e-03  datos 3.18e-03  pde 1.71e-03  lambda1 0.7086  nu 0.00468  (41s)
+[L-BFGS] it      0  loss 4.785e-03  datos 3.22e-03  pde 1.57e-03  lambda1 0.7086  nu 0.00468  (41s)
+[L-BFGS] it   1000  loss 1.316e-04  datos 5.97e-05  pde 7.19e-05  lambda1 0.9946  nu 0.00368  (77s)
+[L-BFGS] it   2000  loss 6.331e-05  datos 3.97e-05  pde 2.37e-05  lambda1 1.0006  nu 0.00337  (113s)
+[L-BFGS final] it   2784  loss 4.890e-05  datos 3.81e-05  pde 1.07e-05  lambda1 0.9988  nu 0.00327  (142s)
+Training time: 141.8s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99876 (real 1)        -> error 0.12 %
+nu      = 0.003273 (real 0.003183) -> error 2.83 %
+Error L2 relativo de la solución reconstruida: 3.01e-03
+
+===== original/seed1
+[Adam] it      0  loss 5.610e-01  datos 4.56e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 8.246e-03  datos 6.43e-03  pde 1.82e-03  lambda1 0.5510  nu 0.00386  (20s)
+[Adam] it   1999  loss 2.576e-03  datos 1.74e-03  pde 8.35e-04  lambda1 0.7859  nu 0.00464  (40s)
+[L-BFGS] it      0  loss 2.573e-03  datos 1.74e-03  pde 8.36e-04  lambda1 0.7859  nu 0.00464  (40s)
+[L-BFGS] it   1000  loss 9.161e-05  datos 5.52e-05  pde 3.64e-05  lambda1 0.9964  nu 0.00322  (76s)
+[L-BFGS] it   2000  loss 5.122e-05  datos 4.11e-05  pde 1.02e-05  lambda1 0.9993  nu 0.00325  (113s)
+[L-BFGS] it   3000  loss 4.291e-05  datos 3.86e-05  pde 4.27e-06  lambda1 0.9996  nu 0.00324  (150s)
+[L-BFGS] it   4000  loss 4.051e-05  datos 3.82e-05  pde 2.35e-06  lambda1 0.9999  nu 0.00321  (186s)
+[L-BFGS final] it   4721  loss 3.972e-05  datos 3.81e-05  pde 1.58e-06  lambda1 1.0003  nu 0.00322  (212s)
+Training time: 212.4s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00034 (real 1)        -> error 0.03 %
+nu      = 0.003220 (real 0.003183) -> error 1.15 %
+Error L2 relativo de la solución reconstruida: 1.30e-03
+
+===== original/seed2
+[Adam] it      0  loss 3.385e-01  datos 3.37e-01  pde 1.71e-03  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 7.989e-03  datos 6.53e-03  pde 1.46e-03  lambda1 0.5448  nu 0.00316  (19s)
+[Adam] it   1999  loss 2.776e-03  datos 1.83e-03  pde 9.50e-04  lambda1 0.7820  nu 0.00402  (39s)
+[L-BFGS] it      0  loss 2.773e-03  datos 1.82e-03  pde 9.50e-04  lambda1 0.7820  nu 0.00402  (39s)
+[L-BFGS] it   1000  loss 9.049e-05  datos 4.97e-05  pde 4.08e-05  lambda1 0.9987  nu 0.00336  (75s)
+[L-BFGS] it   2000  loss 5.286e-05  datos 4.09e-05  pde 1.20e-05  lambda1 0.9972  nu 0.00326  (112s)
+[L-BFGS] it   3000  loss 4.469e-05  datos 3.84e-05  pde 6.30e-06  lambda1 0.9979  nu 0.00319  (149s)
+[L-BFGS] it   4000  loss 4.127e-05  datos 3.80e-05  pde 3.30e-06  lambda1 0.9983  nu 0.00318  (185s)
+[L-BFGS final] it   4138  loss 4.103e-05  datos 3.79e-05  pde 3.10e-06  lambda1 0.9980  nu 0.00318  (190s)
+Training time: 189.7s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99798 (real 1)        -> error 0.20 %
+nu      = 0.003177 (real 0.003183) -> error 0.20 %
+Error L2 relativo de la solución reconstruida: 1.28e-03
+
+===== rad/seed0
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 2.652e-02  datos 9.30e-03  pde 1.72e-02  lambda1 0.4639  nu 0.00365  (20s)
+[Adam] it   1999  loss 9.752e-03  datos 8.01e-03  pde 1.74e-03  lambda1 0.5025  nu 0.00391  (39s)
+[L-BFGS] it      0  loss 1.008e-02  datos 8.00e-03  pde 2.08e-03  lambda1 0.5025  nu 0.00391  (39s)
+[L-BFGS] it   1000  loss 1.291e-04  datos 5.54e-05  pde 7.36e-05  lambda1 0.9941  nu 0.00363  (76s)
+[L-BFGS] it   2000  loss 5.679e-05  datos 4.04e-05  pde 1.64e-05  lambda1 0.9992  nu 0.00331  (113s)
+[L-BFGS] it   3000  loss 4.541e-05  datos 3.75e-05  pde 7.91e-06  lambda1 0.9994  nu 0.00326  (150s)
+[L-BFGS] it   4000  loss 4.128e-05  datos 3.65e-05  pde 4.74e-06  lambda1 1.0000  nu 0.00322  (186s)
+[L-BFGS final] it   4715  loss 3.983e-05  datos 3.63e-05  pde 3.56e-06  lambda1 1.0000  nu 0.00318  (212s)
+Training time: 212.2s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00001 (real 1)        -> error 0.00 %
+nu      = 0.003185 (real 0.003183) -> error 0.05 %
+Error L2 relativo de la solución reconstruida: 1.29e-03
+
+===== rad/seed1
+[Adam] it      0  loss 5.610e-01  datos 4.56e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 9.913e-03  datos 6.43e-03  pde 3.49e-03  lambda1 0.5511  nu 0.00386  (20s)
+[Adam] it   1999  loss 6.346e-03  datos 5.01e-03  pde 1.34e-03  lambda1 0.6045  nu 0.00403  (40s)
+[L-BFGS] it      0  loss 6.564e-03  datos 5.00e-03  pde 1.56e-03  lambda1 0.6045  nu 0.00403  (40s)
+[L-BFGS] it   1000  loss 1.331e-04  datos 6.65e-05  pde 6.66e-05  lambda1 0.9898  nu 0.00344  (76s)
+[L-BFGS] it   2000  loss 6.515e-05  datos 4.44e-05  pde 2.07e-05  lambda1 0.9986  nu 0.00325  (113s)
+[L-BFGS] it   3000  loss 5.007e-05  datos 4.08e-05  pde 9.31e-06  lambda1 0.9996  nu 0.00324  (149s)
+[L-BFGS] it   4000  loss 4.420e-05  datos 3.93e-05  pde 4.90e-06  lambda1 0.9997  nu 0.00323  (185s)
+[L-BFGS] it   5000  loss 4.198e-05  datos 3.89e-05  pde 3.12e-06  lambda1 0.9999  nu 0.00321  (221s)
+[L-BFGS final] it   5312  loss 4.165e-05  datos 3.88e-05  pde 2.88e-06  lambda1 1.0001  nu 0.00321  (232s)
+Training time: 232.1s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00013 (real 1)        -> error 0.01 %
+nu      = 0.003213 (real 0.003183) -> error 0.93 %
+Error L2 relativo de la solución reconstruida: 1.92e-03
+
+===== rad/seed2
+[Adam] it      0  loss 3.385e-01  datos 3.37e-01  pde 1.71e-03  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 9.528e-03  datos 6.53e-03  pde 2.99e-03  lambda1 0.5446  nu 0.00317  (20s)
+[Adam] it   1999  loss 5.420e-03  datos 4.20e-03  pde 1.22e-03  lambda1 0.6516  nu 0.00342  (39s)
+[L-BFGS] it      0  loss 5.731e-03  datos 4.19e-03  pde 1.54e-03  lambda1 0.6516  nu 0.00342  (39s)
+[L-BFGS] it   1000  loss 1.257e-04  datos 6.19e-05  pde 6.38e-05  lambda1 0.9935  nu 0.00344  (75s)
+[L-BFGS] it   2000  loss 6.624e-05  datos 4.48e-05  pde 2.15e-05  lambda1 0.9951  nu 0.00322  (113s)
+[L-BFGS] it   3000  loss 5.157e-05  datos 4.02e-05  pde 1.14e-05  lambda1 0.9975  nu 0.00325  (149s)
+[L-BFGS] it   4000  loss 4.552e-05  datos 3.85e-05  pde 6.99e-06  lambda1 0.9980  nu 0.00319  (185s)
+[L-BFGS] it   5000  loss 4.296e-05  datos 3.83e-05  pde 4.65e-06  lambda1 0.9972  nu 0.00320  (222s)
+[L-BFGS final] it   5127  loss 4.274e-05  datos 3.82e-05  pde 4.50e-06  lambda1 0.9975  nu 0.00320  (226s)
+Training time: 226.2s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99754 (real 1)        -> error 0.25 %
+nu      = 0.003197 (real 0.003183) -> error 0.45 %
+Error L2 relativo de la solución reconstruida: 1.62e-03
+
+===== adaptativo/seed0
+[Adam] it      0  loss 1.809e+00  datos 3.80e-01  pde 1.18e-01  w[datos=4.4 pde=1.3]  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 3.110e-02  datos 3.43e-03  pde 7.50e-03  w[datos=6.3 pde=1.2]  lambda1 0.6263  nu 0.00367  (20s)
+[Adam] it   1999  loss 9.072e-03  datos 2.14e-04  pde 3.96e-03  w[datos=21 pde=1.1]  lambda1 0.9337  nu 0.00408  (40s)
+[L-BFGS] it      0  loss 9.062e-03  datos 2.15e-04  pde 3.94e-03  w[datos=21 pde=1.1]  lambda1 0.9337  nu 0.00408  (40s)
+[L-BFGS] it   1000  loss 8.348e-04  datos 3.58e-05  pde 6.72e-05  w[datos=21 pde=1.1]  lambda1 0.9996  nu 0.00320  (76s)
+[L-BFGS] it   2000  loss 7.728e-04  datos 3.54e-05  pde 2.07e-05  w[datos=21 pde=1.1]  lambda1 0.9995  nu 0.00317  (112s)
+[L-BFGS] it   3000  loss 7.623e-04  datos 3.53e-05  pde 1.33e-05  w[datos=21 pde=1.1]  lambda1 0.9994  nu 0.00317  (149s)
+[L-BFGS final] it   3490  loss 7.597e-04  datos 3.53e-05  pde 1.16e-05  w[datos=21 pde=1.1]  lambda1 0.9995  nu 0.00317  (166s)
+Training time: 166.3s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99948 (real 1)        -> error 0.05 %
+nu      = 0.003170 (real 0.003183) -> error 0.40 %
+Error L2 relativo de la solución reconstruida: 1.33e-03
+
+===== adaptativo/seed1
+[Adam] it      0  loss 1.704e+00  datos 4.56e-01  pde 1.05e-01  w[datos=3.4 pde=1.4]  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 2.478e-02  datos 2.62e-03  pde 6.22e-03  w[datos=6.2 pde=1.4]  lambda1 0.6898  nu 0.00469  (20s)
+[Adam] it   1999  loss 5.053e-03  datos 2.45e-04  pde 1.42e-03  w[datos=14 pde=1.2]  lambda1 0.9809  nu 0.00503  (40s)
+[L-BFGS] it      0  loss 5.045e-03  datos 2.45e-04  pde 1.42e-03  w[datos=14 pde=1.2]  lambda1 0.9809  nu 0.00503  (40s)
+[L-BFGS] it   1000  loss 5.794e-04  datos 3.83e-05  pde 4.78e-05  w[datos=14 pde=1.2]  lambda1 0.9997  nu 0.00321  (76s)
+[L-BFGS] it   2000  loss 5.333e-04  datos 3.77e-05  pde 1.58e-05  w[datos=14 pde=1.2]  lambda1 1.0004  nu 0.00322  (113s)
+[L-BFGS] it   3000  loss 5.242e-04  datos 3.76e-05  pde 9.48e-06  w[datos=14 pde=1.2]  lambda1 1.0003  nu 0.00322  (149s)
+[L-BFGS final] it   3211  loss 5.227e-04  datos 3.76e-05  pde 8.32e-06  w[datos=14 pde=1.2]  lambda1 1.0003  nu 0.00321  (157s)
+Training time: 157.1s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00028 (real 1)        -> error 0.03 %
+nu      = 0.003214 (real 0.003183) -> error 0.97 %
+Error L2 relativo de la solución reconstruida: 1.41e-03
+
+===== adaptativo/seed2
+[Adam] it      0  loss 3.867e-01  datos 3.37e-01  pde 1.71e-03  w[datos=1.1 pde=14]  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 2.767e-02  datos 1.56e-02  pde 4.38e-04  w[datos=1.5 pde=8.6]  lambda1 0.3472  nu 0.00371  (20s)
+[Adam] it   1999  loss 6.839e-03  datos 2.45e-03  pde 3.08e-04  w[datos=2.2 pde=4.8]  lambda1 0.7584  nu 0.00487  (40s)
+[L-BFGS] it      0  loss 6.829e-03  datos 2.45e-03  pde 3.08e-04  w[datos=2.2 pde=4.8]  lambda1 0.7584  nu 0.00487  (40s)
+[L-BFGS] it   1000  loss 2.257e-04  datos 4.98e-05  pde 2.44e-05  w[datos=2.2 pde=4.8]  lambda1 0.9934  nu 0.00336  (76s)
+[L-BFGS] it   2000  loss 1.178e-04  datos 3.96e-05  pde 6.47e-06  w[datos=2.2 pde=4.8]  lambda1 0.9966  nu 0.00320  (112s)
+[L-BFGS] it   3000  loss 9.865e-05  datos 3.85e-05  pde 2.99e-06  w[datos=2.2 pde=4.8]  lambda1 0.9981  nu 0.00320  (149s)
+[L-BFGS] it   4000  loss 9.180e-05  datos 3.81e-05  pde 1.75e-06  w[datos=2.2 pde=4.8]  lambda1 0.9984  nu 0.00318  (185s)
+[L-BFGS final] it   4879  loss 8.871e-05  datos 3.79e-05  pde 1.17e-06  w[datos=2.2 pde=4.8]  lambda1 0.9986  nu 0.00319  (217s)
+Training time: 217.1s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99859 (real 1)        -> error 0.14 %
+nu      = 0.003185 (real 0.003183) -> error 0.06 %
+Error L2 relativo de la solución reconstruida: 1.58e-03
+
+===== rad+adaptativo/seed0
+[Adam] it      0  loss 1.809e+00  datos 3.80e-01  pde 1.18e-01  w[datos=4.4 pde=1.3]  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 5.471e-02  datos 3.43e-03  pde 1.50e-02  w[datos=11 pde=1.2]  lambda1 0.6263  nu 0.00367  (20s)
+[Adam] it   1999  loss 1.755e-02  datos 9.76e-04  pde 6.79e-03  w[datos=9.9 pde=1.2]  lambda1 0.8285  nu 0.00407  (40s)
+[L-BFGS] it      0  loss 1.917e-02  datos 9.63e-04  pde 8.28e-03  w[datos=9.9 pde=1.2]  lambda1 0.8285  nu 0.00407  (40s)
+[L-BFGS] it   1000  loss 4.426e-04  datos 3.66e-05  pde 6.97e-05  w[datos=9.9 pde=1.2]  lambda1 1.0002  nu 0.00327  (77s)
+[L-BFGS] it   2000  loss 3.734e-04  datos 3.59e-05  pde 1.66e-05  w[datos=9.9 pde=1.2]  lambda1 0.9996  nu 0.00319  (113s)
+[L-BFGS] it   3000  loss 3.629e-04  datos 3.57e-05  pde 9.18e-06  w[datos=9.9 pde=1.2]  lambda1 0.9998  nu 0.00318  (150s)
+[L-BFGS final] it   3811  loss 3.593e-04  datos 3.57e-05  pde 6.10e-06  w[datos=9.9 pde=1.2]  lambda1 0.9999  nu 0.00318  (180s)
+Training time: 179.9s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99986 (real 1)        -> error 0.01 %
+nu      = 0.003176 (real 0.003183) -> error 0.22 %
+Error L2 relativo de la solución reconstruida: 1.15e-03
+
+===== rad+adaptativo/seed1
+[Adam] it      0  loss 1.704e+00  datos 4.56e-01  pde 1.05e-01  w[datos=3.4 pde=1.4]  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 3.324e-02  datos 2.62e-03  pde 1.18e-02  w[datos=6.6 pde=1.3]  lambda1 0.6898  nu 0.00469  (20s)
+[Adam] it   1999  loss 1.373e-02  datos 5.37e-04  pde 4.31e-03  w[datos=16 pde=1.2]  lambda1 0.8956  nu 0.00513  (40s)
+[L-BFGS] it      0  loss 1.545e-02  datos 5.60e-04  pde 5.41e-03  w[datos=16 pde=1.2]  lambda1 0.8956  nu 0.00513  (40s)
+[L-BFGS] it   1000  loss 7.549e-04  datos 4.02e-05  pde 1.03e-04  w[datos=16 pde=1.2]  lambda1 0.9999  nu 0.00328  (77s)
+[L-BFGS] it   2000  loss 6.283e-04  datos 3.77e-05  pde 3.14e-05  w[datos=16 pde=1.2]  lambda1 1.0002  nu 0.00322  (114s)
+[L-BFGS] it   3000  loss 6.078e-04  datos 3.77e-05  pde 1.57e-05  w[datos=16 pde=1.2]  lambda1 1.0004  nu 0.00321  (150s)
+[L-BFGS final] it   3694  loss 6.028e-04  datos 3.76e-05  pde 1.26e-05  w[datos=16 pde=1.2]  lambda1 1.0001  nu 0.00321  (176s)
+Training time: 175.7s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00015 (real 1)        -> error 0.01 %
+nu      = 0.003212 (real 0.003183) -> error 0.90 %
+Error L2 relativo de la solución reconstruida: 1.42e-03
+
+===== rad+adaptativo/seed2
+[Adam] it      0  loss 3.867e-01  datos 3.37e-01  pde 1.71e-03  w[datos=1.1 pde=14]  lambda1 0.0010  nu 0.00248  (0s)
+[Adam] it   1000  loss 4.643e-02  datos 1.56e-02  pde 1.49e-03  w[datos=2.2 pde=8.5]  lambda1 0.3467  nu 0.00371  (20s)
+[Adam] it   1999  loss 1.784e-02  datos 1.01e-02  pde 2.57e-04  w[datos=1.6 pde=6.3]  lambda1 0.4540  nu 0.00370  (40s)
+[L-BFGS] it      0  loss 1.880e-02  datos 1.01e-02  pde 4.11e-04  w[datos=1.6 pde=6.3]  lambda1 0.4540  nu 0.00370  (40s)
+[L-BFGS] it   1000  loss 5.348e-04  datos 1.69e-04  pde 4.18e-05  w[datos=1.6 pde=6.3]  lambda1 0.9820  nu 0.00432  (76s)
+[L-BFGS] it   2000  loss 1.788e-04  datos 5.17e-05  pde 1.52e-05  w[datos=1.6 pde=6.3]  lambda1 0.9922  nu 0.00321  (113s)
+[L-BFGS] it   3000  loss 1.157e-04  datos 4.40e-05  pde 7.13e-06  w[datos=1.6 pde=6.3]  lambda1 0.9941  nu 0.00322  (149s)
+[L-BFGS] it   4000  loss 9.250e-05  datos 4.14e-05  pde 4.10e-06  w[datos=1.6 pde=6.3]  lambda1 0.9978  nu 0.00321  (185s)
+[L-BFGS final] it   4922  loss 8.111e-05  datos 3.98e-05  pde 2.69e-06  w[datos=1.6 pde=6.3]  lambda1 0.9979  nu 0.00313  (219s)
+Training time: 218.8s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99789 (real 1)        -> error 0.21 %
+nu      = 0.003135 (real 0.003183) -> error 1.51 %
+Error L2 relativo de la solución reconstruida: 2.79e-03
+
+variante            err λ1 %   err ν %   L2 u
+original              0.120      1.39  1.87e-03   (media de 3)
+rad                   0.087      0.48  1.61e-03   (media de 3)
+adaptativo            0.074      0.48  1.44e-03   (media de 3)
+rad+adaptativo        0.080      0.88  1.79e-03   (media de 3)

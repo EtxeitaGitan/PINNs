@@ -1,0 +1,5 @@
+[Adam] it      0  loss 1.735e+01  pde 1.74e+01  (1s)
+[Adam] it   1000  loss 5.174e-01  pde 5.17e-01  (6s)
+[Adam] it   1999  loss 4.419e-02  pde 4.42e-02  (11s)
+Training time: 11.0s
+Error L2 relativo frente a la solución analítica: 4.40e-01

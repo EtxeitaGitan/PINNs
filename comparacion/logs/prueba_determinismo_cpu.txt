@@ -1,0 +1,50 @@
+
+===== Modo normal: proceso nuevo, semilla 0 dos veces seguidas =====
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (1s)
+[L-BFGS] it      0  loss 7.963e-03  datos 4.61e-03  pde 3.36e-03  lambda1 0.7148  nu 0.00465  (71s)
+[L-BFGS final] it   4213  loss 4.205e-05  datos 3.68e-05  pde 5.20e-06  lambda1 0.9997  nu 0.00323  (217s)
+Training time: 217.0s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99967 (real 1)        -> error 0.03 %
+nu      = 0.003228 (real 0.003183) -> error 1.41 %
+Error L2 relativo de la solución reconstruida: 1.95e-03
+>>> normal, repetición 1: error nu = 1.4148 %
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (0s)
+[L-BFGS] it      0  loss 7.963e-03  datos 4.61e-03  pde 3.36e-03  lambda1 0.7148  nu 0.00465  (71s)
+[L-BFGS final] it   4213  loss 4.205e-05  datos 3.68e-05  pde 5.20e-06  lambda1 0.9997  nu 0.00323  (225s)
+Training time: 224.9s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99967 (real 1)        -> error 0.03 %
+nu      = 0.003228 (real 0.003183) -> error 1.41 %
+Error L2 relativo de la solución reconstruida: 1.95e-03
+>>> normal, repetición 2: error nu = 1.4148 %
+RESULT_JSON {"dispositivo": "CPU", "modo": "normal", "semilla": 0, "torch": "2.15.0+cu132", "ejecuciones": [{"repeticion": 1, "error nu %": 1.4148428495600103, "error lambda1 %": 0.03298521041870117, "nu": 0.003228134708479047, "lambda1": 0.999670147895813, "segundos": 217.0}, {"repeticion": 2, "error nu %": 1.4148428495600103, "error lambda1 %": 0.03298521041870117, "nu": 0.003228134708479047, "lambda1": 0.999670147895813, "segundos": 224.9}]}
+
+===== Modo determinista: proceso nuevo, semilla 0 dos veces seguidas =====
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (0s)
+[L-BFGS] it      0  loss 7.963e-03  datos 4.61e-03  pde 3.36e-03  lambda1 0.7148  nu 0.00465  (72s)
+[L-BFGS final] it   4213  loss 4.205e-05  datos 3.68e-05  pde 5.20e-06  lambda1 0.9997  nu 0.00323  (222s)
+Training time: 221.9s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99967 (real 1)        -> error 0.03 %
+nu      = 0.003228 (real 0.003183) -> error 1.41 %
+Error L2 relativo de la solución reconstruida: 1.95e-03
+>>> determinista, repetición 1: error nu = 1.4148 %
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (0s)
+[L-BFGS] it      0  loss 7.963e-03  datos 4.61e-03  pde 3.36e-03  lambda1 0.7148  nu 0.00465  (68s)
+[L-BFGS final] it   4213  loss 4.205e-05  datos 3.68e-05  pde 5.20e-06  lambda1 0.9997  nu 0.00323  (213s)
+Training time: 212.8s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99967 (real 1)        -> error 0.03 %
+nu      = 0.003228 (real 0.003183) -> error 1.41 %
+Error L2 relativo de la solución reconstruida: 1.95e-03
+>>> determinista, repetición 2: error nu = 1.4148 %
+RESULT_JSON {"dispositivo": "CPU", "modo": "determinista", "semilla": 0, "torch": "2.15.0+cu132", "ejecuciones": [{"repeticion": 1, "error nu %": 1.4148428495600103, "error lambda1 %": 0.03298521041870117, "nu": 0.003228134708479047, "lambda1": 0.999670147895813, "segundos": 221.9}, {"repeticion": 2, "error nu %": 1.4148428495600103, "error lambda1 %": 0.03298521041870117, "nu": 0.003228134708479047, "lambda1": 0.999670147895813, "segundos": 212.8}]}
+
+===== Resumen =====
+                         CPU |       normal | error nu: 1.4148 % y 1.4148 % -> idénticas
+                         CPU | determinista | error nu: 1.4148 % y 1.4148 % -> idénticas

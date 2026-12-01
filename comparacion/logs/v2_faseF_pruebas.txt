@@ -1,0 +1,136 @@
+Fase F: pruebas rápidas (CPU, 20 it. Adam + 10 L-BFGS) de una copia del repo, lanzadas desde otra carpeta. 29/11/2026
+
+===== f1
+[Adam] it      0  loss 1.735e+01  pde 1.74e+01  (4s)
+[Adam] it     19  loss 5.546e+00  pde 5.55e+00  (4s)
+[L-BFGS] it      0  loss 5.001e+00  pde 5.00e+00  (4s)
+[L-BFGS final] it     11  loss 7.588e-01  pde 7.59e-01  (4s)
+Training time: 3.9s
+Error L2 relativo frente a la solución analítica: 8.63e-01
+
+===== f1soft
+[Adam] it      0  loss 2.624e+00  pde 7.35e-01  ic 1.89e+00  (2s)
+[Adam] it     19  loss 8.388e-01  pde 1.94e-01  ic 6.45e-01  (2s)
+[L-BFGS] it      0  loss 8.271e-01  pde 1.47e-01  ic 6.80e-01  (2s)
+[L-BFGS final] it     12  loss 7.601e-01  pde 1.44e-01  ic 6.16e-01  (3s)
+Training time: 3.3s
+Error L2 relativo frente a la solución analítica: 1.01e+00
+
+===== f2
+[Adam] it      0  loss 3.887e-01  pde 1.12e-01  ic/bc 2.76e-01  (2s)
+[Adam] it     19  loss 2.112e-01  pde 8.96e-03  ic/bc 2.02e-01  (2s)
+[L-BFGS] it      0  loss 2.090e-01  pde 7.66e-03  ic/bc 2.01e-01  (2s)
+[L-BFGS final] it     13  loss 1.707e-01  pde 4.50e-02  ic/bc 1.26e-01  (2s)
+Training time: 2.2s
+Error L2 relativo frente a la solución exacta: 8.10e-01
+
+===== f2hardrad
+[L-BFGS final] it     12  loss 5.212e-01  pde 5.21e-01  (0s)
+Training time: 0.4s
+Error L2 relativo frente a la solución exacta: 4.68e-01
+
+===== Resumen de 2 semillas: [0, 1] =====
+      error L2: media 4.6516e-01  desv. típica 4.60e-03  valores 4.619e-01, 4.684e-01
+
+===== f3
+Training time: 2.0s
+
+Ruido 1 %, 200 medidas
+lambda1 = -0.03355 (real 1)        -> error 103.36 %
+nu      = 0.002520 (real 0.003183) -> error 20.83 %
+Error L2 relativo de la solución reconstruida: 4.43e-01
+
+===== f3radad
+Training time: 2.1s
+
+Ruido 1 %, 200 medidas
+lambda1 = -0.04665 (real 1)        -> error 104.66 %
+nu      = 0.002518 (real 0.003183) -> error 20.89 %
+Error L2 relativo de la solución reconstruida: 4.12e-01
+
+===== f3b
+Error L2 relativo de la solución reconstruida: 5.94e-01
+
+| Ruido | DF (malla completa): λ₁ / ν | DF + Savitzky-Golay (malla completa): λ₁ / ν | PINN (200 puntos dispersos): λ₁ / ν |
+|---|---|---|---|
+| 0 % | 0.14 % / 38.3 % | 42.07 % / 7.3 % | 102.90 % / 20.9 % |
+| 1 % | 63.28 % / 55.3 % | 47.90 % / 18.0 % | 102.94 % / 20.9 % |
+
+===== f3bplot
+
+| Ruido | DF (malla completa): λ₁ / ν | DF + Savitzky-Golay (malla completa): λ₁ / ν | PINN (200 puntos dispersos): λ₁ / ν |
+|---|---|---|---|
+| 0 % | 0.14 % / 38.3 % | 42.07 % / 7.3 % | 102.90 % / 20.9 % |
+| 1 % | 63.28 % / 55.3 % | 47.90 % / 18.0 % | 102.94 % / 20.9 % |
+
+===== f4
+{
+  "L2 rel. u": "1.46e+00",
+  "L2 rel. v": "9.96e-01",
+  "max|u-Ghia|": "0.500",
+  "max|v-Ghia|": "0.239"
+}
+
+===== f4load
+{
+  "L2 rel. u": "1.46e+00",
+  "L2 rel. v": "9.96e-01",
+  "max|u-Ghia|": "0.500",
+  "max|v-Ghia|": "0.239"
+}
+
+===== f4smoothpsi
+  "L2 rel. v": "1.16e+00",
+  "max|u-Ghia|": "0.398",
+  "max|v-Ghia|": "0.172",
+  "L2 rel. u (vs tapa unif.)": "1.17e+00",
+  "L2 rel. v (vs tapa unif.)": "1.16e+00"
+}
+
+===== f4loadmismatch
+  "L2 rel. v": "1.00e-02",
+  "max|u-Ghia|": "0.004",
+  "max|v-Ghia|": "0.007",
+  "L2 rel. u (vs tapa unif.)": "8.23e-02",
+  "L2 rel. v (vs tapa unif.)": "3.64e-02"
+}
+
+===== estudio
+lambda1 = 0.99923 (real 1)        -> error 0.08 %
+nu      = 0.003168 (real 0.003183) -> error 0.47 %
+Error L2 relativo de la solución reconstruida: 2.63e-03
+
+variante            err λ1 %   err ν %   L2 u
+original              0.077      0.47  2.63e-03   (media de 1)
+
+===== robustez
+    ν por semilla: s0 20.7, s1 21.6
+
+RAD frente a original (ruido 1 %, N = 2000), emparejado por semilla (2 semillas):
+    RAD da menos error en ν en 1 de 2 semillas
+    mediana de (RAD − original): +0.025 puntos porcentuales
+
+
+===== robplot
+    ν por semilla: s0 20.7, s1 21.6
+
+RAD frente a original (ruido 1 %, N = 2000), emparejado por semilla (2 semillas):
+    RAD da menos error en ν en 1 de 2 semillas
+    mediana de (RAD − original): +0.025 puntos porcentuales
+
+
+===== resumen
+  [fase3b_regresion_vs_pinn_rad.csv]
+    ruido 0 %: ν mediana 0.257  rango 0.0519 – 3.4  (n = 3) | λ1 mediana 0.0224
+    ruido 0.1 %: ν mediana 1.07  rango 0.415 – 3  (n = 3) | λ1 mediana 0.0281
+    ruido 1 %: ν mediana 0.45  rango 0.0491 – 0.932  (n = 3) | λ1 mediana 0.0132
+    ruido 5 %: ν mediana 1.92  rango 1.51 – 5.58  (n = 3) | λ1 mediana 0.11
+
+
+===== opciones
+comparacion/robustez_fase3.py        --summary          teoria.md
+comparacion/robustez_fase3.py        --plot-only        README.md, teoria.md
+comparacion/robustez_fase3.py        --run-one          teoria.md
+
+Sin documentar: 0
+

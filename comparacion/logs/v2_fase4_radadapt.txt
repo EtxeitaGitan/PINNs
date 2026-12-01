@@ -1,0 +1,30 @@
+[Adam] it      0  loss 2.004e+00  bc 9.36e-02  mom 2.55e-01  cont 5.77e-02  p0 8.68e-02  w[bc=14 mom=1.8 cont=2.7 p0=1]  (3s)
+[Adam] it    500  loss 1.724e-01  bc 1.15e-02  mom 4.98e-03  cont 1.61e-03  p0 5.16e-08  w[bc=14 mom=2.7 cont=2.3 p0=1]  (26s)
+[Adam] it   1000  loss 1.065e-01  bc 7.26e-03  mom 6.73e-03  cont 1.02e-03  p0 4.30e-09  w[bc=12 mom=2.2 cont=3.8 p0=1]  (49s)
+[Adam] it   1500  loss 8.480e-02  bc 7.43e-03  mom 4.42e-03  cont 1.74e-04  p0 4.44e-09  w[bc=10 mom=1.8 cont=8.4 p0=1]  (72s)
+[Adam] it   2000  loss 7.373e-02  bc 7.31e-03  mom 4.63e-03  cont 6.00e-05  p0 6.72e-09  w[bc=9 mom=1.6 cont=16 p0=1]  (95s)
+[Adam] it   2500  loss 9.192e-02  bc 1.01e-02  mom 5.14e-03  cont 4.47e-05  p0 6.93e-10  w[bc=8 mom=1.4 cont=81 p0=1]  (119s)
+[Adam] it   2999  loss 1.697e-01  bc 1.15e-02  mom 3.83e-03  cont 5.61e-04  p0 5.19e-08  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (142s)
+[L-BFGS] it      0  loss 3.045e-01  bc 1.16e-02  mom 6.18e-03  cont 1.45e-03  p0 6.90e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (142s)
+[L-BFGS] it    500  loss 5.935e-02  bc 7.46e-03  mom 4.35e-03  cont 2.51e-06  p0 1.01e-05  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (174s)
+[L-BFGS] it   1000  loss 5.453e-02  bc 6.73e-03  mom 4.55e-03  cont 3.34e-06  p0 3.22e-09  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (206s)
+[L-BFGS] it   1500  loss 4.862e-02  bc 5.83e-03  mom 4.30e-03  cont 8.92e-06  p0 2.76e-08  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (239s)
+[L-BFGS] it   2000  loss 4.122e-02  bc 4.78e-03  mom 4.55e-03  cont 7.06e-06  p0 5.04e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (271s)
+[L-BFGS] it   2500  loss 3.547e-02  bc 4.09e-03  mom 4.15e-03  cont 4.60e-06  p0 6.21e-06  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (304s)
+[L-BFGS] it   3000  loss 3.199e-02  bc 3.61e-03  mom 3.95e-03  cont 6.02e-06  p0 2.53e-06  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (336s)
+[L-BFGS] it   3500  loss 2.929e-02  bc 3.32e-03  mom 3.73e-03  cont 3.72e-06  p0 1.91e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (367s)
+[L-BFGS] it   4000  loss 2.640e-02  bc 2.91e-03  mom 3.50e-03  cont 6.03e-06  p0 3.53e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (400s)
+[L-BFGS] it   4500  loss 2.320e-02  bc 2.58e-03  mom 2.66e-03  cont 8.40e-06  p0 5.07e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (432s)
+[L-BFGS] it   5000  loss 1.581e-02  bc 1.52e-03  mom 2.17e-03  cont 1.38e-05  p0 1.09e-05  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (465s)
+[L-BFGS] it   5500  loss 1.124e-02  bc 1.02e-03  mom 2.04e-03  cont 8.22e-06  p0 9.28e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (498s)
+[L-BFGS] it   6000  loss 8.434e-03  bc 7.74e-04  mom 1.47e-03  cont 6.19e-06  p0 2.32e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (530s)
+[L-BFGS final] it   6499  loss 6.807e-03  bc 6.17e-04  mom 1.18e-03  cont 5.41e-06  p0 1.91e-07  w[bc=7.1 mom=1.4 cont=1.5e+02 p0=1]  (562s)
+Training time: 562.0s
+{
+  "L2 rel. u": "2.21e-01",
+  "L2 rel. v": "3.61e-01",
+  "max|u-Ghia|": "0.090",
+  "max|v-Ghia|": "0.125",
+  "L2 rel. u (vs tapa unif.)": "2.32e-01",
+  "L2 rel. v (vs tapa unif.)": "3.64e-01"
+}

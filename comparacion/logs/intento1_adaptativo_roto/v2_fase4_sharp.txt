@@ -1,0 +1,21 @@
+[Adam] it      0  loss 2.888e+00  bc 1.03e-01  mom 2.55e-01  cont 5.77e-02  p0 8.68e-02  w[bc=16 mom=2.3 cont=3.3 p0=5.2]  (1s)
+[Adam] it    500  loss 2.575e-01  bc 1.70e-02  mom 3.83e-03  cont 1.88e-03  p0 4.69e-07  w[bc=14 mom=2.5 cont=2.9 p0=2e+02]  (20s)
+[Adam] it   1000  loss 2.278e-01  bc 1.73e-02  mom 4.43e-03  cont 2.86e-03  p0 5.24e-13  w[bc=12 mom=2.2 cont=2.9 p0=1.6e+04]  (38s)
+[Adam] it   1500  loss 3.203e-01  bc 1.76e-02  mom 4.45e-03  cont 1.18e-03  p0 6.06e-06  w[bc=10 mom=2 cont=3.4 p0=2e+04]  (57s)
+[Adam] it   2000  loss 2.895e-01  bc 2.71e-02  mom 4.55e-03  cont 6.84e-03  p0 1.05e-13  w[bc=9.5 mom=1.8 cont=3.6 p0=1.4e+05]  (75s)
+[Adam] it   2500  loss 3.160e-01  bc 3.72e-02  mom 3.31e-03  cont 4.17e-03  p0 1.43e-12  w[bc=7.9 mom=2 cont=3.4 p0=1.9e+06]  (94s)
+[Adam] it   2999  loss 2.865e-01  bc 3.50e-02  mom 3.13e-03  cont 3.77e-03  p0 3.60e-16  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (112s)
+[L-BFGS] it      0  loss 2.886e-01  bc 3.50e-02  mom 3.63e-03  cont 4.11e-03  p0 7.87e-16  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (112s)
+[L-BFGS] it    500  loss 1.789e-01  bc 2.13e-02  mom 4.34e-03  cont 2.25e-03  p0 3.42e-12  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (138s)
+[L-BFGS] it   1000  loss 1.658e-01  bc 1.97e-02  mom 4.99e-03  cont 1.66e-03  p0 6.44e-12  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (165s)
+[L-BFGS] it   1500  loss 1.602e-01  bc 1.92e-02  mom 5.23e-03  cont 1.08e-03  p0 3.30e-14  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (191s)
+[L-BFGS] it   2000  loss 1.583e-01  bc 1.90e-02  mom 4.98e-03  cont 9.20e-04  p0 1.09e-10  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (217s)
+[L-BFGS] it   2500  loss 1.534e-01  bc 1.86e-02  mom 4.32e-03  cont 8.80e-04  p0 6.25e-13  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (242s)
+[L-BFGS final] it   2775  loss 1.524e-01  bc 1.84e-02  mom 4.47e-03  cont 9.15e-04  p0 5.55e-15  w[bc=7.6 mom=1.9 cont=3.6 p0=3.9e+06]  (257s)
+Training time: 257.1s
+{
+  "L2 rel. u": "6.29e-01",
+  "L2 rel. v": "9.88e-01",
+  "max|u-Ghia|": "0.210",
+  "max|v-Ghia|": "0.223"
+}

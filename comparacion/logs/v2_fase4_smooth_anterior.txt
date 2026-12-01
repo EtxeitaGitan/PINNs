@@ -1,0 +1,30 @@
+[Adam] it      0  loss 1.336e+00  bc 9.36e-02  mom 2.55e-01  cont 5.77e-02  p0 8.68e-02  (1s)
+[Adam] it    500  loss 1.175e-01  bc 1.06e-02  mom 7.95e-03  cont 3.51e-03  p0 2.25e-07  (20s)
+[Adam] it   1000  loss 7.332e-02  bc 6.26e-03  mom 7.80e-03  cont 2.90e-03  p0 4.21e-08  (38s)
+[Adam] it   1500  loss 6.449e-02  bc 5.40e-03  mom 7.38e-03  cont 3.06e-03  p0 1.17e-08  (57s)
+[Adam] it   2000  loss 5.696e-02  bc 4.58e-03  mom 7.84e-03  cont 3.30e-03  p0 6.34e-08  (75s)
+[Adam] it   2500  loss 4.636e-02  bc 3.58e-03  mom 7.81e-03  cont 2.72e-03  p0 9.26e-07  (94s)
+[Adam] it   2999  loss 3.608e-02  bc 2.74e-03  mom 6.49e-03  cont 2.16e-03  p0 1.13e-07  (112s)
+[L-BFGS] it      0  loss 3.606e-02  bc 2.75e-03  mom 6.39e-03  cont 2.19e-03  p0 3.37e-09  (112s)
+[L-BFGS] it    500  loss 2.574e-03  bc 1.36e-04  mom 9.24e-04  cont 2.91e-04  p0 3.88e-09  (140s)
+[L-BFGS] it   1000  loss 8.282e-04  bc 4.08e-05  mom 2.99e-04  cont 1.22e-04  p0 4.41e-08  (168s)
+[L-BFGS] it   1500  loss 3.680e-04  bc 1.49e-05  mom 1.62e-04  cont 5.68e-05  p0 1.57e-08  (196s)
+[L-BFGS] it   2000  loss 2.056e-04  bc 7.64e-06  mom 1.04e-04  cont 2.54e-05  p0 9.57e-11  (224s)
+[L-BFGS] it   2500  loss 1.379e-04  bc 4.46e-06  mom 7.13e-05  cont 2.20e-05  p0 3.90e-10  (252s)
+[L-BFGS] it   3000  loss 1.012e-04  bc 2.98e-06  mom 5.51e-05  cont 1.63e-05  p0 1.68e-09  (280s)
+[L-BFGS] it   3500  loss 7.918e-05  bc 2.51e-06  mom 4.09e-05  cont 1.32e-05  p0 1.17e-11  (308s)
+[L-BFGS] it   4000  loss 6.339e-05  bc 2.00e-06  mom 3.29e-05  cont 1.05e-05  p0 1.11e-11  (336s)
+[L-BFGS] it   4500  loss 5.303e-05  bc 1.70e-06  mom 2.73e-05  cont 8.80e-06  p0 3.79e-11  (364s)
+[L-BFGS] it   5000  loss 4.364e-05  bc 1.37e-06  mom 2.29e-05  cont 7.04e-06  p0 1.30e-10  (392s)
+[L-BFGS] it   5500  loss 3.701e-05  bc 1.18e-06  mom 1.92e-05  cont 6.01e-06  p0 1.24e-10  (421s)
+[L-BFGS] it   6000  loss 3.246e-05  bc 1.08e-06  mom 1.62e-05  cont 5.53e-06  p0 3.39e-10  (449s)
+[L-BFGS final] it   6458  loss 2.863e-05  bc 9.92e-07  mom 1.42e-05  cont 4.50e-06  p0 1.21e-10  (475s)
+Training time: 475.1s
+{
+  "L2 rel. u": "5.82e-03",
+  "L2 rel. v": "1.00e-02",
+  "max|u-Ghia|": "0.004",
+  "max|v-Ghia|": "0.007",
+  "L2 rel. u (vs tapa unif.)": "8.23e-02",
+  "L2 rel. v (vs tapa unif.)": "3.64e-02"
+}

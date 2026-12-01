@@ -1,0 +1,3 @@
+Referencia de diferencias finitas (129 x 129) frente a Ghia et al. (1982), Re = 100
+tapa sharp : max|u-Ghia| = 0.0043   max|v-Ghia| = 0.0084
+tapa smooth: max|u-Ghia| = 0.0034   max|v-Ghia| = 0.0090

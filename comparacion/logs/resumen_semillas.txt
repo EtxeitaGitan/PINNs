@@ -1,0 +1,37 @@
+Resumen entre semillas (generado por comparacion/resumen_semillas.py)
+
+Fase 2: error L2 relativo, semillas 0-4, GPU
+  sin RAD (por defecto)    L2: mediana 0.000893  rango 0.000428 – 0.0022  (n = 5)
+                           valores: 0.000428, 0.00113, 0.000893, 0.0022, 0.000534   [v2_fase2_5semillas.txt]
+  con --rad                L2: mediana 0.00114  rango 0.000598 – 0.0018  (n = 5)
+                           valores: 0.000796, 0.0018, 0.00114, 0.00163, 0.000598   [v2_fase2_rad_5semillas.txt]
+
+Fase 3: 2000 medidas, 1 % de ruido, GPU [comparacion/fase3_variantes.json]
+  original (semillas [0, 1, 2, 3, 4])
+    error ν %   mediana 0.294  rango 0.195 – 2.83  (n = 5)   valores: 2.83, 1.15, 0.195, 0.211, 0.294
+    error λ1 %  mediana 0.0692  rango 0.0337 – 0.202  (n = 5)   valores: 0.124, 0.0337, 0.202, 0.0692, 0.0497
+    L2 de u     mediana 0.0013  rango 0.00102 – 0.00301  (n = 5)   valores: 0.00301, 0.0013, 0.00128, 0.00102, 0.00131
+  rad (semillas [0, 1, 2, 3, 4])
+    error ν %   mediana 0.45  rango 0.0491 – 0.932  (n = 5)   valores: 0.0491, 0.932, 0.45, 0.238, 0.523
+    error λ1 %  mediana 0.0132  rango 0.00135 – 0.246  (n = 5)   valores: 0.00135, 0.0132, 0.246, 0.0615, 0.00305
+    L2 de u     mediana 0.0014  rango 0.00129 – 0.00192  (n = 5)   valores: 0.00129, 0.00192, 0.00162, 0.0014, 0.00139
+  adaptativo (semillas [0, 1, 2, 3, 4])
+    error ν %   mediana 0.402  rango 0.0648 – 0.971  (n = 5)   valores: 0.402, 0.971, 0.0648, 0.544, 0.252
+    error λ1 %  mediana 0.0524  rango 0.0065 – 0.141  (n = 5)   valores: 0.0524, 0.0276, 0.141, 0.106, 0.0065
+    L2 de u     mediana 0.00133  rango 0.0011 – 0.00158  (n = 5)   valores: 0.00133, 0.00141, 0.00158, 0.0012, 0.0011
+  rad+adaptativo (semillas [0, 1, 2])
+    error ν %   mediana 0.902  rango 0.215 – 1.51  (n = 3)   valores: 0.215, 0.902, 1.51
+    error λ1 %  mediana 0.0148  rango 0.014 – 0.211  (n = 3)   valores: 0.014, 0.0148, 0.211
+    L2 de u     mediana 0.00142  rango 0.00115 – 0.00279  (n = 3)   valores: 0.00115, 0.00142, 0.00279
+
+Fase 3b: PINN con 2000 puntos, semillas 0-2 (la regresión es determinista)
+  [fase3b_regresion_vs_pinn.csv]
+    ruido 0 %: ν mediana 0.199  rango 0.171 – 2.58  (n = 3) | λ1 mediana 0.0211
+    ruido 0.1 %: ν mediana 0.365  rango 0.206 – 0.908  (n = 3) | λ1 mediana 0.0333
+    ruido 1 %: ν mediana 1.15  rango 0.195 – 1.34  (n = 3) | λ1 mediana 0.0462
+    ruido 5 %: ν mediana 1.77  rango 0.993 – 5.25  (n = 3) | λ1 mediana 0.125
+  [fase3b_regresion_vs_pinn_rad.csv]
+    ruido 0 %: ν mediana 0.257  rango 0.0519 – 3.4  (n = 3) | λ1 mediana 0.0224
+    ruido 0.1 %: ν mediana 1.07  rango 0.415 – 3  (n = 3) | λ1 mediana 0.0281
+    ruido 1 %: ν mediana 0.45  rango 0.0491 – 0.932  (n = 3) | λ1 mediana 0.0132
+    ruido 5 %: ν mediana 1.92  rango 1.51 – 5.58  (n = 3) | λ1 mediana 0.11

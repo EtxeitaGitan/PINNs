@@ -1,0 +1,8 @@
+[Adam] it      0  loss 1.735e+01  pde 1.74e+01  (1s)
+[Adam] it   1000  loss 5.174e-01  pde 5.17e-01  (6s)
+[Adam] it   1999  loss 4.419e-02  pde 4.42e-02  (11s)
+[L-BFGS] it      0  loss 4.412e-02  pde 4.41e-02  (11s)
+[L-BFGS] it   1000  loss 5.113e-05  pde 5.11e-05  (18s)
+[L-BFGS final] it   1619  loss 6.213e-06  pde 6.21e-06  (22s)
+Training time: 21.6s
+Error L2 relativo frente a la solución analítica: 2.28e-04

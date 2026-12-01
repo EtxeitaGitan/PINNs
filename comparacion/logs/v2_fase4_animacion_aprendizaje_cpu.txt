@@ -1,0 +1,6 @@
+[Adam] it      0  loss 1.434e+00  bc 1.03e-01  mom 2.55e-01  cont 5.77e-02  p0 8.68e-02  (1s)
+[L-BFGS] it      0  loss 6.179e-02  bc 5.06e-03  mom 8.83e-03  cont 2.34e-03  p0 2.55e-07  (489s)
+[L-BFGS final] it   6380  loss 5.714e-05  bc 1.27e-06  mom 3.48e-05  cont 9.67e-06  p0 8.50e-10  (1431s)
+Training time: 1431.2s
+Error final: L2 u 3.59e-02, L2 v 6.38e-02
+Guardado figures/fase4_cavidad_aprendizaje.gif (95 instantáneas)

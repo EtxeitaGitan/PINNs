@@ -1,0 +1,430 @@
+{
+  "_meta": {
+    "device": "NVIDIA GeForce RTX 3060 Ti",
+    "torch": "2.11.0+cu128",
+    "adam_iters": 2000,
+    "lbfgs_iters": 8000,
+    "n_f": 10000,
+    "un proceso por ejecuci\u00f3n": true
+  },
+  "original/n2000/ruido0/seed0": {
+    "lambda1_err_pct": 0.021076202392578125,
+    "nu_err_pct": 2.5761437938342633,
+    "l2": 0.0022824460485144837,
+    "seconds": 208.3
+  },
+  "original/n2000/ruido0/seed1": {
+    "lambda1_err_pct": 0.005340576171875,
+    "nu_err_pct": 0.007801094984924265,
+    "l2": 0.0006410434455951693,
+    "seconds": 246.1
+  },
+  "original/n2000/ruido0/seed2": {
+    "lambda1_err_pct": 0.026035308837890625,
+    "nu_err_pct": 0.49136118284182323,
+    "l2": 0.0008157886597276267,
+    "seconds": 229.3
+  },
+  "original/n2000/ruido0/seed3": {
+    "lambda1_err_pct": 0.06541013717651367,
+    "nu_err_pct": 0.5353145565334051,
+    "l2": 0.0007194033730032865,
+    "seconds": 191.1
+  },
+  "original/n2000/ruido0/seed4": {
+    "lambda1_err_pct": 0.03250241279602051,
+    "nu_err_pct": 0.09371079053542393,
+    "l2": 0.0006469582693327394,
+    "seconds": 255.0
+  },
+  "original/n2000/ruido0/seed5": {
+    "lambda1_err_pct": 0.05340576171875,
+    "nu_err_pct": 0.06037837075378598,
+    "l2": 0.0007389202553004787,
+    "seconds": 229.0
+  },
+  "original/n2000/ruido0/seed6": {
+    "lambda1_err_pct": 0.034552812576293945,
+    "nu_err_pct": 0.47871425604655865,
+    "l2": 0.001196896437135379,
+    "seconds": 226.5
+  },
+  "original/n2000/ruido0/seed7": {
+    "lambda1_err_pct": 0.008684396743774414,
+    "nu_err_pct": 0.7208198835748773,
+    "l2": 0.0013066069582672393,
+    "seconds": 183.4
+  },
+  "original/n2000/ruido0/seed8": {
+    "lambda1_err_pct": 0.050759315490722656,
+    "nu_err_pct": 0.6372872612487224,
+    "l2": 0.0008548700112230814,
+    "seconds": 266.2
+  },
+  "original/n2000/ruido0/seed9": {
+    "lambda1_err_pct": 0.07815361022949219,
+    "nu_err_pct": 0.5605279496295745,
+    "l2": 0.0014636293470898672,
+    "seconds": 219.1
+  },
+  "original/n2000/ruido1/seed0": {
+    "lambda1_err_pct": 0.1243293285369873,
+    "nu_err_pct": 2.8259955725923014,
+    "l2": 0.003014206853116816,
+    "seconds": 155.3
+  },
+  "original/n2000/ruido1/seed1": {
+    "lambda1_err_pct": 0.005054473876953125,
+    "nu_err_pct": 0.8967065242451678,
+    "l2": 0.0012531805170696506,
+    "seconds": 228.8
+  },
+  "original/n2000/ruido1/seed2": {
+    "lambda1_err_pct": 0.2036750316619873,
+    "nu_err_pct": 0.08634516666077806,
+    "l2": 0.0013737325154462275,
+    "seconds": 203.0
+  },
+  "original/n2000/ruido1/seed3": {
+    "lambda1_err_pct": 0.06924271583557129,
+    "nu_err_pct": 0.21094189947196204,
+    "l2": 0.0010242817609251163,
+    "seconds": 205.3
+  },
+  "original/n2000/ruido1/seed4": {
+    "lambda1_err_pct": 0.05576014518737793,
+    "nu_err_pct": 0.14092664019823578,
+    "l2": 0.0014328754127288477,
+    "seconds": 195.7
+  },
+  "original/n2000/ruido1/seed5": {
+    "lambda1_err_pct": 0.03495216369628906,
+    "nu_err_pct": 1.9267471438571746,
+    "l2": 0.001514054690732695,
+    "seconds": 195.3
+  },
+  "original/n2000/ruido1/seed6": {
+    "lambda1_err_pct": 0.05110502243041992,
+    "nu_err_pct": 0.127562714889666,
+    "l2": 0.002201813418677953,
+    "seconds": 173.4
+  },
+  "original/n2000/ruido1/seed7": {
+    "lambda1_err_pct": 0.11132955551147461,
+    "nu_err_pct": 0.835958851003599,
+    "l2": 0.001411598084001977,
+    "seconds": 241.6
+  },
+  "original/n2000/ruido1/seed8": {
+    "lambda1_err_pct": 0.09412169456481934,
+    "nu_err_pct": 0.21764189562054134,
+    "l2": 0.0012111212300877471,
+    "seconds": 259.7
+  },
+  "original/n2000/ruido1/seed9": {
+    "lambda1_err_pct": 0.2172529697418213,
+    "nu_err_pct": 1.3979168873828893,
+    "l2": 0.002203023353611696,
+    "seconds": 193.9
+  },
+  "original/n2000/ruido5/seed0": {
+    "lambda1_err_pct": 0.06336569786071777,
+    "nu_err_pct": 1.1541362186538098,
+    "l2": 0.005205079189293692,
+    "seconds": 178.6
+  },
+  "original/n2000/ruido5/seed1": {
+    "lambda1_err_pct": 0.062394142150878906,
+    "nu_err_pct": 5.2699611449968105,
+    "l2": 0.005546864453308737,
+    "seconds": 215.0
+  },
+  "original/n2000/ruido5/seed2": {
+    "lambda1_err_pct": 0.7331430912017822,
+    "nu_err_pct": 1.6724043752502507,
+    "l2": 0.00555796912582689,
+    "seconds": 199.2
+  },
+  "original/n2000/ruido5/seed3": {
+    "lambda1_err_pct": 0.1600503921508789,
+    "nu_err_pct": 0.08077144877877018,
+    "l2": 0.003745107984979967,
+    "seconds": 162.8
+  },
+  "original/n2000/ruido5/seed4": {
+    "lambda1_err_pct": 0.05564093589782715,
+    "nu_err_pct": 0.7051595141907866,
+    "l2": 0.004354641378519766,
+    "seconds": 172.3
+  },
+  "original/n2000/ruido5/seed5": {
+    "lambda1_err_pct": 0.3475785255432129,
+    "nu_err_pct": 6.5751766553189706,
+    "l2": 0.006208077646511147,
+    "seconds": 165.8
+  },
+  "original/n2000/ruido5/seed6": {
+    "lambda1_err_pct": 0.17195940017700195,
+    "nu_err_pct": 1.1512032365593434,
+    "l2": 0.004570418532376259,
+    "seconds": 219.9
+  },
+  "original/n2000/ruido5/seed7": {
+    "lambda1_err_pct": 0.7135987281799316,
+    "nu_err_pct": 0.6879773726953295,
+    "l2": 0.005191495687842543,
+    "seconds": 189.5
+  },
+  "original/n2000/ruido5/seed8": {
+    "lambda1_err_pct": 0.2042233943939209,
+    "nu_err_pct": 0.5543765477607204,
+    "l2": 0.004822132640894199,
+    "seconds": 195.9
+  },
+  "original/n2000/ruido5/seed9": {
+    "lambda1_err_pct": 0.5764007568359375,
+    "nu_err_pct": 5.249436404344692,
+    "l2": 0.006484565481195357,
+    "seconds": 201.7
+  },
+  "rad/n2000/ruido1/seed0": {
+    "lambda1_err_pct": 0.01856088638305664,
+    "nu_err_pct": 2.5148255825417802,
+    "l2": 0.0024975389390157975,
+    "seconds": 217.1
+  },
+  "rad/n2000/ruido1/seed1": {
+    "lambda1_err_pct": 0.005996227264404297,
+    "nu_err_pct": 1.3835583464348822,
+    "l2": 0.0013734461009294212,
+    "seconds": 248.7
+  },
+  "rad/n2000/ruido1/seed2": {
+    "lambda1_err_pct": 0.24945735931396484,
+    "nu_err_pct": 0.8912205814479159,
+    "l2": 0.0021108831155821034,
+    "seconds": 202.0
+  },
+  "rad/n2000/ruido1/seed3": {
+    "lambda1_err_pct": 0.05053281784057617,
+    "nu_err_pct": 0.0519591085531392,
+    "l2": 0.0011899276323002691,
+    "seconds": 236.7
+  },
+  "rad/n2000/ruido1/seed4": {
+    "lambda1_err_pct": 0.08653998374938965,
+    "nu_err_pct": 0.13218553602015023,
+    "l2": 0.001301533833624569,
+    "seconds": 221.6
+  },
+  "rad/n2000/ruido1/seed5": {
+    "lambda1_err_pct": 0.07055997848510742,
+    "nu_err_pct": 3.387010026810464,
+    "l2": 0.0023622570679925434,
+    "seconds": 173.1
+  },
+  "rad/n2000/ruido1/seed6": {
+    "lambda1_err_pct": 0.030094385147094727,
+    "nu_err_pct": 0.42784127984004316,
+    "l2": 0.001810645164267947,
+    "seconds": 245.1
+  },
+  "rad/n2000/ruido1/seed7": {
+    "lambda1_err_pct": 0.12239217758178711,
+    "nu_err_pct": 1.0778157824584422,
+    "l2": 0.0014830415888466486,
+    "seconds": 252.9
+  },
+  "rad/n2000/ruido1/seed8": {
+    "lambda1_err_pct": 0.1195371150970459,
+    "nu_err_pct": 0.12263999555293201,
+    "l2": 0.0015247371197566503,
+    "seconds": 249.0
+  },
+  "rad/n2000/ruido1/seed9": {
+    "lambda1_err_pct": 0.18974542617797852,
+    "nu_err_pct": 1.3490481089449697,
+    "l2": 0.0023431300689186626,
+    "seconds": 266.3
+  },
+  "original/n250/ruido1/seed0": {
+    "lambda1_err_pct": 0.24753808975219727,
+    "nu_err_pct": 0.3624270665800764,
+    "l2": 0.0044010692476706085,
+    "seconds": 204.9
+  },
+  "original/n250/ruido1/seed1": {
+    "lambda1_err_pct": 0.1485884189605713,
+    "nu_err_pct": 5.988714741111955,
+    "l2": 0.009744459045254472,
+    "seconds": 213.5
+  },
+  "original/n250/ruido1/seed2": {
+    "lambda1_err_pct": 0.21944046020507812,
+    "nu_err_pct": 0.30168653927443967,
+    "l2": 0.0059929565909109,
+    "seconds": 237.6
+  },
+  "original/n250/ruido1/seed3": {
+    "lambda1_err_pct": 0.11361241340637207,
+    "nu_err_pct": 0.7422152291386237,
+    "l2": 0.005108027581180324,
+    "seconds": 167.8
+  },
+  "original/n250/ruido1/seed4": {
+    "lambda1_err_pct": 0.3082275390625,
+    "nu_err_pct": 0.894204934329621,
+    "l2": 0.004105932381785299,
+    "seconds": 250.7
+  },
+  "original/n250/ruido1/seed5": {
+    "lambda1_err_pct": 0.10608434677124023,
+    "nu_err_pct": 26.053550522060593,
+    "l2": 0.021090315409517068,
+    "seconds": 240.3
+  },
+  "original/n250/ruido1/seed6": {
+    "lambda1_err_pct": 0.012373924255371094,
+    "nu_err_pct": 1.725149717943764,
+    "l2": 0.003600839842539082,
+    "seconds": 221.5
+  },
+  "original/n250/ruido1/seed7": {
+    "lambda1_err_pct": 0.18855929374694824,
+    "nu_err_pct": 13.10875897667641,
+    "l2": 0.008703209832223974,
+    "seconds": 229.3
+  },
+  "original/n250/ruido1/seed8": {
+    "lambda1_err_pct": 0.1728534698486328,
+    "nu_err_pct": 3.641162784721548,
+    "l2": 0.0050630350873213,
+    "seconds": 271.8
+  },
+  "original/n250/ruido1/seed9": {
+    "lambda1_err_pct": 0.23839473724365234,
+    "nu_err_pct": 6.705551914543259,
+    "l2": 0.004549393892525346,
+    "seconds": 208.6
+  },
+  "original/n500/ruido1/seed0": {
+    "lambda1_err_pct": 0.006091594696044922,
+    "nu_err_pct": 0.7316237022447295,
+    "l2": 0.0054591178875073865,
+    "seconds": 213.4
+  },
+  "original/n500/ruido1/seed1": {
+    "lambda1_err_pct": 0.1004338264465332,
+    "nu_err_pct": 1.7841565186710047,
+    "l2": 0.002877789727688203,
+    "seconds": 250.3
+  },
+  "original/n500/ruido1/seed2": {
+    "lambda1_err_pct": 0.24780631065368652,
+    "nu_err_pct": 0.9139252386926064,
+    "l2": 0.0023403352001831086,
+    "seconds": 232.1
+  },
+  "original/n500/ruido1/seed3": {
+    "lambda1_err_pct": 0.038051605224609375,
+    "nu_err_pct": 0.5395864459793294,
+    "l2": 0.0021429357083036283,
+    "seconds": 236.6
+  },
+  "original/n500/ruido1/seed4": {
+    "lambda1_err_pct": 0.11194944381713867,
+    "nu_err_pct": 0.1033075331354165,
+    "l2": 0.001914873225266639,
+    "seconds": 228.0
+  },
+  "original/n500/ruido1/seed5": {
+    "lambda1_err_pct": 0.45708417892456055,
+    "nu_err_pct": 4.101250520651069,
+    "l2": 0.0050018692590468455,
+    "seconds": 152.0
+  },
+  "original/n500/ruido1/seed6": {
+    "lambda1_err_pct": 0.12935400009155273,
+    "nu_err_pct": 0.528124314173807,
+    "l2": 0.002536267861861803,
+    "seconds": 223.1
+  },
+  "original/n500/ruido1/seed7": {
+    "lambda1_err_pct": 0.04145503044128418,
+    "nu_err_pct": 3.6987578695022965,
+    "l2": 0.003152673326783638,
+    "seconds": 247.7
+  },
+  "original/n500/ruido1/seed8": {
+    "lambda1_err_pct": 0.02689361572265625,
+    "nu_err_pct": 1.6239157868584764,
+    "l2": 0.002567912657765027,
+    "seconds": 236.9
+  },
+  "original/n500/ruido1/seed9": {
+    "lambda1_err_pct": 0.1850605010986328,
+    "nu_err_pct": 1.6845537412441003,
+    "l2": 0.0023392599802615557,
+    "seconds": 221.5
+  },
+  "original/n1000/ruido1/seed0": {
+    "lambda1_err_pct": 0.049424171447753906,
+    "nu_err_pct": 0.5451453660260803,
+    "l2": 0.0019817011211926043,
+    "seconds": 205.4
+  },
+  "original/n1000/ruido1/seed1": {
+    "lambda1_err_pct": 0.06568431854248047,
+    "nu_err_pct": 0.701560567061325,
+    "l2": 0.0019362941230035,
+    "seconds": 212.1
+  },
+  "original/n1000/ruido1/seed2": {
+    "lambda1_err_pct": 0.19820928573608398,
+    "nu_err_pct": 0.7452946716954811,
+    "l2": 0.0018112136748641196,
+    "seconds": 252.1
+  },
+  "original/n1000/ruido1/seed3": {
+    "lambda1_err_pct": 0.06510019302368164,
+    "nu_err_pct": 0.32450822996547163,
+    "l2": 0.0016051453637740169,
+    "seconds": 215.2
+  },
+  "original/n1000/ruido1/seed4": {
+    "lambda1_err_pct": 0.007450580596923828,
+    "nu_err_pct": 0.30848927699749623,
+    "l2": 0.0014796400446703286,
+    "seconds": 227.4
+  },
+  "original/n1000/ruido1/seed5": {
+    "lambda1_err_pct": 0.04253983497619629,
+    "nu_err_pct": 2.6250198868625794,
+    "l2": 0.002545067638991842,
+    "seconds": 153.2
+  },
+  "original/n1000/ruido1/seed6": {
+    "lambda1_err_pct": 0.025761127471923828,
+    "nu_err_pct": 0.30714322371010616,
+    "l2": 0.0019069883051207844,
+    "seconds": 213.4
+  },
+  "original/n1000/ruido1/seed7": {
+    "lambda1_err_pct": 0.00407099723815918,
+    "nu_err_pct": 0.21855621942008333,
+    "l2": 0.0013417815298618135,
+    "seconds": 221.2
+  },
+  "original/n1000/ruido1/seed8": {
+    "lambda1_err_pct": 0.10592341423034668,
+    "nu_err_pct": 0.32613190037899387,
+    "l2": 0.0022732062632584943,
+    "seconds": 220.9
+  },
+  "original/n1000/ruido1/seed9": {
+    "lambda1_err_pct": 0.16050934791564941,
+    "nu_err_pct": 0.48570700446545567,
+    "l2": 0.0014630523110426372,
+    "seconds": 228.8
+  }
+}

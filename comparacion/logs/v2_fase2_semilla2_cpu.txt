@@ -1,0 +1,14 @@
+
+===== Semilla 2 (1/1) =====
+[Adam] it      0  loss 2.134e-01  pde 1.82e-03  ic/bc 2.12e-01  (1s)
+[Adam] it   1000  loss 1.448e-02  pde 5.96e-03  ic/bc 8.52e-03  (34s)
+[Adam] it   1999  loss 4.009e-03  pde 2.30e-03  ic/bc 1.70e-03  (66s)
+[L-BFGS] it      0  loss 4.005e-03  pde 2.30e-03  ic/bc 1.70e-03  (66s)
+[L-BFGS] it   1000  loss 5.958e-05  pde 5.27e-05  ic/bc 6.88e-06  (98s)
+[L-BFGS] it   2000  loss 1.793e-05  pde 1.55e-05  ic/bc 2.44e-06  (131s)
+[L-BFGS] it   3000  loss 8.040e-06  pde 7.50e-06  ic/bc 5.35e-07  (163s)
+[L-BFGS] it   4000  loss 4.275e-06  pde 4.10e-06  ic/bc 1.71e-07  (196s)
+[L-BFGS] it   5000  loss 2.613e-06  pde 2.47e-06  ic/bc 1.40e-07  (229s)
+[L-BFGS final] it   5164  loss 2.426e-06  pde 2.30e-06  ic/bc 1.29e-07  (235s)
+Training time: 234.5s
+Error L2 relativo frente a la solución exacta: 6.96e-04

@@ -1,0 +1,21 @@
+[Adam] it      0  loss 2.826e+00  bc 9.36e-02  mom 2.55e-01  cont 5.77e-02  p0 8.68e-02  w[bc=17 mom=2.3 cont=3.3 p0=5.2]  (1s)
+[Adam] it    500  loss 2.817e-01  bc 1.33e-02  mom 6.56e-03  cont 5.02e-03  p0 4.08e-04  w[bc=17 mom=3.5 cont=2.6 p0=54]  (20s)
+[Adam] it   1000  loss 1.643e-01  bc 9.76e-03  mom 6.45e-03  cont 1.50e-03  p0 1.80e-13  w[bc=15 mom=2.8 cont=2.9 p0=2.5e+04]  (39s)
+[Adam] it   1500  loss 1.885e-01  bc 1.07e-02  mom 1.74e-02  cont 1.04e-03  p0 7.12e-15  w[bc=14 mom=2.1 cont=5.2 p0=1.5e+05]  (57s)
+[Adam] it   2000  loss 1.427e-01  bc 1.01e-02  mom 1.01e-02  cont 5.17e-04  p0 2.48e-14  w[bc=12 mom=1.8 cont=8.4 p0=2e+05]  (76s)
+[Adam] it   2500  loss 1.316e-01  bc 1.02e-02  mom 8.27e-03  cont 1.08e-03  p0 5.26e-13  w[bc=11 mom=1.6 cont=10 p0=3.4e+05]  (95s)
+[Adam] it   2999  loss 1.136e-01  bc 9.63e-03  mom 7.41e-03  cont 6.66e-04  p0 1.95e-13  w[bc=9.9 mom=1.5 cont=11 p0=4.5e+05]  (114s)
+[L-BFGS] it      0  loss 1.189e-01  bc 9.63e-03  mom 9.93e-03  cont 8.09e-04  p0 1.18e-13  w[bc=9.9 mom=1.5 cont=11 p0=4.5e+05]  (114s)
+[L-BFGS] it    500  loss 9.745e-02  bc 8.77e-03  mom 5.73e-03  cont 2.08e-04  p0 2.81e-12  w[bc=9.9 mom=1.5 cont=11 p0=4.5e+05]  (141s)
+[L-BFGS] it   1000  loss 9.053e-02  bc 8.06e-03  mom 6.38e-03  cont 1.35e-04  p0 8.23e-13  w[bc=9.9 mom=1.5 cont=11 p0=4.5e+05]  (168s)
+[L-BFGS] it   1500  loss 8.900e-02  bc 8.00e-03  mom 6.05e-03  cont 9.36e-05  p0 6.80e-14  w[bc=9.9 mom=1.5 cont=11 p0=4.5e+05]  (195s)
+[L-BFGS final] it   1501  loss 8.900e-02  bc 8.00e-03  mom 6.05e-03  cont 9.36e-05  p0 6.80e-14  w[bc=9.9 mom=1.5 cont=11 p0=4.5e+05]  (195s)
+Training time: 195.0s
+{
+  "L2 rel. u": "5.03e-01",
+  "L2 rel. v": "9.84e-01",
+  "max|u-Ghia|": "0.205",
+  "max|v-Ghia|": "0.275",
+  "L2 rel. u (vs tapa unif.)": "5.03e-01",
+  "L2 rel. v (vs tapa unif.)": "9.84e-01"
+}

@@ -1,0 +1,60 @@
+Opciones de línea de comandos y dónde están documentadas
+
+fase1_oscilador.py                   --adam-iters       teoria.md
+fase1_oscilador.py                   --lbfgs-iters      README.md, teoria.md
+fase1_oscilador.py                   --n-f              teoria.md
+fase1_oscilador.py                   --soft             README.md, teoria.md
+fase1_oscilador.py                   --seeds            README.md, teoria.md
+fase2_burgers.py                     --adam-iters       teoria.md
+fase2_burgers.py                     --lbfgs-iters      README.md, teoria.md
+fase2_burgers.py                     --n-f              teoria.md
+fase2_burgers.py                     --hard             README.md, teoria.md
+fase2_burgers.py                     --rad              README.md, teoria.md
+fase2_burgers.py                     --resample-every   teoria.md
+fase2_burgers.py                     --seeds            README.md, teoria.md
+fase3_burgers_inverso.py             --n-data           README.md, teoria.md
+fase3_burgers_inverso.py             --noise            README.md, teoria.md
+fase3_burgers_inverso.py             --adam-iters       teoria.md
+fase3_burgers_inverso.py             --lbfgs-iters      README.md, teoria.md
+fase3_burgers_inverso.py             --n-f              teoria.md
+fase3_burgers_inverso.py             --rad              README.md, teoria.md
+fase3_burgers_inverso.py             --adaptive         README.md, teoria.md
+fase3_burgers_inverso.py             --seeds            README.md, teoria.md
+fase3b_regresion_vs_pinn.py          --noise            README.md, teoria.md
+fase3b_regresion_vs_pinn.py          --seeds            README.md, teoria.md
+fase3b_regresion_vs_pinn.py          --adam-iters       teoria.md
+fase3b_regresion_vs_pinn.py          --lbfgs-iters      README.md, teoria.md
+fase3b_regresion_vs_pinn.py          --n-data           README.md, teoria.md
+fase3b_regresion_vs_pinn.py          --rad              README.md, teoria.md
+fase3b_regresion_vs_pinn.py          --plot-only        README.md, teoria.md
+fase4_cavidad.py                     --adam-iters       teoria.md
+fase4_cavidad.py                     --lbfgs-iters      README.md, teoria.md
+fase4_cavidad.py                     --n-f              teoria.md
+fase4_cavidad.py                     --n-b              teoria.md
+fase4_cavidad.py                     --width            teoria.md
+fase4_cavidad.py                     --depth            teoria.md
+fase4_cavidad.py                     --w-bc             teoria.md
+fase4_cavidad.py                     --lid              README.md, teoria.md
+fase4_cavidad.py                     --rad              README.md, teoria.md
+fase4_cavidad.py                     --adaptive         README.md, teoria.md
+fase4_cavidad.py                     --psi              README.md, teoria.md
+fase4_cavidad.py                     --tag              README.md, teoria.md
+fase4_cavidad.py                     --load             README.md, teoria.md
+fase4_cavidad.py                     --seeds            README.md, teoria.md
+comparacion/estudio_fase3.py         --seeds            README.md, teoria.md
+comparacion/estudio_fase3.py         --variantes        teoria.md
+comparacion/estudio_fase3.py         --n-data           README.md, teoria.md
+comparacion/estudio_fase3.py         --noise            README.md, teoria.md
+comparacion/estudio_fase3.py         --out              teoria.md
+comparacion/robustez_fase3.py        --seeds            README.md, teoria.md
+comparacion/robustez_fase3.py        --stages           teoria.md
+comparacion/robustez_fase3.py        --adam-iters       teoria.md
+comparacion/robustez_fase3.py        --lbfgs-iters      README.md, teoria.md
+comparacion/robustez_fase3.py        --n-f              teoria.md
+comparacion/robustez_fase3.py        --out              teoria.md
+comparacion/robustez_fase3.py        --fig              teoria.md
+comparacion/robustez_fase3.py        --summary          teoria.md
+comparacion/robustez_fase3.py        --plot-only        README.md, teoria.md
+comparacion/robustez_fase3.py        --run-one          teoria.md
+
+Sin documentar: 0

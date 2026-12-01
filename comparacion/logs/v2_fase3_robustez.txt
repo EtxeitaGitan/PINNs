@@ -1,0 +1,1294 @@
+70 ejecuciones pendientes
+
+===== [1/70] etapa 1: original/n2000/ruido0/seed0
+[Adam] it      0  loss 4.975e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (4s)
+[Adam] it   1000  loss 1.100e-02  datos 9.32e-03  pde 1.68e-03  lambda1 0.4559  nu 0.00365  (25s)
+[Adam] it   1999  loss 4.848e-03  datos 3.21e-03  pde 1.63e-03  lambda1 0.7032  nu 0.00461  (46s)
+[L-BFGS] it      0  loss 4.844e-03  datos 3.22e-03  pde 1.63e-03  lambda1 0.7032  nu 0.00461  (46s)
+[L-BFGS] it   1000  loss 9.072e-05  datos 2.16e-05  pde 6.91e-05  lambda1 0.9969  nu 0.00366  (88s)
+[L-BFGS] it   2000  loss 2.443e-05  datos 4.27e-06  pde 2.02e-05  lambda1 0.9985  nu 0.00335  (128s)
+[L-BFGS] it   3000  loss 1.153e-05  datos 2.05e-06  pde 9.48e-06  lambda1 0.9998  nu 0.00329  (165s)
+[L-BFGS final] it   3843  loss 7.164e-06  datos 1.29e-06  pde 5.87e-06  lambda1 1.0002  nu 0.00327  (196s)
+Training time: 196.3s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 1.00021 (real 1)        -> error 0.02 %
+nu      = 0.003265 (real 0.003183) -> error 2.58 %
+Error L2 relativo de la solución reconstruida: 2.28e-03
+{"lambda1_err_pct": 0.021076202392578125, "nu_err_pct": 2.5761437938342633, "l2": 0.0022824460485144837, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [2/70] etapa 1: original/n2000/ruido0/seed1
+[Adam] it      0  loss 5.609e-01  datos 4.56e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.221e-03  datos 6.42e-03  pde 1.80e-03  lambda1 0.5502  nu 0.00385  (23s)
+[Adam] it   1999  loss 2.566e-03  datos 1.70e-03  pde 8.62e-04  lambda1 0.7870  nu 0.00461  (44s)
+[L-BFGS] it      0  loss 2.563e-03  datos 1.70e-03  pde 8.61e-04  lambda1 0.7870  nu 0.00461  (44s)
+[L-BFGS] it   1000  loss 5.225e-05  datos 1.70e-05  pde 3.53e-05  lambda1 0.9957  nu 0.00318  (83s)
+[L-BFGS] it   2000  loss 1.323e-05  datos 2.94e-06  pde 1.03e-05  lambda1 0.9990  nu 0.00320  (121s)
+[L-BFGS] it   3000  loss 5.062e-06  datos 4.96e-07  pde 4.57e-06  lambda1 0.9997  nu 0.00319  (157s)
+[L-BFGS] it   4000  loss 2.530e-06  datos 2.18e-07  pde 2.31e-06  lambda1 0.9999  nu 0.00320  (195s)
+[L-BFGS] it   5000  loss 1.490e-06  datos 1.40e-07  pde 1.35e-06  lambda1 1.0000  nu 0.00318  (237s)
+[L-BFGS final] it   5035  loss 1.473e-06  datos 1.37e-07  pde 1.34e-06  lambda1 1.0001  nu 0.00318  (238s)
+Training time: 238.5s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 1.00005 (real 1)        -> error 0.01 %
+nu      = 0.003183 (real 0.003183) -> error 0.01 %
+Error L2 relativo de la solución reconstruida: 6.41e-04
+{"lambda1_err_pct": 0.005340576171875, "nu_err_pct": 0.007801094984924265, "l2": 0.0006410434455951693, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [3/70] etapa 1: original/n2000/ruido0/seed2
+
+===== Reanudación: Mon Nov 30 11:11:12     2026
+68 ejecuciones pendientes
+
+===== [1/68] etapa 1: original/n2000/ruido0/seed2
+[Adam] it      0  loss 3.383e-01  datos 3.37e-01  pde 1.71e-03  lambda1 0.0010  nu 0.00248  (3s)
+[Adam] it   1000  loss 8.788e-03  datos 6.83e-03  pde 1.96e-03  lambda1 0.5475  nu 0.00316  (23s)
+[Adam] it   1999  loss 3.381e-03  datos 1.86e-03  pde 1.52e-03  lambda1 0.7872  nu 0.00408  (44s)
+[L-BFGS] it      0  loss 3.260e-03  datos 1.96e-03  pde 1.30e-03  lambda1 0.7872  nu 0.00408  (44s)
+[L-BFGS] it   1000  loss 5.154e-05  datos 1.19e-05  pde 3.96e-05  lambda1 0.9976  nu 0.00334  (82s)
+[L-BFGS] it   2000  loss 1.548e-05  datos 2.99e-06  pde 1.25e-05  lambda1 0.9979  nu 0.00325  (119s)
+[L-BFGS] it   3000  loss 7.114e-06  datos 7.32e-07  pde 6.38e-06  lambda1 0.9992  nu 0.00321  (159s)
+[L-BFGS] it   4000  loss 3.823e-06  datos 2.92e-07  pde 3.53e-06  lambda1 0.9995  nu 0.00320  (198s)
+[L-BFGS final] it   4466  loss 3.096e-06  datos 2.26e-07  pde 2.87e-06  lambda1 0.9997  nu 0.00320  (216s)
+Training time: 215.6s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99974 (real 1)        -> error 0.03 %
+nu      = 0.003199 (real 0.003183) -> error 0.49 %
+Error L2 relativo de la solución reconstruida: 8.16e-04
+{"lambda1_err_pct": 0.026035308837890625, "nu_err_pct": 0.49136118284182323, "l2": 0.0008157886597276267, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [2/68] etapa 1: original/n2000/ruido0/seed3
+[Adam] it      0  loss 4.509e-01  datos 3.16e-01  pde 1.35e-01  lambda1 0.0010  nu 0.00248  (3s)
+[Adam] it   1000  loss 8.056e-03  datos 6.35e-03  pde 1.70e-03  lambda1 0.5745  nu 0.00449  (23s)
+[Adam] it   1999  loss 2.482e-03  datos 1.76e-03  pde 7.26e-04  lambda1 0.8095  nu 0.00542  (43s)
+[L-BFGS] it      0  loss 2.449e-03  datos 1.75e-03  pde 6.99e-04  lambda1 0.8095  nu 0.00542  (43s)
+[L-BFGS] it   1000  loss 7.333e-05  datos 1.80e-05  pde 5.54e-05  lambda1 0.9949  nu 0.00333  (78s)
+[L-BFGS] it   2000  loss 1.712e-05  datos 2.37e-06  pde 1.48e-05  lambda1 0.9987  nu 0.00323  (112s)
+[L-BFGS] it   3000  loss 6.305e-06  datos 4.41e-07  pde 5.86e-06  lambda1 1.0002  nu 0.00322  (147s)
+[L-BFGS] it   4000  loss 3.599e-06  datos 1.88e-07  pde 3.41e-06  lambda1 0.9995  nu 0.00320  (181s)
+[L-BFGS final] it   4044  loss 3.522e-06  datos 1.82e-07  pde 3.34e-06  lambda1 0.9993  nu 0.00320  (182s)
+Training time: 182.5s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99935 (real 1)        -> error 0.07 %
+nu      = 0.003200 (real 0.003183) -> error 0.54 %
+Error L2 relativo de la solución reconstruida: 7.19e-04
+{"lambda1_err_pct": 0.06541013717651367, "nu_err_pct": 0.5353145565334051, "l2": 0.0007194033730032865, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [3/68] etapa 1: original/n2000/ruido0/seed4
+[Adam] it      0  loss 4.469e-01  datos 3.30e-01  pde 1.17e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 6.116e-03  datos 4.83e-03  pde 1.28e-03  lambda1 0.6390  nu 0.00458  (22s)
+[Adam] it   1999  loss 2.180e-03  datos 1.18e-03  pde 1.00e-03  lambda1 0.8865  nu 0.00525  (43s)
+[L-BFGS] it      0  loss 1.729e-03  datos 1.15e-03  pde 5.81e-04  lambda1 0.8865  nu 0.00525  (43s)
+[L-BFGS] it   1000  loss 4.856e-05  datos 8.65e-06  pde 3.99e-05  lambda1 0.9947  nu 0.00321  (84s)
+[L-BFGS] it   2000  loss 1.317e-05  datos 1.88e-06  pde 1.13e-05  lambda1 0.9980  nu 0.00323  (123s)
+[L-BFGS] it   3000  loss 5.032e-06  datos 7.32e-07  pde 4.30e-06  lambda1 0.9997  nu 0.00321  (162s)
+[L-BFGS] it   4000  loss 2.842e-06  datos 3.76e-07  pde 2.47e-06  lambda1 0.9994  nu 0.00319  (199s)
+[L-BFGS] it   5000  loss 1.819e-06  datos 1.88e-07  pde 1.63e-06  lambda1 0.9999  nu 0.00319  (237s)
+[L-BFGS final] it   5323  loss 1.601e-06  datos 1.45e-07  pde 1.46e-06  lambda1 0.9997  nu 0.00319  (249s)
+Training time: 249.4s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99967 (real 1)        -> error 0.03 %
+nu      = 0.003186 (real 0.003183) -> error 0.09 %
+Error L2 relativo de la solución reconstruida: 6.47e-04
+{"lambda1_err_pct": 0.03250241279602051, "nu_err_pct": 0.09371079053542393, "l2": 0.0006469582693327394, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [4/68] etapa 1: original/n2000/ruido0/seed5
+[Adam] it      0  loss 3.635e-01  datos 3.62e-01  pde 1.55e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.286e-03  datos 7.57e-03  pde 1.72e-03  lambda1 0.5137  nu 0.00329  (22s)
+[Adam] it   1999  loss 3.377e-03  datos 2.37e-03  pde 1.00e-03  lambda1 0.7384  nu 0.00424  (41s)
+[L-BFGS] it      0  loss 3.369e-03  datos 2.38e-03  pde 9.91e-04  lambda1 0.7384  nu 0.00424  (41s)
+[L-BFGS] it   1000  loss 5.692e-05  datos 1.06e-05  pde 4.63e-05  lambda1 0.9945  nu 0.00348  (80s)
+[L-BFGS] it   2000  loss 1.337e-05  datos 1.32e-06  pde 1.21e-05  lambda1 0.9965  nu 0.00322  (119s)
+[L-BFGS] it   3000  loss 6.424e-06  datos 5.24e-07  pde 5.90e-06  lambda1 0.9989  nu 0.00321  (157s)
+[L-BFGS] it   4000  loss 3.703e-06  datos 2.42e-07  pde 3.46e-06  lambda1 1.0000  nu 0.00322  (197s)
+[L-BFGS final] it   4693  loss 2.784e-06  datos 1.92e-07  pde 2.59e-06  lambda1 0.9995  nu 0.00318  (222s)
+Training time: 221.8s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99947 (real 1)        -> error 0.05 %
+nu      = 0.003181 (real 0.003183) -> error 0.06 %
+Error L2 relativo de la solución reconstruida: 7.39e-04
+{"lambda1_err_pct": 0.05340576171875, "nu_err_pct": 0.06037837075378598, "l2": 0.0007389202553004787, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [5/68] etapa 1: original/n2000/ruido0/seed6
+[Adam] it      0  loss 4.198e-01  datos 3.50e-01  pde 7.02e-02  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.715e-03  datos 7.36e-03  pde 2.35e-03  lambda1 0.5723  nu 0.00455  (21s)
+[Adam] it   1999  loss 4.670e-03  datos 3.08e-03  pde 1.59e-03  lambda1 0.7366  nu 0.00483  (39s)
+[L-BFGS] it      0  loss 4.666e-03  datos 3.08e-03  pde 1.59e-03  lambda1 0.7366  nu 0.00483  (39s)
+[L-BFGS] it   1000  loss 7.854e-05  datos 2.13e-05  pde 5.73e-05  lambda1 0.9920  nu 0.00339  (75s)
+[L-BFGS] it   2000  loss 2.176e-05  datos 5.60e-06  pde 1.62e-05  lambda1 0.9979  nu 0.00324  (117s)
+[L-BFGS] it   3000  loss 8.919e-06  datos 1.41e-06  pde 7.51e-06  lambda1 0.9987  nu 0.00321  (158s)
+[L-BFGS] it   4000  loss 5.567e-06  datos 4.88e-07  pde 5.08e-06  lambda1 0.9994  nu 0.00321  (197s)
+[L-BFGS final] it   4513  loss 4.387e-06  datos 3.92e-07  pde 3.99e-06  lambda1 0.9997  nu 0.00320  (218s)
+Training time: 217.7s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99965 (real 1)        -> error 0.03 %
+nu      = 0.003198 (real 0.003183) -> error 0.48 %
+Error L2 relativo de la solución reconstruida: 1.20e-03
+{"lambda1_err_pct": 0.034552812576293945, "nu_err_pct": 0.47871425604655865, "l2": 0.001196896437135379, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [6/68] etapa 1: original/n2000/ruido0/seed7
+[Adam] it      0  loss 3.566e-01  datos 3.55e-01  pde 1.43e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.424e-03  datos 6.15e-03  pde 1.27e-03  lambda1 0.5439  nu 0.00319  (21s)
+[Adam] it   1999  loss 2.085e-03  datos 1.30e-03  pde 7.88e-04  lambda1 0.8029  nu 0.00379  (40s)
+[L-BFGS] it      0  loss 2.083e-03  datos 1.30e-03  pde 7.88e-04  lambda1 0.8029  nu 0.00379  (40s)
+[L-BFGS] it   1000  loss 5.757e-05  datos 1.07e-05  pde 4.68e-05  lambda1 0.9946  nu 0.00338  (80s)
+[L-BFGS] it   2000  loss 1.197e-05  datos 1.83e-06  pde 1.01e-05  lambda1 0.9979  nu 0.00327  (119s)
+[L-BFGS] it   3000  loss 4.900e-06  datos 7.37e-07  pde 4.16e-06  lambda1 0.9992  nu 0.00322  (158s)
+[L-BFGS final] it   3519  loss 3.579e-06  datos 5.47e-07  pde 3.03e-06  lambda1 0.9999  nu 0.00321  (179s)
+Training time: 178.6s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99991 (real 1)        -> error 0.01 %
+nu      = 0.003206 (real 0.003183) -> error 0.72 %
+Error L2 relativo de la solución reconstruida: 1.31e-03
+{"lambda1_err_pct": 0.008684396743774414, "nu_err_pct": 0.7208198835748773, "l2": 0.0013066069582672393, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [7/68] etapa 1: original/n2000/ruido0/seed8
+[Adam] it      0  loss 9.575e-01  datos 3.87e-01  pde 5.71e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.840e-03  datos 6.87e-03  pde 1.97e-03  lambda1 0.5569  nu 0.00454  (21s)
+[Adam] it   1999  loss 3.721e-03  datos 1.37e-03  pde 2.35e-03  lambda1 0.8447  nu 0.00560  (40s)
+[L-BFGS] it      0  loss 2.416e-03  datos 1.34e-03  pde 1.08e-03  lambda1 0.8447  nu 0.00560  (40s)
+[L-BFGS] it   1000  loss 7.015e-05  datos 1.78e-05  pde 5.24e-05  lambda1 0.9938  nu 0.00334  (79s)
+[L-BFGS] it   2000  loss 2.413e-05  datos 5.92e-06  pde 1.82e-05  lambda1 0.9974  nu 0.00331  (119s)
+[L-BFGS] it   3000  loss 1.222e-05  datos 2.62e-06  pde 9.60e-06  lambda1 0.9985  nu 0.00321  (158s)
+[L-BFGS] it   4000  loss 6.654e-06  datos 1.24e-06  pde 5.41e-06  lambda1 0.9993  nu 0.00323  (197s)
+[L-BFGS] it   5000  loss 4.133e-06  datos 4.53e-07  pde 3.68e-06  lambda1 0.9991  nu 0.00318  (237s)
+[L-BFGS final] it   5643  loss 3.193e-06  datos 2.52e-07  pde 2.94e-06  lambda1 0.9995  nu 0.00320  (262s)
+Training time: 261.6s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99949 (real 1)        -> error 0.05 %
+nu      = 0.003203 (real 0.003183) -> error 0.64 %
+Error L2 relativo de la solución reconstruida: 8.55e-04
+{"lambda1_err_pct": 0.050759315490722656, "nu_err_pct": 0.6372872612487224, "l2": 0.0008548700112230814, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [8/68] etapa 1: original/n2000/ruido0/seed9
+[Adam] it      0  loss 5.933e-01  datos 4.26e-01  pde 1.68e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.006e-02  datos 7.99e-03  pde 2.07e-03  lambda1 0.5092  nu 0.00374  (21s)
+[Adam] it   1999  loss 4.220e-03  datos 2.83e-03  pde 1.39e-03  lambda1 0.7278  nu 0.00462  (39s)
+[L-BFGS] it      0  loss 4.156e-03  datos 2.87e-03  pde 1.29e-03  lambda1 0.7278  nu 0.00462  (39s)
+[L-BFGS] it   1000  loss 7.048e-05  datos 1.46e-05  pde 5.58e-05  lambda1 0.9922  nu 0.00336  (77s)
+[L-BFGS] it   2000  loss 2.571e-05  datos 5.45e-06  pde 2.03e-05  lambda1 0.9973  nu 0.00327  (117s)
+[L-BFGS] it   3000  loss 1.239e-05  datos 2.47e-06  pde 9.91e-06  lambda1 0.9993  nu 0.00322  (155s)
+[L-BFGS] it   4000  loss 7.699e-06  datos 1.13e-06  pde 6.57e-06  lambda1 0.9993  nu 0.00321  (194s)
+[L-BFGS final] it   4547  loss 5.996e-06  datos 7.54e-07  pde 5.24e-06  lambda1 0.9992  nu 0.00320  (214s)
+Training time: 214.4s
+
+Ruido 0 %, 2000 medidas
+lambda1 = 0.99922 (real 1)        -> error 0.08 %
+nu      = 0.003201 (real 0.003183) -> error 0.56 %
+Error L2 relativo de la solución reconstruida: 1.46e-03
+{"lambda1_err_pct": 0.07815361022949219, "nu_err_pct": 0.5605279496295745, "l2": 0.0014636293470898672, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [9/68] etapa 1: original/n2000/ruido1/seed0
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.088e-02  datos 9.18e-03  pde 1.71e-03  lambda1 0.4626  nu 0.00365  (21s)
+[Adam] it   1999  loss 4.889e-03  datos 3.18e-03  pde 1.71e-03  lambda1 0.7086  nu 0.00468  (40s)
+[L-BFGS] it      0  loss 4.785e-03  datos 3.22e-03  pde 1.57e-03  lambda1 0.7086  nu 0.00468  (40s)
+[L-BFGS] it   1000  loss 1.316e-04  datos 5.97e-05  pde 7.19e-05  lambda1 0.9946  nu 0.00368  (80s)
+[L-BFGS] it   2000  loss 6.331e-05  datos 3.97e-05  pde 2.37e-05  lambda1 1.0006  nu 0.00337  (119s)
+[L-BFGS final] it   2784  loss 4.890e-05  datos 3.81e-05  pde 1.07e-05  lambda1 0.9988  nu 0.00327  (151s)
+Training time: 150.5s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99876 (real 1)        -> error 0.12 %
+nu      = 0.003273 (real 0.003183) -> error 2.83 %
+Error L2 relativo de la solución reconstruida: 3.01e-03
+{"lambda1_err_pct": 0.1243293285369873, "nu_err_pct": 2.8259955725923014, "l2": 0.003014206853116816, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [10/68] etapa 1: original/n2000/ruido1/seed1
+[Adam] it      0  loss 5.610e-01  datos 4.56e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.052e-02  datos 6.65e-03  pde 3.87e-03  lambda1 0.5493  nu 0.00384  (21s)
+[Adam] it   1999  loss 2.740e-03  datos 1.91e-03  pde 8.25e-04  lambda1 0.7803  nu 0.00462  (39s)
+[L-BFGS] it      0  loss 3.034e-03  datos 1.87e-03  pde 1.16e-03  lambda1 0.7803  nu 0.00462  (39s)
+[L-BFGS] it   1000  loss 9.258e-05  datos 5.54e-05  pde 3.72e-05  lambda1 0.9940  nu 0.00323  (77s)
+[L-BFGS] it   2000  loss 5.119e-05  datos 4.11e-05  pde 1.01e-05  lambda1 0.9996  nu 0.00325  (117s)
+[L-BFGS] it   3000  loss 4.272e-05  datos 3.86e-05  pde 4.15e-06  lambda1 0.9996  nu 0.00323  (155s)
+[L-BFGS] it   4000  loss 4.044e-05  datos 3.81e-05  pde 2.29e-06  lambda1 0.9998  nu 0.00322  (195s)
+[L-BFGS final] it   4739  loss 3.966e-05  datos 3.81e-05  pde 1.55e-06  lambda1 1.0001  nu 0.00321  (224s)
+Training time: 224.0s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00005 (real 1)        -> error 0.01 %
+nu      = 0.003212 (real 0.003183) -> error 0.90 %
+Error L2 relativo de la solución reconstruida: 1.25e-03
+{"lambda1_err_pct": 0.005054473876953125, "nu_err_pct": 0.8967065242451678, "l2": 0.0012531805170696506, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [11/68] etapa 1: original/n2000/ruido1/seed2
+[Adam] it      0  loss 3.385e-01  datos 3.37e-01  pde 1.71e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.993e-03  datos 6.53e-03  pde 1.46e-03  lambda1 0.5441  nu 0.00315  (21s)
+[Adam] it   1999  loss 4.212e-03  datos 2.16e-03  pde 2.05e-03  lambda1 0.7675  nu 0.00391  (39s)
+[L-BFGS] it      0  loss 3.150e-03  datos 2.13e-03  pde 1.02e-03  lambda1 0.7675  nu 0.00391  (39s)
+[L-BFGS] it   1000  loss 9.175e-05  datos 5.08e-05  pde 4.09e-05  lambda1 0.9935  nu 0.00336  (81s)
+[L-BFGS] it   2000  loss 5.412e-05  datos 4.10e-05  pde 1.31e-05  lambda1 0.9961  nu 0.00325  (121s)
+[L-BFGS] it   3000  loss 4.495e-05  datos 3.84e-05  pde 6.55e-06  lambda1 0.9979  nu 0.00320  (159s)
+[L-BFGS] it   4000  loss 4.147e-05  datos 3.79e-05  pde 3.53e-06  lambda1 0.9980  nu 0.00318  (198s)
+[L-BFGS final] it   4005  loss 4.147e-05  datos 3.79e-05  pde 3.53e-06  lambda1 0.9980  nu 0.00318  (198s)
+Training time: 198.3s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99796 (real 1)        -> error 0.20 %
+nu      = 0.003180 (real 0.003183) -> error 0.09 %
+Error L2 relativo de la solución reconstruida: 1.37e-03
+{"lambda1_err_pct": 0.2036750316619873, "nu_err_pct": 0.08634516666077806, "l2": 0.0013737325154462275, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [12/68] etapa 1: original/n2000/ruido1/seed3
+[Adam] it      0  loss 4.510e-01  datos 3.16e-01  pde 1.35e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.196e-03  datos 6.46e-03  pde 1.74e-03  lambda1 0.5730  nu 0.00450  (22s)
+[Adam] it   1999  loss 2.456e-03  datos 1.76e-03  pde 6.96e-04  lambda1 0.8124  nu 0.00544  (40s)
+[L-BFGS] it      0  loss 2.452e-03  datos 1.75e-03  pde 6.98e-04  lambda1 0.8124  nu 0.00544  (40s)
+[L-BFGS] it   1000  loss 1.117e-04  datos 5.42e-05  pde 5.76e-05  lambda1 0.9931  nu 0.00330  (76s)
+[L-BFGS] it   2000  loss 5.434e-05  datos 3.87e-05  pde 1.56e-05  lambda1 0.9990  nu 0.00322  (115s)
+[L-BFGS] it   3000  loss 4.297e-05  datos 3.67e-05  pde 6.27e-06  lambda1 0.9994  nu 0.00321  (153s)
+[L-BFGS] it   4000  loss 4.005e-05  datos 3.65e-05  pde 3.56e-06  lambda1 0.9991  nu 0.00319  (192s)
+[L-BFGS final] it   4254  loss 3.977e-05  datos 3.64e-05  pde 3.36e-06  lambda1 0.9993  nu 0.00318  (201s)
+Training time: 200.7s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99931 (real 1)        -> error 0.07 %
+nu      = 0.003176 (real 0.003183) -> error 0.21 %
+Error L2 relativo de la solución reconstruida: 1.02e-03
+{"lambda1_err_pct": 0.06924271583557129, "nu_err_pct": 0.21094189947196204, "l2": 0.0010242817609251163, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [13/68] etapa 1: original/n2000/ruido1/seed4
+[Adam] it      0  loss 4.469e-01  datos 3.30e-01  pde 1.17e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 6.145e-03  datos 4.98e-03  pde 1.17e-03  lambda1 0.6374  nu 0.00459  (21s)
+[Adam] it   1999  loss 1.634e-03  datos 1.12e-03  pde 5.16e-04  lambda1 0.8861  nu 0.00529  (39s)
+[L-BFGS] it      0  loss 1.634e-03  datos 1.12e-03  pde 5.12e-04  lambda1 0.8861  nu 0.00529  (39s)
+[L-BFGS] it   1000  loss 8.039e-05  datos 4.02e-05  pde 4.02e-05  lambda1 0.9946  nu 0.00318  (78s)
+[L-BFGS] it   2000  loss 4.616e-05  datos 3.57e-05  pde 1.04e-05  lambda1 0.9984  nu 0.00321  (117s)
+[L-BFGS] it   3000  loss 3.902e-05  datos 3.48e-05  pde 4.25e-06  lambda1 0.9995  nu 0.00320  (157s)
+[L-BFGS final] it   3877  loss 3.709e-05  datos 3.46e-05  pde 2.49e-06  lambda1 0.9994  nu 0.00318  (191s)
+Training time: 191.1s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99944 (real 1)        -> error 0.06 %
+nu      = 0.003179 (real 0.003183) -> error 0.14 %
+Error L2 relativo de la solución reconstruida: 1.43e-03
+{"lambda1_err_pct": 0.05576014518737793, "nu_err_pct": 0.14092664019823578, "l2": 0.0014328754127288477, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [14/68] etapa 1: original/n2000/ruido1/seed5
+[Adam] it      0  loss 3.635e-01  datos 3.62e-01  pde 1.55e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.179e-03  datos 7.46e-03  pde 1.72e-03  lambda1 0.5151  nu 0.00330  (21s)
+[Adam] it   1999  loss 3.030e-03  datos 2.12e-03  pde 9.09e-04  lambda1 0.7587  nu 0.00449  (39s)
+[L-BFGS] it      0  loss 3.025e-03  datos 2.12e-03  pde 9.07e-04  lambda1 0.7587  nu 0.00449  (39s)
+[L-BFGS] it   1000  loss 9.292e-05  datos 4.82e-05  pde 4.47e-05  lambda1 0.9965  nu 0.00351  (78s)
+[L-BFGS] it   2000  loss 5.022e-05  datos 3.87e-05  pde 1.15e-05  lambda1 0.9985  nu 0.00326  (119s)
+[L-BFGS] it   3000  loss 4.406e-05  datos 3.84e-05  pde 5.68e-06  lambda1 1.0001  nu 0.00324  (158s)
+[L-BFGS final] it   3799  loss 4.194e-05  datos 3.82e-05  pde 3.74e-06  lambda1 1.0003  nu 0.00324  (191s)
+Training time: 190.6s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00035 (real 1)        -> error 0.03 %
+nu      = 0.003244 (real 0.003183) -> error 1.93 %
+Error L2 relativo de la solución reconstruida: 1.51e-03
+{"lambda1_err_pct": 0.03495216369628906, "nu_err_pct": 1.9267471438571746, "l2": 0.001514054690732695, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [15/68] etapa 1: original/n2000/ruido1/seed6
+[Adam] it      0  loss 4.197e-01  datos 3.50e-01  pde 7.02e-02  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.531e-03  datos 7.04e-03  pde 2.50e-03  lambda1 0.5866  nu 0.00455  (21s)
+[Adam] it   1999  loss 4.598e-03  datos 3.01e-03  pde 1.59e-03  lambda1 0.7452  nu 0.00483  (40s)
+[L-BFGS] it      0  loss 4.594e-03  datos 3.01e-03  pde 1.59e-03  lambda1 0.7452  nu 0.00483  (40s)
+[L-BFGS] it   1000  loss 1.170e-04  datos 6.06e-05  pde 5.64e-05  lambda1 0.9911  nu 0.00341  (77s)
+[L-BFGS] it   2000  loss 5.951e-05  datos 4.35e-05  pde 1.60e-05  lambda1 0.9999  nu 0.00322  (117s)
+[L-BFGS] it   3000  loss 4.743e-05  datos 3.99e-05  pde 7.48e-06  lambda1 0.9992  nu 0.00319  (156s)
+[L-BFGS final] it   3386  loss 4.609e-05  datos 3.95e-05  pde 6.56e-06  lambda1 0.9995  nu 0.00319  (169s)
+Training time: 168.7s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99949 (real 1)        -> error 0.05 %
+nu      = 0.003187 (real 0.003183) -> error 0.13 %
+Error L2 relativo de la solución reconstruida: 2.20e-03
+{"lambda1_err_pct": 0.05110502243041992, "nu_err_pct": 0.127562714889666, "l2": 0.002201813418677953, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [16/68] etapa 1: original/n2000/ruido1/seed7
+[Adam] it      0  loss 3.567e-01  datos 3.55e-01  pde 1.43e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.577e-03  datos 6.27e-03  pde 1.31e-03  lambda1 0.5415  nu 0.00314  (20s)
+[Adam] it   1999  loss 2.197e-03  datos 1.38e-03  pde 8.15e-04  lambda1 0.8000  nu 0.00375  (39s)
+[L-BFGS] it      0  loss 2.169e-03  datos 1.38e-03  pde 7.90e-04  lambda1 0.8000  nu 0.00375  (39s)
+[L-BFGS] it   1000  loss 9.757e-05  datos 4.83e-05  pde 4.93e-05  lambda1 0.9982  nu 0.00342  (75s)
+[L-BFGS] it   2000  loss 4.984e-05  datos 3.85e-05  pde 1.13e-05  lambda1 0.9996  nu 0.00327  (115s)
+[L-BFGS] it   3000  loss 4.171e-05  datos 3.73e-05  pde 4.39e-06  lambda1 1.0006  nu 0.00323  (157s)
+[L-BFGS] it   4000  loss 3.938e-05  datos 3.71e-05  pde 2.33e-06  lambda1 1.0014  nu 0.00320  (196s)
+[L-BFGS] it   5000  loss 3.846e-05  datos 3.68e-05  pde 1.61e-06  lambda1 1.0014  nu 0.00321  (232s)
+[L-BFGS final] it   5122  loss 3.840e-05  datos 3.68e-05  pde 1.56e-06  lambda1 1.0011  nu 0.00321  (237s)
+Training time: 237.0s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00111 (real 1)        -> error 0.11 %
+nu      = 0.003210 (real 0.003183) -> error 0.84 %
+Error L2 relativo de la solución reconstruida: 1.41e-03
+{"lambda1_err_pct": 0.11132955551147461, "nu_err_pct": 0.835958851003599, "l2": 0.001411598084001977, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [17/68] etapa 1: original/n2000/ruido1/seed8
+[Adam] it      0  loss 9.577e-01  datos 3.87e-01  pde 5.71e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.824e-03  datos 6.86e-03  pde 1.96e-03  lambda1 0.5584  nu 0.00454  (21s)
+[Adam] it   1999  loss 2.017e-03  datos 1.40e-03  pde 6.14e-04  lambda1 0.8416  nu 0.00557  (39s)
+[L-BFGS] it      0  loss 2.018e-03  datos 1.39e-03  pde 6.25e-04  lambda1 0.8416  nu 0.00557  (39s)
+[L-BFGS] it   1000  loss 1.093e-04  datos 5.48e-05  pde 5.46e-05  lambda1 0.9950  nu 0.00334  (78s)
+[L-BFGS] it   2000  loss 6.002e-05  datos 4.22e-05  pde 1.79e-05  lambda1 0.9978  nu 0.00329  (117s)
+[L-BFGS] it   3000  loss 4.931e-05  datos 3.96e-05  pde 9.71e-06  lambda1 0.9985  nu 0.00319  (158s)
+[L-BFGS] it   4000  loss 4.345e-05  datos 3.78e-05  pde 5.67e-06  lambda1 0.9990  nu 0.00320  (195s)
+[L-BFGS] it   5000  loss 4.114e-05  datos 3.73e-05  pde 3.85e-06  lambda1 0.9990  nu 0.00318  (234s)
+[L-BFGS final] it   5528  loss 4.033e-05  datos 3.71e-05  pde 3.23e-06  lambda1 0.9991  nu 0.00319  (255s)
+Training time: 255.0s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99906 (real 1)        -> error 0.09 %
+nu      = 0.003190 (real 0.003183) -> error 0.22 %
+Error L2 relativo de la solución reconstruida: 1.21e-03
+{"lambda1_err_pct": 0.09412169456481934, "nu_err_pct": 0.21764189562054134, "l2": 0.0012111212300877471, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [18/68] etapa 1: original/n2000/ruido1/seed9
+[Adam] it      0  loss 5.931e-01  datos 4.25e-01  pde 1.68e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.697e-03  datos 7.77e-03  pde 1.92e-03  lambda1 0.5121  nu 0.00373  (20s)
+[Adam] it   1999  loss 6.035e-03  datos 3.07e-03  pde 2.97e-03  lambda1 0.7297  nu 0.00459  (39s)
+[L-BFGS] it      0  loss 4.325e-03  datos 2.91e-03  pde 1.41e-03  lambda1 0.7297  nu 0.00459  (39s)
+[L-BFGS] it   1000  loss 1.117e-04  datos 5.37e-05  pde 5.81e-05  lambda1 0.9892  nu 0.00341  (76s)
+[L-BFGS] it   2000  loss 6.457e-05  datos 4.23e-05  pde 2.22e-05  lambda1 0.9963  nu 0.00329  (116s)
+[L-BFGS] it   3000  loss 4.989e-05  datos 3.93e-05  pde 1.06e-05  lambda1 0.9977  nu 0.00326  (155s)
+[L-BFGS final] it   3866  loss 4.480e-05  datos 3.81e-05  pde 6.67e-06  lambda1 0.9978  nu 0.00323  (189s)
+Training time: 189.2s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99783 (real 1)        -> error 0.22 %
+nu      = 0.003228 (real 0.003183) -> error 1.40 %
+Error L2 relativo de la solución reconstruida: 2.20e-03
+{"lambda1_err_pct": 0.2172529697418213, "nu_err_pct": 1.3979168873828893, "l2": 0.002203023353611696, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [19/68] etapa 1: original/n2000/ruido5/seed0
+[Adam] it      0  loss 4.985e-01  datos 3.81e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.202e-02  datos 1.04e-02  pde 1.65e-03  lambda1 0.4567  nu 0.00364  (22s)
+[Adam] it   1999  loss 5.751e-03  datos 4.20e-03  pde 1.55e-03  lambda1 0.6994  nu 0.00465  (40s)
+[L-BFGS] it      0  loss 5.794e-03  datos 4.18e-03  pde 1.61e-03  lambda1 0.6994  nu 0.00465  (40s)
+[L-BFGS] it   1000  loss 9.968e-04  datos 9.25e-04  pde 7.18e-05  lambda1 0.9954  nu 0.00365  (79s)
+[L-BFGS] it   2000  loss 9.280e-04  datos 9.05e-04  pde 2.26e-05  lambda1 0.9979  nu 0.00329  (120s)
+[L-BFGS] it   3000  loss 9.133e-04  datos 9.03e-04  pde 1.01e-05  lambda1 0.9995  nu 0.00321  (158s)
+[L-BFGS final] it   3429  loss 9.105e-04  datos 9.03e-04  pde 7.75e-06  lambda1 0.9994  nu 0.00322  (174s)
+Training time: 174.0s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 0.99937 (real 1)        -> error 0.06 %
+nu      = 0.003220 (real 0.003183) -> error 1.15 %
+Error L2 relativo de la solución reconstruida: 5.21e-03
+{"lambda1_err_pct": 0.06336569786071777, "nu_err_pct": 1.1541362186538098, "l2": 0.005205079189293692, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [20/68] etapa 1: original/n2000/ruido5/seed1
+[Adam] it      0  loss 5.623e-01  datos 4.58e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.223e-03  datos 7.38e-03  pde 1.84e-03  lambda1 0.5491  nu 0.00386  (21s)
+[Adam] it   1999  loss 3.564e-03  datos 2.69e-03  pde 8.71e-04  lambda1 0.7822  nu 0.00466  (40s)
+[L-BFGS] it      0  loss 3.560e-03  datos 2.69e-03  pde 8.71e-04  lambda1 0.7822  nu 0.00466  (40s)
+[L-BFGS] it   1000  loss 1.008e-03  datos 9.70e-04  pde 3.80e-05  lambda1 0.9982  nu 0.00339  (78s)
+[L-BFGS] it   2000  loss 9.670e-04  datos 9.55e-04  pde 1.21e-05  lambda1 0.9992  nu 0.00333  (118s)
+[L-BFGS] it   3000  loss 9.572e-04  datos 9.51e-04  pde 6.19e-06  lambda1 1.0007  nu 0.00336  (157s)
+[L-BFGS] it   4000  loss 9.537e-04  datos 9.50e-04  pde 3.97e-06  lambda1 1.0003  nu 0.00335  (198s)
+[L-BFGS final] it   4354  loss 9.533e-04  datos 9.50e-04  pde 3.57e-06  lambda1 1.0006  nu 0.00335  (210s)
+Training time: 210.4s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 1.00062 (real 1)        -> error 0.06 %
+nu      = 0.003351 (real 0.003183) -> error 5.27 %
+Error L2 relativo de la solución reconstruida: 5.55e-03
+{"lambda1_err_pct": 0.062394142150878906, "nu_err_pct": 5.2699611449968105, "l2": 0.005546864453308737, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [21/68] etapa 1: original/n2000/ruido5/seed2
+[Adam] it      0  loss 3.402e-01  datos 3.39e-01  pde 1.71e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.631e-03  datos 7.20e-03  pde 1.44e-03  lambda1 0.5467  nu 0.00315  (21s)
+[Adam] it   1999  loss 3.507e-03  datos 2.60e-03  pde 9.06e-04  lambda1 0.7834  nu 0.00396  (39s)
+[L-BFGS] it      0  loss 3.504e-03  datos 2.60e-03  pde 9.06e-04  lambda1 0.7834  nu 0.00396  (39s)
+[L-BFGS] it   1000  loss 9.956e-04  datos 9.55e-04  pde 4.10e-05  lambda1 0.9880  nu 0.00325  (78s)
+[L-BFGS] it   2000  loss 9.584e-04  datos 9.44e-04  pde 1.45e-05  lambda1 0.9917  nu 0.00318  (112s)
+[L-BFGS] it   3000  loss 9.483e-04  datos 9.41e-04  pde 7.13e-06  lambda1 0.9929  nu 0.00314  (153s)
+[L-BFGS] it   4000  loss 9.451e-04  datos 9.41e-04  pde 4.13e-06  lambda1 0.9925  nu 0.00313  (193s)
+[L-BFGS final] it   4031  loss 9.451e-04  datos 9.41e-04  pde 4.14e-06  lambda1 0.9927  nu 0.00313  (195s)
+Training time: 194.6s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 0.99267 (real 1)        -> error 0.73 %
+nu      = 0.003130 (real 0.003183) -> error 1.67 %
+Error L2 relativo de la solución reconstruida: 5.56e-03
+{"lambda1_err_pct": 0.7331430912017822, "nu_err_pct": 1.6724043752502507, "l2": 0.00555796912582689, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [22/68] etapa 1: original/n2000/ruido5/seed3
+[Adam] it      0  loss 4.521e-01  datos 3.17e-01  pde 1.35e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.106e-03  datos 7.39e-03  pde 1.71e-03  lambda1 0.5708  nu 0.00449  (20s)
+[Adam] it   1999  loss 3.340e-03  datos 2.62e-03  pde 7.22e-04  lambda1 0.8143  nu 0.00540  (39s)
+[L-BFGS] it      0  loss 3.337e-03  datos 2.61e-03  pde 7.23e-04  lambda1 0.8143  nu 0.00540  (39s)
+[L-BFGS] it   1000  loss 9.839e-04  datos 9.27e-04  pde 5.70e-05  lambda1 0.9925  nu 0.00329  (77s)
+[L-BFGS] it   2000  loss 9.254e-04  datos 9.09e-04  pde 1.64e-05  lambda1 0.9970  nu 0.00318  (118s)
+[L-BFGS] it   3000  loss 9.135e-04  datos 9.06e-04  pde 7.11e-06  lambda1 0.9972  nu 0.00318  (155s)
+[L-BFGS final] it   3092  loss 9.130e-04  datos 9.06e-04  pde 6.57e-06  lambda1 0.9984  nu 0.00318  (158s)
+Training time: 158.1s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 0.99840 (real 1)        -> error 0.16 %
+nu      = 0.003181 (real 0.003183) -> error 0.08 %
+Error L2 relativo de la solución reconstruida: 3.75e-03
+{"lambda1_err_pct": 0.1600503921508789, "nu_err_pct": 0.08077144877877018, "l2": 0.003745107984979967, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [23/68] etapa 1: original/n2000/ruido5/seed4
+[Adam] it      0  loss 4.477e-01  datos 3.30e-01  pde 1.17e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.188e-03  datos 5.75e-03  pde 1.44e-03  lambda1 0.6383  nu 0.00464  (20s)
+[Adam] it   1999  loss 2.417e-03  datos 1.91e-03  pde 5.07e-04  lambda1 0.8917  nu 0.00534  (39s)
+[L-BFGS] it      0  loss 2.416e-03  datos 1.91e-03  pde 5.07e-04  lambda1 0.8917  nu 0.00534  (39s)
+[L-BFGS] it   1000  loss 9.061e-04  datos 8.64e-04  pde 4.23e-05  lambda1 0.9942  nu 0.00317  (77s)
+[L-BFGS] it   2000  loss 8.678e-04  datos 8.57e-04  pde 1.04e-05  lambda1 0.9991  nu 0.00318  (117s)
+[L-BFGS] it   3000  loss 8.615e-04  datos 8.56e-04  pde 5.39e-06  lambda1 0.9997  nu 0.00317  (158s)
+[L-BFGS final] it   3239  loss 8.608e-04  datos 8.56e-04  pde 4.59e-06  lambda1 0.9994  nu 0.00316  (168s)
+Training time: 167.7s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 0.99944 (real 1)        -> error 0.06 %
+nu      = 0.003161 (real 0.003183) -> error 0.71 %
+Error L2 relativo de la solución reconstruida: 4.35e-03
+{"lambda1_err_pct": 0.05564093589782715, "nu_err_pct": 0.7051595141907866, "l2": 0.004354641378519766, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [24/68] etapa 1: original/n2000/ruido5/seed5
+[Adam] it      0  loss 3.642e-01  datos 3.63e-01  pde 1.55e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.996e-03  datos 8.30e-03  pde 1.69e-03  lambda1 0.5169  nu 0.00335  (21s)
+[Adam] it   1999  loss 4.002e-03  datos 3.07e-03  pde 9.34e-04  lambda1 0.7580  nu 0.00448  (39s)
+[L-BFGS] it      0  loss 3.981e-03  datos 3.06e-03  pde 9.17e-04  lambda1 0.7580  nu 0.00448  (39s)
+[L-BFGS] it   1000  loss 9.960e-04  datos 9.56e-04  pde 4.01e-05  lambda1 1.0015  nu 0.00366  (79s)
+[L-BFGS] it   2000  loss 9.588e-04  datos 9.46e-04  pde 1.25e-05  lambda1 1.0024  nu 0.00335  (116s)
+[L-BFGS] it   3000  loss 9.524e-04  datos 9.46e-04  pde 6.83e-06  lambda1 1.0038  nu 0.00339  (154s)
+[L-BFGS final] it   3189  loss 9.517e-04  datos 9.45e-04  pde 6.23e-06  lambda1 1.0035  nu 0.00339  (161s)
+Training time: 161.1s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 1.00348 (real 1)        -> error 0.35 %
+nu      = 0.003392 (real 0.003183) -> error 6.58 %
+Error L2 relativo de la solución reconstruida: 6.21e-03
+{"lambda1_err_pct": 0.3475785255432129, "nu_err_pct": 6.5751766553189706, "l2": 0.006208077646511147, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [25/68] etapa 1: original/n2000/ruido5/seed6
+[Adam] it      0  loss 4.200e-01  datos 3.50e-01  pde 7.02e-02  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.047e-02  datos 7.97e-03  pde 2.50e-03  lambda1 0.5883  nu 0.00451  (20s)
+[Adam] it   1999  loss 5.533e-03  datos 3.99e-03  pde 1.55e-03  lambda1 0.7412  nu 0.00479  (40s)
+[L-BFGS] it      0  loss 5.529e-03  datos 3.98e-03  pde 1.55e-03  lambda1 0.7412  nu 0.00479  (40s)
+[L-BFGS] it   1000  loss 1.025e-03  datos 9.73e-04  pde 5.21e-05  lambda1 0.9984  nu 0.00331  (78s)
+[L-BFGS] it   2000  loss 9.790e-04  datos 9.64e-04  pde 1.48e-05  lambda1 1.0008  nu 0.00320  (116s)
+[L-BFGS] it   3000  loss 9.692e-04  datos 9.62e-04  pde 7.54e-06  lambda1 1.0011  nu 0.00315  (157s)
+[L-BFGS] it   4000  loss 9.660e-04  datos 9.61e-04  pde 5.36e-06  lambda1 1.0018  nu 0.00316  (195s)
+[L-BFGS final] it   4475  loss 9.650e-04  datos 9.60e-04  pde 4.73e-06  lambda1 1.0017  nu 0.00315  (215s)
+Training time: 215.2s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 1.00172 (real 1)        -> error 0.17 %
+nu      = 0.003146 (real 0.003183) -> error 1.15 %
+Error L2 relativo de la solución reconstruida: 4.57e-03
+{"lambda1_err_pct": 0.17195940017700195, "nu_err_pct": 1.1512032365593434, "l2": 0.004570418532376259, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [26/68] etapa 1: original/n2000/ruido5/seed7
+[Adam] it      0  loss 3.575e-01  datos 3.56e-01  pde 1.43e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.567e-03  datos 7.23e-03  pde 1.33e-03  lambda1 0.5433  nu 0.00314  (23s)
+[Adam] it   1999  loss 3.037e-03  datos 2.25e-03  pde 7.86e-04  lambda1 0.8052  nu 0.00381  (42s)
+[L-BFGS] it      0  loss 3.035e-03  datos 2.25e-03  pde 7.81e-04  lambda1 0.8052  nu 0.00381  (42s)
+[L-BFGS] it   1000  loss 9.772e-04  datos 9.28e-04  pde 4.95e-05  lambda1 1.0016  nu 0.00342  (81s)
+[L-BFGS] it   2000  loss 9.288e-04  datos 9.16e-04  pde 1.25e-05  lambda1 1.0055  nu 0.00327  (120s)
+[L-BFGS] it   3000  loss 9.200e-04  datos 9.14e-04  pde 5.61e-06  lambda1 1.0065  nu 0.00323  (158s)
+[L-BFGS final] it   3775  loss 9.180e-04  datos 9.14e-04  pde 4.23e-06  lambda1 1.0071  nu 0.00320  (185s)
+Training time: 184.9s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 1.00714 (real 1)        -> error 0.71 %
+nu      = 0.003205 (real 0.003183) -> error 0.69 %
+Error L2 relativo de la solución reconstruida: 5.19e-03
+{"lambda1_err_pct": 0.7135987281799316, "nu_err_pct": 0.6879773726953295, "l2": 0.005191495687842543, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [27/68] etapa 1: original/n2000/ruido5/seed8
+[Adam] it      0  loss 9.592e-01  datos 3.88e-01  pde 5.71e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.007e-02  datos 7.71e-03  pde 2.36e-03  lambda1 0.5600  nu 0.00452  (21s)
+[Adam] it   1999  loss 2.994e-03  datos 2.36e-03  pde 6.31e-04  lambda1 0.8332  nu 0.00548  (40s)
+[L-BFGS] it      0  loss 2.991e-03  datos 2.36e-03  pde 6.33e-04  lambda1 0.8332  nu 0.00548  (40s)
+[L-BFGS] it   1000  loss 9.887e-04  datos 9.42e-04  pde 4.67e-05  lambda1 0.9954  nu 0.00326  (80s)
+[L-BFGS] it   2000  loss 9.460e-04  datos 9.28e-04  pde 1.78e-05  lambda1 0.9968  nu 0.00323  (118s)
+[L-BFGS] it   3000  loss 9.359e-04  datos 9.25e-04  pde 1.06e-05  lambda1 0.9974  nu 0.00316  (157s)
+[L-BFGS final] it   3857  loss 9.311e-04  datos 9.24e-04  pde 7.02e-06  lambda1 0.9980  nu 0.00317  (191s)
+Training time: 191.2s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 0.99796 (real 1)        -> error 0.20 %
+nu      = 0.003165 (real 0.003183) -> error 0.55 %
+Error L2 relativo de la solución reconstruida: 4.82e-03
+{"lambda1_err_pct": 0.2042233943939209, "nu_err_pct": 0.5543765477607204, "l2": 0.004822132640894199, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [28/68] etapa 1: original/n2000/ruido5/seed9
+[Adam] it      0  loss 5.933e-01  datos 4.26e-01  pde 1.68e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.134e-02  datos 8.48e-03  pde 2.86e-03  lambda1 0.5133  nu 0.00376  (20s)
+[Adam] it   1999  loss 4.874e-03  datos 3.32e-03  pde 1.55e-03  lambda1 0.7492  nu 0.00469  (38s)
+[L-BFGS] it      0  loss 5.107e-03  datos 3.33e-03  pde 1.78e-03  lambda1 0.7492  nu 0.00469  (38s)
+[L-BFGS] it   1000  loss 1.000e-03  datos 9.38e-04  pde 6.20e-05  lambda1 0.9890  nu 0.00349  (75s)
+[L-BFGS] it   2000  loss 9.535e-04  datos 9.31e-04  pde 2.26e-05  lambda1 0.9918  nu 0.00342  (116s)
+[L-BFGS] it   3000  loss 9.394e-04  datos 9.27e-04  pde 1.22e-05  lambda1 0.9934  nu 0.00335  (155s)
+[L-BFGS] it   4000  loss 9.332e-04  datos 9.26e-04  pde 6.79e-06  lambda1 0.9943  nu 0.00335  (196s)
+[L-BFGS final] it   4018  loss 9.332e-04  datos 9.26e-04  pde 6.83e-06  lambda1 0.9942  nu 0.00335  (197s)
+Training time: 197.0s
+
+Ruido 5 %, 2000 medidas
+lambda1 = 0.99424 (real 1)        -> error 0.58 %
+nu      = 0.003350 (real 0.003183) -> error 5.25 %
+Error L2 relativo de la solución reconstruida: 6.48e-03
+{"lambda1_err_pct": 0.5764007568359375, "nu_err_pct": 5.249436404344692, "l2": 0.006484565481195357, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [29/68] etapa 3: rad/n2000/ruido1/seed0
+[Adam] it      0  loss 4.976e-01  datos 3.80e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.194e-02  datos 9.18e-03  pde 2.76e-03  lambda1 0.4626  nu 0.00365  (21s)
+[Adam] it   1999  loss 6.668e-03  datos 4.93e-03  pde 1.74e-03  lambda1 0.6185  nu 0.00409  (39s)
+[L-BFGS] it      0  loss 7.258e-03  datos 4.91e-03  pde 2.35e-03  lambda1 0.6185  nu 0.00409  (39s)
+[L-BFGS] it   1000  loss 1.413e-04  datos 6.41e-05  pde 7.72e-05  lambda1 0.9943  nu 0.00381  (78s)
+[L-BFGS] it   2000  loss 6.952e-05  datos 4.01e-05  pde 2.94e-05  lambda1 0.9973  nu 0.00330  (118s)
+[L-BFGS] it   3000  loss 5.186e-05  datos 3.86e-05  pde 1.32e-05  lambda1 1.0009  nu 0.00333  (158s)
+[L-BFGS] it   4000  loss 4.592e-05  datos 3.78e-05  pde 8.13e-06  lambda1 0.9994  nu 0.00329  (195s)
+[L-BFGS final] it   4464  loss 4.447e-05  datos 3.71e-05  pde 7.39e-06  lambda1 0.9998  nu 0.00326  (212s)
+Training time: 212.4s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99981 (real 1)        -> error 0.02 %
+nu      = 0.003263 (real 0.003183) -> error 2.51 %
+Error L2 relativo de la solución reconstruida: 2.50e-03
+{"lambda1_err_pct": 0.01856088638305664, "nu_err_pct": 2.5148255825417802, "l2": 0.0024975389390157975, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [30/68] etapa 3: rad/n2000/ruido1/seed1
+[Adam] it      0  loss 5.610e-01  datos 4.56e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 2.334e-02  datos 6.65e-03  pde 1.67e-02  lambda1 0.5489  nu 0.00384  (21s)
+[Adam] it   1999  loss 9.416e-03  datos 7.86e-03  pde 1.55e-03  lambda1 0.4963  nu 0.00392  (42s)
+[L-BFGS] it      0  loss 9.768e-03  datos 7.86e-03  pde 1.91e-03  lambda1 0.4963  nu 0.00392  (42s)
+[L-BFGS] it   1000  loss 9.558e-05  datos 5.21e-05  pde 4.35e-05  lambda1 0.9969  nu 0.00334  (79s)
+[L-BFGS] it   2000  loss 5.426e-05  datos 4.11e-05  pde 1.31e-05  lambda1 0.9986  nu 0.00326  (119s)
+[L-BFGS] it   3000  loss 4.577e-05  datos 3.89e-05  pde 6.91e-06  lambda1 0.9997  nu 0.00323  (158s)
+[L-BFGS] it   4000  loss 4.200e-05  datos 3.83e-05  pde 3.71e-06  lambda1 0.9998  nu 0.00324  (198s)
+[L-BFGS] it   5000  loss 4.061e-05  datos 3.82e-05  pde 2.42e-06  lambda1 1.0001  nu 0.00323  (239s)
+[L-BFGS final] it   5115  loss 4.052e-05  datos 3.82e-05  pde 2.34e-06  lambda1 1.0001  nu 0.00323  (244s)
+Training time: 244.0s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00006 (real 1)        -> error 0.01 %
+nu      = 0.003227 (real 0.003183) -> error 1.38 %
+Error L2 relativo de la solución reconstruida: 1.37e-03
+{"lambda1_err_pct": 0.005996227264404297, "nu_err_pct": 1.3835583464348822, "l2": 0.0013734461009294212, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [31/68] etapa 3: rad/n2000/ruido1/seed2
+[Adam] it      0  loss 3.385e-01  datos 3.37e-01  pde 1.71e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.461e-03  datos 6.53e-03  pde 2.93e-03  lambda1 0.5439  nu 0.00315  (22s)
+[Adam] it   1999  loss 6.303e-03  datos 4.96e-03  pde 1.34e-03  lambda1 0.6178  nu 0.00344  (40s)
+[L-BFGS] it      0  loss 6.486e-03  datos 4.96e-03  pde 1.53e-03  lambda1 0.6178  nu 0.00344  (40s)
+[L-BFGS] it   1000  loss 1.250e-04  datos 6.16e-05  pde 6.34e-05  lambda1 0.9934  nu 0.00344  (79s)
+[L-BFGS] it   2000  loss 6.494e-05  datos 4.39e-05  pde 2.10e-05  lambda1 0.9954  nu 0.00322  (118s)
+[L-BFGS] it   3000  loss 5.185e-05  datos 3.97e-05  pde 1.22e-05  lambda1 0.9979  nu 0.00326  (157s)
+[L-BFGS] it   4000  loss 4.583e-05  datos 3.88e-05  pde 7.02e-06  lambda1 0.9977  nu 0.00321  (193s)
+[L-BFGS final] it   4118  loss 4.555e-05  datos 3.88e-05  pde 6.71e-06  lambda1 0.9975  nu 0.00321  (197s)
+Training time: 197.4s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99751 (real 1)        -> error 0.25 %
+nu      = 0.003211 (real 0.003183) -> error 0.89 %
+Error L2 relativo de la solución reconstruida: 2.11e-03
+{"lambda1_err_pct": 0.24945735931396484, "nu_err_pct": 0.8912205814479159, "l2": 0.0021108831155821034, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [32/68] etapa 3: rad/n2000/ruido1/seed3
+[Adam] it      0  loss 4.510e-01  datos 3.16e-01  pde 1.35e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.084e-02  datos 6.46e-03  pde 4.38e-03  lambda1 0.5727  nu 0.00451  (21s)
+[Adam] it   1999  loss 5.669e-03  datos 4.53e-03  pde 1.14e-03  lambda1 0.6450  nu 0.00487  (39s)
+[L-BFGS] it      0  loss 5.931e-03  datos 4.53e-03  pde 1.40e-03  lambda1 0.6450  nu 0.00487  (39s)
+[L-BFGS] it   1000  loss 1.785e-04  datos 9.17e-05  pde 8.68e-05  lambda1 0.9935  nu 0.00368  (80s)
+[L-BFGS] it   2000  loss 6.950e-05  datos 4.26e-05  pde 2.69e-05  lambda1 0.9953  nu 0.00330  (120s)
+[L-BFGS] it   3000  loss 4.870e-05  datos 3.75e-05  pde 1.12e-05  lambda1 0.9988  nu 0.00320  (162s)
+[L-BFGS] it   4000  loss 4.258e-05  datos 3.70e-05  pde 5.56e-06  lambda1 0.9998  nu 0.00322  (201s)
+[L-BFGS final] it   4798  loss 4.091e-05  datos 3.67e-05  pde 4.20e-06  lambda1 0.9995  nu 0.00318  (232s)
+Training time: 232.1s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99949 (real 1)        -> error 0.05 %
+nu      = 0.003185 (real 0.003183) -> error 0.05 %
+Error L2 relativo de la solución reconstruida: 1.19e-03
+{"lambda1_err_pct": 0.05053281784057617, "nu_err_pct": 0.0519591085531392, "l2": 0.0011899276323002691, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [33/68] etapa 3: rad/n2000/ruido1/seed4
+[Adam] it      0  loss 4.469e-01  datos 3.30e-01  pde 1.17e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.256e-03  datos 4.98e-03  pde 3.28e-03  lambda1 0.6378  nu 0.00458  (20s)
+[Adam] it   1999  loss 4.641e-03  datos 3.60e-03  pde 1.04e-03  lambda1 0.6997  nu 0.00483  (39s)
+[L-BFGS] it      0  loss 4.861e-03  datos 3.60e-03  pde 1.26e-03  lambda1 0.6997  nu 0.00483  (39s)
+[L-BFGS] it   1000  loss 1.285e-04  datos 5.35e-05  pde 7.50e-05  lambda1 0.9876  nu 0.00327  (78s)
+[L-BFGS] it   2000  loss 6.406e-05  datos 3.71e-05  pde 2.70e-05  lambda1 0.9956  nu 0.00324  (118s)
+[L-BFGS] it   3000  loss 4.650e-05  datos 3.55e-05  pde 1.10e-05  lambda1 0.9975  nu 0.00320  (157s)
+[L-BFGS] it   4000  loss 3.928e-05  datos 3.46e-05  pde 4.65e-06  lambda1 0.9995  nu 0.00321  (197s)
+[L-BFGS final] it   4469  loss 3.814e-05  datos 3.45e-05  pde 3.69e-06  lambda1 0.9991  nu 0.00319  (217s)
+Training time: 216.9s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99913 (real 1)        -> error 0.09 %
+nu      = 0.003187 (real 0.003183) -> error 0.13 %
+Error L2 relativo de la solución reconstruida: 1.30e-03
+{"lambda1_err_pct": 0.08653998374938965, "nu_err_pct": 0.13218553602015023, "l2": 0.001301533833624569, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [34/68] etapa 3: rad/n2000/ruido1/seed5
+[Adam] it      0  loss 3.635e-01  datos 3.62e-01  pde 1.55e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.140e-02  datos 7.46e-03  pde 3.94e-03  lambda1 0.5149  nu 0.00331  (21s)
+[Adam] it   1999  loss 6.247e-03  datos 5.07e-03  pde 1.17e-03  lambda1 0.6101  nu 0.00361  (40s)
+[L-BFGS] it      0  loss 6.533e-03  datos 5.07e-03  pde 1.46e-03  lambda1 0.6101  nu 0.00361  (40s)
+[L-BFGS] it   1000  loss 1.568e-04  datos 7.27e-05  pde 8.41e-05  lambda1 0.9897  nu 0.00378  (76s)
+[L-BFGS] it   2000  loss 6.819e-05  datos 4.13e-05  pde 2.69e-05  lambda1 0.9989  nu 0.00334  (116s)
+[L-BFGS] it   3000  loss 5.068e-05  datos 3.98e-05  pde 1.09e-05  lambda1 1.0002  nu 0.00330  (154s)
+[L-BFGS final] it   3375  loss 4.800e-05  datos 3.94e-05  pde 8.60e-06  lambda1 1.0007  nu 0.00329  (168s)
+Training time: 168.4s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00071 (real 1)        -> error 0.07 %
+nu      = 0.003291 (real 0.003183) -> error 3.39 %
+Error L2 relativo de la solución reconstruida: 2.36e-03
+{"lambda1_err_pct": 0.07055997848510742, "nu_err_pct": 3.387010026810464, "l2": 0.0023622570679925434, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [35/68] etapa 3: rad/n2000/ruido1/seed6
+[Adam] it      0  loss 4.197e-01  datos 3.50e-01  pde 7.02e-02  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.088e-02  datos 7.04e-03  pde 3.85e-03  lambda1 0.5866  nu 0.00455  (21s)
+[Adam] it   1999  loss 6.161e-03  datos 4.31e-03  pde 1.85e-03  lambda1 0.6885  nu 0.00469  (41s)
+[L-BFGS] it      0  loss 6.523e-03  datos 4.31e-03  pde 2.22e-03  lambda1 0.6885  nu 0.00469  (41s)
+[L-BFGS] it   1000  loss 1.571e-04  datos 8.34e-05  pde 7.37e-05  lambda1 0.9873  nu 0.00360  (79s)
+[L-BFGS] it   2000  loss 6.826e-05  datos 4.32e-05  pde 2.50e-05  lambda1 0.9981  nu 0.00323  (118s)
+[L-BFGS] it   3000  loss 5.211e-05  datos 4.09e-05  pde 1.12e-05  lambda1 0.9991  nu 0.00324  (155s)
+[L-BFGS] it   4000  loss 4.687e-05  datos 3.99e-05  pde 6.98e-06  lambda1 0.9996  nu 0.00319  (194s)
+[L-BFGS] it   5000  loss 4.403e-05  datos 3.92e-05  pde 4.80e-06  lambda1 1.0003  nu 0.00320  (233s)
+[L-BFGS final] it   5193  loss 4.376e-05  datos 3.91e-05  pde 4.62e-06  lambda1 0.9997  nu 0.00320  (240s)
+Training time: 240.4s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99970 (real 1)        -> error 0.03 %
+nu      = 0.003197 (real 0.003183) -> error 0.43 %
+Error L2 relativo de la solución reconstruida: 1.81e-03
+{"lambda1_err_pct": 0.030094385147094727, "nu_err_pct": 0.42784127984004316, "l2": 0.001810645164267947, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [36/68] etapa 3: rad/n2000/ruido1/seed7
+[Adam] it      0  loss 3.567e-01  datos 3.55e-01  pde 1.43e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.716e-03  datos 6.27e-03  pde 2.45e-03  lambda1 0.5414  nu 0.00314  (22s)
+[Adam] it   1999  loss 4.340e-03  datos 3.20e-03  pde 1.14e-03  lambda1 0.6825  nu 0.00344  (40s)
+[L-BFGS] it      0  loss 4.623e-03  datos 3.23e-03  pde 1.39e-03  lambda1 0.6825  nu 0.00344  (40s)
+[L-BFGS] it   1000  loss 1.470e-04  datos 7.53e-05  pde 7.18e-05  lambda1 0.9930  nu 0.00390  (78s)
+[L-BFGS] it   2000  loss 6.654e-05  datos 4.09e-05  pde 2.57e-05  lambda1 0.9958  nu 0.00326  (117s)
+[L-BFGS] it   3000  loss 5.013e-05  datos 3.81e-05  pde 1.20e-05  lambda1 1.0007  nu 0.00330  (154s)
+[L-BFGS] it   4000  loss 4.364e-05  datos 3.71e-05  pde 6.56e-06  lambda1 1.0008  nu 0.00323  (193s)
+[L-BFGS] it   5000  loss 4.059e-05  datos 3.68e-05  pde 3.75e-06  lambda1 1.0010  nu 0.00322  (233s)
+[L-BFGS final] it   5410  loss 4.006e-05  datos 3.68e-05  pde 3.25e-06  lambda1 1.0012  nu 0.00322  (248s)
+Training time: 248.2s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 1.00122 (real 1)        -> error 0.12 %
+nu      = 0.003217 (real 0.003183) -> error 1.08 %
+Error L2 relativo de la solución reconstruida: 1.48e-03
+{"lambda1_err_pct": 0.12239217758178711, "nu_err_pct": 1.0778157824584422, "l2": 0.0014830415888466486, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [37/68] etapa 3: rad/n2000/ruido1/seed8
+[Adam] it      0  loss 9.577e-01  datos 3.87e-01  pde 5.71e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.241e-02  datos 6.86e-03  pde 5.55e-03  lambda1 0.5587  nu 0.00453  (20s)
+[Adam] it   1999  loss 4.858e-03  datos 3.90e-03  pde 9.59e-04  lambda1 0.6739  nu 0.00483  (39s)
+[L-BFGS] it      0  loss 5.379e-03  datos 3.87e-03  pde 1.51e-03  lambda1 0.6739  nu 0.00483  (39s)
+[L-BFGS] it   1000  loss 1.327e-04  datos 6.69e-05  pde 6.58e-05  lambda1 0.9914  nu 0.00347  (78s)
+[L-BFGS] it   2000  loss 6.701e-05  datos 4.44e-05  pde 2.26e-05  lambda1 0.9962  nu 0.00328  (122s)
+[L-BFGS] it   3000  loss 5.211e-05  datos 4.00e-05  pde 1.21e-05  lambda1 0.9981  nu 0.00321  (160s)
+[L-BFGS] it   4000  loss 4.526e-05  datos 3.79e-05  pde 7.33e-06  lambda1 0.9986  nu 0.00321  (200s)
+[L-BFGS] it   5000  loss 4.239e-05  datos 3.74e-05  pde 4.94e-06  lambda1 0.9988  nu 0.00319  (239s)
+[L-BFGS final] it   5151  loss 4.209e-05  datos 3.74e-05  pde 4.71e-06  lambda1 0.9988  nu 0.00319  (244s)
+Training time: 244.4s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99880 (real 1)        -> error 0.12 %
+nu      = 0.003187 (real 0.003183) -> error 0.12 %
+Error L2 relativo de la solución reconstruida: 1.52e-03
+{"lambda1_err_pct": 0.1195371150970459, "nu_err_pct": 0.12263999555293201, "l2": 0.0015247371197566503, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [38/68] etapa 3: rad/n2000/ruido1/seed9
+[Adam] it      0  loss 5.931e-01  datos 4.25e-01  pde 1.68e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.121e-02  datos 7.77e-03  pde 3.44e-03  lambda1 0.5119  nu 0.00373  (22s)
+[Adam] it   1999  loss 7.390e-03  datos 5.60e-03  pde 1.79e-03  lambda1 0.5943  nu 0.00401  (40s)
+[L-BFGS] it      0  loss 7.678e-03  datos 5.60e-03  pde 2.08e-03  lambda1 0.5943  nu 0.00401  (40s)
+[L-BFGS] it   1000  loss 1.609e-04  datos 6.90e-05  pde 9.19e-05  lambda1 0.9874  nu 0.00365  (79s)
+[L-BFGS] it   2000  loss 8.420e-05  datos 4.28e-05  pde 4.14e-05  lambda1 0.9930  nu 0.00328  (119s)
+[L-BFGS] it   3000  loss 5.900e-05  datos 4.10e-05  pde 1.81e-05  lambda1 0.9982  nu 0.00331  (160s)
+[L-BFGS] it   4000  loss 5.008e-05  datos 3.99e-05  pde 1.02e-05  lambda1 0.9975  nu 0.00327  (199s)
+[L-BFGS] it   5000  loss 4.580e-05  datos 3.84e-05  pde 7.40e-06  lambda1 0.9978  nu 0.00322  (238s)
+[L-BFGS final] it   5602  loss 4.393e-05  datos 3.82e-05  pde 5.75e-06  lambda1 0.9981  nu 0.00323  (262s)
+Training time: 261.7s
+
+Ruido 1 %, 2000 medidas
+lambda1 = 0.99810 (real 1)        -> error 0.19 %
+nu      = 0.003226 (real 0.003183) -> error 1.35 %
+Error L2 relativo de la solución reconstruida: 2.34e-03
+{"lambda1_err_pct": 0.18974542617797852, "nu_err_pct": 1.3490481089449697, "l2": 0.0023431300689186626, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [39/68] etapa 2: original/n250/ruido1/seed0
+[Adam] it      0  loss 4.950e-01  datos 3.78e-01  pde 1.17e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.484e-02  datos 1.31e-02  pde 1.76e-03  lambda1 0.4262  nu 0.00215  (22s)
+[Adam] it   1999  loss 6.581e-03  datos 4.78e-03  pde 1.80e-03  lambda1 0.6526  nu 0.00234  (40s)
+[L-BFGS] it      0  loss 6.575e-03  datos 4.77e-03  pde 1.80e-03  lambda1 0.6526  nu 0.00234  (40s)
+[L-BFGS] it   1000  loss 2.142e-04  datos 1.01e-04  pde 1.13e-04  lambda1 0.9955  nu 0.00373  (80s)
+[L-BFGS] it   2000  loss 8.904e-05  datos 4.59e-05  pde 4.31e-05  lambda1 0.9963  nu 0.00313  (120s)
+[L-BFGS] it   3000  loss 6.267e-05  datos 3.96e-05  pde 2.31e-05  lambda1 0.9969  nu 0.00318  (162s)
+[L-BFGS final] it   3924  loss 5.168e-05  datos 3.50e-05  pde 1.67e-05  lambda1 0.9975  nu 0.00317  (200s)
+Training time: 200.3s
+
+Ruido 1 %, 250 medidas
+lambda1 = 0.99752 (real 1)        -> error 0.25 %
+nu      = 0.003172 (real 0.003183) -> error 0.36 %
+Error L2 relativo de la solución reconstruida: 4.40e-03
+{"lambda1_err_pct": 0.24753808975219727, "nu_err_pct": 0.3624270665800764, "l2": 0.0044010692476706085, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [40/68] etapa 2: original/n250/ruido1/seed1
+[Adam] it      0  loss 5.620e-01  datos 4.57e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.437e-03  datos 8.00e-03  pde 1.43e-03  lambda1 0.5141  nu 0.00378  (21s)
+[Adam] it   1999  loss 1.822e-03  datos 1.17e-03  pde 6.47e-04  lambda1 0.8316  nu 0.00489  (40s)
+[L-BFGS] it      0  loss 1.819e-03  datos 1.17e-03  pde 6.47e-04  lambda1 0.8316  nu 0.00489  (40s)
+[L-BFGS] it   1000  loss 6.983e-05  datos 4.46e-05  pde 2.52e-05  lambda1 0.9942  nu 0.00421  (82s)
+[L-BFGS] it   2000  loss 4.556e-05  datos 3.74e-05  pde 8.18e-06  lambda1 0.9976  nu 0.00361  (124s)
+[L-BFGS] it   3000  loss 4.087e-05  datos 3.70e-05  pde 3.89e-06  lambda1 0.9985  nu 0.00344  (165s)
+[L-BFGS] it   4000  loss 3.899e-05  datos 3.67e-05  pde 2.27e-06  lambda1 0.9984  nu 0.00338  (207s)
+[L-BFGS final] it   4042  loss 3.896e-05  datos 3.67e-05  pde 2.24e-06  lambda1 0.9985  nu 0.00337  (209s)
+Training time: 208.8s
+
+Ruido 1 %, 250 medidas
+lambda1 = 0.99851 (real 1)        -> error 0.15 %
+nu      = 0.003374 (real 0.003183) -> error 5.99 %
+Error L2 relativo de la solución reconstruida: 9.74e-03
+{"lambda1_err_pct": 0.1485884189605713, "nu_err_pct": 5.988714741111955, "l2": 0.009744459045254472, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [41/68] etapa 2: original/n250/ruido1/seed2
+[Adam] it      0  loss 3.148e-01  datos 3.13e-01  pde 1.73e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.662e-03  datos 6.38e-03  pde 1.28e-03  lambda1 0.4759  nu 0.00350  (21s)
+[Adam] it   1999  loss 2.330e-03  datos 1.59e-03  pde 7.44e-04  lambda1 0.7669  nu 0.00490  (41s)
+[L-BFGS] it      0  loss 2.334e-03  datos 1.59e-03  pde 7.43e-04  lambda1 0.7669  nu 0.00490  (41s)
+[L-BFGS] it   1000  loss 9.318e-05  datos 6.04e-05  pde 3.28e-05  lambda1 1.0007  nu 0.00490  (82s)
+[L-BFGS] it   2000  loss 5.126e-05  datos 3.90e-05  pde 1.22e-05  lambda1 0.9987  nu 0.00363  (125s)
+[L-BFGS] it   3000  loss 4.273e-05  datos 3.62e-05  pde 6.48e-06  lambda1 1.0005  nu 0.00333  (165s)
+[L-BFGS] it   4000  loss 3.870e-05  datos 3.54e-05  pde 3.34e-06  lambda1 1.0018  nu 0.00321  (207s)
+[L-BFGS final] it   4636  loss 3.750e-05  datos 3.47e-05  pde 2.78e-06  lambda1 1.0022  nu 0.00319  (233s)
+Training time: 232.9s
+
+Ruido 1 %, 250 medidas
+lambda1 = 1.00219 (real 1)        -> error 0.22 %
+nu      = 0.003193 (real 0.003183) -> error 0.30 %
+Error L2 relativo de la solución reconstruida: 5.99e-03
+{"lambda1_err_pct": 0.21944046020507812, "nu_err_pct": 0.30168653927443967, "l2": 0.0059929565909109, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [42/68] etapa 2: original/n250/ruido1/seed3
+[Adam] it      0  loss 4.902e-01  datos 3.56e-01  pde 1.35e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.084e-03  datos 6.59e-03  pde 2.49e-03  lambda1 0.6042  nu 0.00640  (20s)
+[Adam] it   1999  loss 2.640e-03  datos 1.83e-03  pde 8.09e-04  lambda1 0.8582  nu 0.00789  (39s)
+[L-BFGS] it      0  loss 2.637e-03  datos 1.83e-03  pde 8.03e-04  lambda1 0.8582  nu 0.00789  (39s)
+[L-BFGS] it   1000  loss 1.354e-04  datos 5.95e-05  pde 7.59e-05  lambda1 0.9929  nu 0.00336  (80s)
+[L-BFGS] it   2000  loss 6.503e-05  datos 4.31e-05  pde 2.19e-05  lambda1 0.9965  nu 0.00320  (122s)
+[L-BFGS final] it   2993  loss 4.956e-05  datos 4.00e-05  pde 9.53e-06  lambda1 0.9989  nu 0.00316  (163s)
+Training time: 163.2s
+
+Ruido 1 %, 250 medidas
+lambda1 = 0.99886 (real 1)        -> error 0.11 %
+nu      = 0.003159 (real 0.003183) -> error 0.74 %
+Error L2 relativo de la solución reconstruida: 5.11e-03
+{"lambda1_err_pct": 0.11361241340637207, "nu_err_pct": 0.7422152291386237, "l2": 0.005108027581180324, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [43/68] etapa 2: original/n250/ruido1/seed4
+[Adam] it      0  loss 4.475e-01  datos 3.32e-01  pde 1.15e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 6.226e-03  datos 4.97e-03  pde 1.26e-03  lambda1 0.6105  nu 0.00487  (21s)
+[Adam] it   1999  loss 1.686e-03  datos 1.02e-03  pde 6.68e-04  lambda1 0.8622  nu 0.00584  (39s)
+[L-BFGS] it      0  loss 1.684e-03  datos 1.02e-03  pde 6.68e-04  lambda1 0.8622  nu 0.00584  (39s)
+[L-BFGS] it   1000  loss 1.000e-04  datos 6.19e-05  pde 3.81e-05  lambda1 0.9953  nu 0.00370  (80s)
+[L-BFGS] it   2000  loss 5.576e-05  datos 4.03e-05  pde 1.54e-05  lambda1 1.0023  nu 0.00343  (120s)
+[L-BFGS] it   3000  loss 4.524e-05  datos 3.73e-05  pde 7.92e-06  lambda1 1.0028  nu 0.00330  (163s)
+[L-BFGS] it   4000  loss 4.109e-05  datos 3.66e-05  pde 4.47e-06  lambda1 1.0031  nu 0.00326  (203s)
+[L-BFGS] it   5000  loss 3.949e-05  datos 3.64e-05  pde 3.11e-06  lambda1 1.0031  nu 0.00321  (244s)
+[L-BFGS final] it   5047  loss 3.942e-05  datos 3.64e-05  pde 3.03e-06  lambda1 1.0031  nu 0.00321  (246s)
+Training time: 246.0s
+
+Ruido 1 %, 250 medidas
+lambda1 = 1.00308 (real 1)        -> error 0.31 %
+nu      = 0.003212 (real 0.003183) -> error 0.89 %
+Error L2 relativo de la solución reconstruida: 4.11e-03
+{"lambda1_err_pct": 0.3082275390625, "nu_err_pct": 0.894204934329621, "l2": 0.004105932381785299, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [44/68] etapa 2: original/n250/ruido1/seed5
+[Adam] it      0  loss 3.729e-01  datos 3.71e-01  pde 1.54e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.017e-02  datos 7.27e-03  pde 2.90e-03  lambda1 0.5007  nu 0.00455  (21s)
+[Adam] it   1999  loss 2.507e-03  datos 1.62e-03  pde 8.83e-04  lambda1 0.7832  nu 0.00743  (39s)
+[L-BFGS] it      0  loss 2.502e-03  datos 1.62e-03  pde 8.82e-04  lambda1 0.7832  nu 0.00743  (39s)
+[L-BFGS] it   1000  loss 8.332e-05  datos 5.63e-05  pde 2.70e-05  lambda1 0.9964  nu 0.00561  (79s)
+[L-BFGS] it   2000  loss 5.495e-05  datos 4.08e-05  pde 1.41e-05  lambda1 0.9985  nu 0.00477  (119s)
+[L-BFGS] it   3000  loss 4.265e-05  datos 3.46e-05  pde 8.06e-06  lambda1 1.0010  nu 0.00426  (159s)
+[L-BFGS] it   4000  loss 3.736e-05  datos 3.22e-05  pde 5.12e-06  lambda1 1.0008  nu 0.00402  (200s)
+[L-BFGS final] it   4900  loss 3.526e-05  datos 3.19e-05  pde 3.35e-06  lambda1 1.0011  nu 0.00401  (236s)
+Training time: 235.6s
+
+Ruido 1 %, 250 medidas
+lambda1 = 1.00106 (real 1)        -> error 0.11 %
+nu      = 0.004012 (real 0.003183) -> error 26.05 %
+Error L2 relativo de la solución reconstruida: 2.11e-02
+{"lambda1_err_pct": 0.10608434677124023, "nu_err_pct": 26.053550522060593, "l2": 0.021090315409517068, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [45/68] etapa 2: original/n250/ruido1/seed6
+[Adam] it      0  loss 4.232e-01  datos 3.53e-01  pde 7.01e-02  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.725e-03  datos 6.49e-03  pde 2.24e-03  lambda1 0.5977  nu 0.00499  (22s)
+[Adam] it   1999  loss 4.628e-03  datos 2.90e-03  pde 1.73e-03  lambda1 0.7624  nu 0.00499  (42s)
+[L-BFGS] it      0  loss 5.029e-03  datos 2.81e-03  pde 2.22e-03  lambda1 0.7624  nu 0.00499  (42s)
+[L-BFGS] it   1000  loss 1.281e-04  datos 6.14e-05  pde 6.67e-05  lambda1 0.9944  nu 0.00342  (84s)
+[L-BFGS] it   2000  loss 5.655e-05  datos 4.10e-05  pde 1.55e-05  lambda1 0.9982  nu 0.00330  (125s)
+[L-BFGS] it   3000  loss 4.545e-05  datos 3.74e-05  pde 8.05e-06  lambda1 0.9998  nu 0.00326  (167s)
+[L-BFGS] it   4000  loss 4.163e-05  datos 3.68e-05  pde 4.82e-06  lambda1 1.0001  nu 0.00324  (209s)
+[L-BFGS final] it   4198  loss 4.123e-05  datos 3.67e-05  pde 4.54e-06  lambda1 1.0001  nu 0.00324  (217s)
+Training time: 216.9s
+
+Ruido 1 %, 250 medidas
+lambda1 = 1.00012 (real 1)        -> error 0.01 %
+nu      = 0.003238 (real 0.003183) -> error 1.73 %
+Error L2 relativo de la solución reconstruida: 3.60e-03
+{"lambda1_err_pct": 0.012373924255371094, "nu_err_pct": 1.725149717943764, "l2": 0.003600839842539082, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [46/68] etapa 2: original/n250/ruido1/seed7
+[Adam] it      0  loss 3.675e-01  datos 3.66e-01  pde 1.43e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.801e-03  datos 7.06e-03  pde 1.74e-03  lambda1 0.5270  nu 0.00293  (21s)
+[Adam] it   1999  loss 3.848e-03  datos 2.60e-03  pde 1.25e-03  lambda1 0.7173  nu 0.00363  (39s)
+[L-BFGS] it      0  loss 3.844e-03  datos 2.59e-03  pde 1.25e-03  lambda1 0.7173  nu 0.00363  (39s)
+[L-BFGS] it   1000  loss 1.092e-04  datos 6.86e-05  pde 4.06e-05  lambda1 0.9981  nu 0.00567  (80s)
+[L-BFGS] it   2000  loss 5.478e-05  datos 4.15e-05  pde 1.33e-05  lambda1 0.9989  nu 0.00446  (123s)
+[L-BFGS] it   3000  loss 4.375e-05  datos 3.74e-05  pde 6.40e-06  lambda1 0.9982  nu 0.00391  (163s)
+[L-BFGS] it   4000  loss 4.004e-05  datos 3.63e-05  pde 3.79e-06  lambda1 0.9984  nu 0.00367  (204s)
+[L-BFGS final] it   4485  loss 3.925e-05  datos 3.60e-05  pde 3.25e-06  lambda1 0.9981  nu 0.00360  (225s)
+Training time: 224.6s
+
+Ruido 1 %, 250 medidas
+lambda1 = 0.99811 (real 1)        -> error 0.19 %
+nu      = 0.003600 (real 0.003183) -> error 13.11 %
+Error L2 relativo de la solución reconstruida: 8.70e-03
+{"lambda1_err_pct": 0.18855929374694824, "nu_err_pct": 13.10875897667641, "l2": 0.008703209832223974, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [47/68] etapa 2: original/n250/ruido1/seed8
+[Adam] it      0  loss 9.747e-01  datos 4.02e-01  pde 5.73e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.024e-02  datos 8.71e-03  pde 1.53e-03  lambda1 0.5017  nu 0.00506  (22s)
+[Adam] it   1999  loss 3.199e-03  datos 2.37e-03  pde 8.24e-04  lambda1 0.7499  nu 0.00616  (40s)
+[L-BFGS] it      0  loss 3.195e-03  datos 2.37e-03  pde 8.21e-04  lambda1 0.7499  nu 0.00616  (40s)
+[L-BFGS] it   1000  loss 1.433e-04  datos 8.03e-05  pde 6.30e-05  lambda1 0.9921  nu 0.00469  (82s)
+[L-BFGS] it   2000  loss 7.124e-05  datos 5.10e-05  pde 2.02e-05  lambda1 0.9960  nu 0.00379  (124s)
+[L-BFGS] it   3000  loss 5.394e-05  datos 4.23e-05  pde 1.16e-05  lambda1 0.9992  nu 0.00343  (166s)
+[L-BFGS] it   4000  loss 4.794e-05  datos 4.08e-05  pde 7.10e-06  lambda1 1.0002  nu 0.00338  (209s)
+[L-BFGS] it   5000  loss 4.463e-05  datos 4.03e-05  pde 4.32e-06  lambda1 1.0018  nu 0.00332  (249s)
+[L-BFGS final] it   5449  loss 4.383e-05  datos 4.00e-05  pde 3.79e-06  lambda1 1.0017  nu 0.00330  (267s)
+Training time: 267.0s
+
+Ruido 1 %, 250 medidas
+lambda1 = 1.00173 (real 1)        -> error 0.17 %
+nu      = 0.003299 (real 0.003183) -> error 3.64 %
+Error L2 relativo de la solución reconstruida: 5.06e-03
+{"lambda1_err_pct": 0.1728534698486328, "nu_err_pct": 3.641162784721548, "l2": 0.0050630350873213, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [48/68] etapa 2: original/n250/ruido1/seed9
+[Adam] it      0  loss 5.722e-01  datos 4.03e-01  pde 1.69e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.297e-02  datos 7.02e-03  pde 5.95e-03  lambda1 0.5569  nu 0.00416  (23s)
+[Adam] it   1999  loss 4.136e-03  datos 2.57e-03  pde 1.56e-03  lambda1 0.7253  nu 0.00547  (42s)
+[L-BFGS] it      0  loss 4.131e-03  datos 2.57e-03  pde 1.56e-03  lambda1 0.7253  nu 0.00547  (42s)
+[L-BFGS] it   1000  loss 1.285e-04  datos 7.35e-05  pde 5.50e-05  lambda1 0.9879  nu 0.00488  (84s)
+[L-BFGS] it   2000  loss 5.831e-05  datos 3.60e-05  pde 2.23e-05  lambda1 0.9961  nu 0.00370  (126s)
+[L-BFGS] it   3000  loss 4.207e-05  datos 3.26e-05  pde 9.43e-06  lambda1 0.9983  nu 0.00338  (166s)
+[L-BFGS final] it   3891  loss 3.795e-05  datos 3.20e-05  pde 5.96e-06  lambda1 0.9976  nu 0.00340  (204s)
+Training time: 204.0s
+
+Ruido 1 %, 250 medidas
+lambda1 = 0.99762 (real 1)        -> error 0.24 %
+nu      = 0.003397 (real 0.003183) -> error 6.71 %
+Error L2 relativo de la solución reconstruida: 4.55e-03
+{"lambda1_err_pct": 0.23839473724365234, "nu_err_pct": 6.705551914543259, "l2": 0.004549393892525346, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [49/68] etapa 2: original/n500/ruido1/seed0
+[Adam] it      0  loss 5.027e-01  datos 3.85e-01  pde 1.18e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.524e-02  datos 1.16e-02  pde 3.60e-03  lambda1 0.4392  nu 0.00250  (22s)
+[Adam] it   1999  loss 6.147e-03  datos 4.19e-03  pde 1.95e-03  lambda1 0.6616  nu 0.00295  (40s)
+[L-BFGS] it      0  loss 6.143e-03  datos 4.19e-03  pde 1.95e-03  lambda1 0.6616  nu 0.00295  (40s)
+[L-BFGS] it   1000  loss 2.170e-04  datos 8.77e-05  pde 1.29e-04  lambda1 0.9903  nu 0.00354  (81s)
+[L-BFGS] it   2000  loss 9.662e-05  datos 4.86e-05  pde 4.80e-05  lambda1 1.0002  nu 0.00330  (121s)
+[L-BFGS] it   3000  loss 6.759e-05  datos 4.31e-05  pde 2.45e-05  lambda1 1.0008  nu 0.00324  (161s)
+[L-BFGS] it   4000  loss 5.270e-05  datos 3.81e-05  pde 1.46e-05  lambda1 1.0003  nu 0.00316  (203s)
+[L-BFGS final] it   4160  loss 5.155e-05  datos 3.80e-05  pde 1.35e-05  lambda1 1.0001  nu 0.00316  (209s)
+Training time: 208.8s
+
+Ruido 1 %, 500 medidas
+lambda1 = 1.00006 (real 1)        -> error 0.01 %
+nu      = 0.003160 (real 0.003183) -> error 0.73 %
+Error L2 relativo de la solución reconstruida: 5.46e-03
+{"lambda1_err_pct": 0.006091594696044922, "nu_err_pct": 0.7316237022447295, "l2": 0.0054591178875073865, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [50/68] etapa 2: original/n500/ruido1/seed1
+[Adam] it      0  loss 5.729e-01  datos 4.68e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.948e-03  datos 7.20e-03  pde 1.75e-03  lambda1 0.4906  nu 0.00340  (21s)
+[Adam] it   1999  loss 5.792e-03  datos 2.55e-03  pde 3.24e-03  lambda1 0.7255  nu 0.00428  (40s)
+[L-BFGS] it      0  loss 3.620e-03  datos 2.35e-03  pde 1.27e-03  lambda1 0.7255  nu 0.00428  (40s)
+[L-BFGS] it   1000  loss 7.674e-05  datos 4.64e-05  pde 3.04e-05  lambda1 0.9940  nu 0.00350  (82s)
+[L-BFGS] it   2000  loss 4.805e-05  datos 3.84e-05  pde 9.63e-06  lambda1 0.9979  nu 0.00332  (124s)
+[L-BFGS] it   3000  loss 4.214e-05  datos 3.72e-05  pde 4.97e-06  lambda1 0.9981  nu 0.00324  (166s)
+[L-BFGS] it   4000  loss 3.951e-05  datos 3.67e-05  pde 2.76e-06  lambda1 0.9990  nu 0.00325  (207s)
+[L-BFGS final] it   4884  loss 3.832e-05  datos 3.66e-05  pde 1.77e-06  lambda1 0.9990  nu 0.00324  (246s)
+Training time: 245.6s
+
+Ruido 1 %, 500 medidas
+lambda1 = 0.99900 (real 1)        -> error 0.10 %
+nu      = 0.003240 (real 0.003183) -> error 1.78 %
+Error L2 relativo de la solución reconstruida: 2.88e-03
+{"lambda1_err_pct": 0.1004338264465332, "nu_err_pct": 1.7841565186710047, "l2": 0.002877789727688203, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [51/68] etapa 2: original/n500/ruido1/seed2
+[Adam] it      0  loss 3.237e-01  datos 3.22e-01  pde 1.72e-03  lambda1 -0.0009  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.620e-03  datos 5.95e-03  pde 2.67e-03  lambda1 0.5301  nu 0.00345  (22s)
+[Adam] it   1999  loss 2.086e-03  datos 1.31e-03  pde 7.79e-04  lambda1 0.7970  nu 0.00460  (41s)
+[L-BFGS] it      0  loss 2.124e-03  datos 1.26e-03  pde 8.65e-04  lambda1 0.7970  nu 0.00460  (41s)
+[L-BFGS] it   1000  loss 8.010e-05  datos 4.43e-05  pde 3.58e-05  lambda1 0.9940  nu 0.00364  (81s)
+[L-BFGS] it   2000  loss 4.754e-05  datos 3.58e-05  pde 1.17e-05  lambda1 0.9954  nu 0.00323  (123s)
+[L-BFGS] it   3000  loss 4.116e-05  datos 3.44e-05  pde 6.79e-06  lambda1 0.9959  nu 0.00322  (163s)
+[L-BFGS] it   4000  loss 3.833e-05  datos 3.41e-05  pde 4.26e-06  lambda1 0.9973  nu 0.00316  (205s)
+[L-BFGS final] it   4539  loss 3.745e-05  datos 3.40e-05  pde 3.46e-06  lambda1 0.9975  nu 0.00315  (227s)
+Training time: 227.5s
+
+Ruido 1 %, 500 medidas
+lambda1 = 0.99752 (real 1)        -> error 0.25 %
+nu      = 0.003154 (real 0.003183) -> error 0.91 %
+Error L2 relativo de la solución reconstruida: 2.34e-03
+{"lambda1_err_pct": 0.24780631065368652, "nu_err_pct": 0.9139252386926064, "l2": 0.0023403352001831086, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [52/68] etapa 2: original/n500/ruido1/seed3
+[Adam] it      0  loss 4.759e-01  datos 3.41e-01  pde 1.35e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.702e-03  datos 5.72e-03  pde 1.98e-03  lambda1 0.6111  nu 0.00515  (20s)
+[Adam] it   1999  loss 3.230e-03  datos 1.55e-03  pde 1.68e-03  lambda1 0.8596  nu 0.00631  (39s)
+[L-BFGS] it      0  loss 2.971e-03  datos 1.62e-03  pde 1.36e-03  lambda1 0.8596  nu 0.00631  (39s)
+[L-BFGS] it   1000  loss 1.083e-04  datos 5.04e-05  pde 5.80e-05  lambda1 0.9967  nu 0.00337  (80s)
+[L-BFGS] it   2000  loss 5.292e-05  datos 3.81e-05  pde 1.49e-05  lambda1 1.0000  nu 0.00327  (120s)
+[L-BFGS] it   3000  loss 4.310e-05  datos 3.56e-05  pde 7.47e-06  lambda1 0.9999  nu 0.00317  (160s)
+[L-BFGS] it   4000  loss 3.951e-05  datos 3.53e-05  pde 4.17e-06  lambda1 1.0008  nu 0.00319  (201s)
+[L-BFGS final] it   4770  loss 3.824e-05  datos 3.53e-05  pde 2.90e-06  lambda1 1.0004  nu 0.00317  (232s)
+Training time: 231.9s
+
+Ruido 1 %, 500 medidas
+lambda1 = 1.00038 (real 1)        -> error 0.04 %
+nu      = 0.003166 (real 0.003183) -> error 0.54 %
+Error L2 relativo de la solución reconstruida: 2.14e-03
+{"lambda1_err_pct": 0.038051605224609375, "nu_err_pct": 0.5395864459793294, "l2": 0.0021429357083036283, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [53/68] etapa 2: original/n500/ruido1/seed4
+[Adam] it      0  loss 4.447e-01  datos 3.29e-01  pde 1.16e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 6.563e-03  datos 5.19e-03  pde 1.37e-03  lambda1 0.6372  nu 0.00394  (22s)
+[Adam] it   1999  loss 1.778e-03  datos 1.14e-03  pde 6.38e-04  lambda1 0.8810  nu 0.00470  (41s)
+[L-BFGS] it      0  loss 1.785e-03  datos 1.14e-03  pde 6.40e-04  lambda1 0.8810  nu 0.00470  (41s)
+[L-BFGS] it   1000  loss 8.667e-05  datos 4.51e-05  pde 4.16e-05  lambda1 0.9964  nu 0.00318  (81s)
+[L-BFGS] it   2000  loss 4.974e-05  datos 3.71e-05  pde 1.27e-05  lambda1 0.9991  nu 0.00324  (122s)
+[L-BFGS] it   3000  loss 4.199e-05  datos 3.58e-05  pde 6.20e-06  lambda1 1.0012  nu 0.00319  (163s)
+[L-BFGS] it   4000  loss 3.894e-05  datos 3.55e-05  pde 3.45e-06  lambda1 1.0010  nu 0.00318  (206s)
+[L-BFGS final] it   4425  loss 3.830e-05  datos 3.55e-05  pde 2.85e-06  lambda1 1.0011  nu 0.00319  (223s)
+Training time: 223.3s
+
+Ruido 1 %, 500 medidas
+lambda1 = 1.00112 (real 1)        -> error 0.11 %
+nu      = 0.003186 (real 0.003183) -> error 0.10 %
+Error L2 relativo de la solución reconstruida: 1.91e-03
+{"lambda1_err_pct": 0.11194944381713867, "nu_err_pct": 0.1033075331354165, "l2": 0.001914873225266639, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [54/68] etapa 2: original/n500/ruido1/seed5
+[Adam] it      0  loss 3.658e-01  datos 3.64e-01  pde 1.54e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.744e-03  datos 7.16e-03  pde 1.58e-03  lambda1 0.4890  nu 0.00389  (21s)
+[Adam] it   1999  loss 3.752e-03  datos 2.72e-03  pde 1.03e-03  lambda1 0.7188  nu 0.00526  (40s)
+[L-BFGS] it      0  loss 3.977e-03  datos 2.70e-03  pde 1.27e-03  lambda1 0.7188  nu 0.00526  (40s)
+[L-BFGS] it   1000  loss 1.286e-04  datos 7.40e-05  pde 5.45e-05  lambda1 0.9896  nu 0.00383  (77s)
+[L-BFGS] it   2000  loss 7.406e-05  datos 5.00e-05  pde 2.40e-05  lambda1 0.9943  nu 0.00352  (116s)
+[L-BFGS final] it   2810  loss 5.650e-05  datos 4.51e-05  pde 1.14e-05  lambda1 0.9954  nu 0.00331  (147s)
+Training time: 147.4s
+
+Ruido 1 %, 500 medidas
+lambda1 = 0.99543 (real 1)        -> error 0.46 %
+nu      = 0.003314 (real 0.003183) -> error 4.10 %
+Error L2 relativo de la solución reconstruida: 5.00e-03
+{"lambda1_err_pct": 0.45708417892456055, "nu_err_pct": 4.101250520651069, "l2": 0.0050018692590468455, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [55/68] etapa 2: original/n500/ruido1/seed6
+[Adam] it      0  loss 4.221e-01  datos 3.52e-01  pde 7.01e-02  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.364e-03  datos 6.21e-03  pde 2.15e-03  lambda1 0.5867  nu 0.00475  (21s)
+[Adam] it   1999  loss 6.763e-03  datos 3.20e-03  pde 3.56e-03  lambda1 0.7342  nu 0.00473  (39s)
+[L-BFGS] it      0  loss 5.400e-03  datos 3.22e-03  pde 2.18e-03  lambda1 0.7342  nu 0.00473  (39s)
+[L-BFGS] it   1000  loss 1.453e-04  datos 7.09e-05  pde 7.44e-05  lambda1 0.9943  nu 0.00333  (80s)
+[L-BFGS] it   2000  loss 6.769e-05  datos 4.70e-05  pde 2.07e-05  lambda1 0.9999  nu 0.00322  (121s)
+[L-BFGS] it   3000  loss 4.959e-05  datos 4.03e-05  pde 9.28e-06  lambda1 1.0006  nu 0.00325  (159s)
+[L-BFGS] it   4000  loss 4.426e-05  datos 3.93e-05  pde 4.92e-06  lambda1 1.0012  nu 0.00321  (198s)
+[L-BFGS final] it   4504  loss 4.342e-05  datos 3.92e-05  pde 4.18e-06  lambda1 1.0013  nu 0.00320  (218s)
+Training time: 218.5s
+
+Ruido 1 %, 500 medidas
+lambda1 = 1.00129 (real 1)        -> error 0.13 %
+nu      = 0.003200 (real 0.003183) -> error 0.53 %
+Error L2 relativo de la solución reconstruida: 2.54e-03
+{"lambda1_err_pct": 0.12935400009155273, "nu_err_pct": 0.528124314173807, "l2": 0.002536267861861803, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [56/68] etapa 2: original/n500/ruido1/seed7
+[Adam] it      0  loss 3.709e-01  datos 3.69e-01  pde 1.43e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.875e-03  datos 7.10e-03  pde 1.78e-03  lambda1 0.5248  nu 0.00286  (20s)
+[Adam] it   1999  loss 3.960e-03  datos 2.75e-03  pde 1.21e-03  lambda1 0.7199  nu 0.00351  (38s)
+[L-BFGS] it      0  loss 3.957e-03  datos 2.74e-03  pde 1.21e-03  lambda1 0.7199  nu 0.00351  (39s)
+[L-BFGS] it   1000  loss 1.107e-04  datos 6.99e-05  pde 4.08e-05  lambda1 0.9957  nu 0.00444  (80s)
+[L-BFGS] it   2000  loss 6.095e-05  datos 4.50e-05  pde 1.60e-05  lambda1 0.9977  nu 0.00369  (120s)
+[L-BFGS] it   3000  loss 5.064e-05  datos 4.13e-05  pde 9.34e-06  lambda1 0.9989  nu 0.00349  (162s)
+[L-BFGS] it   4000  loss 4.588e-05  datos 4.03e-05  pde 5.61e-06  lambda1 0.9989  nu 0.00339  (202s)
+[L-BFGS final] it   4977  loss 4.349e-05  datos 4.01e-05  pde 3.39e-06  lambda1 0.9996  nu 0.00330  (243s)
+Training time: 243.1s
+
+Ruido 1 %, 500 medidas
+lambda1 = 0.99959 (real 1)        -> error 0.04 %
+nu      = 0.003301 (real 0.003183) -> error 3.70 %
+Error L2 relativo de la solución reconstruida: 3.15e-03
+{"lambda1_err_pct": 0.04145503044128418, "nu_err_pct": 3.6987578695022965, "l2": 0.003152673326783638, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [57/68] etapa 2: original/n500/ruido1/seed8
+[Adam] it      0  loss 9.734e-01  datos 4.00e-01  pde 5.73e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.129e-02  datos 6.72e-03  pde 4.57e-03  lambda1 0.5680  nu 0.00473  (21s)
+[Adam] it   1999  loss 2.450e-03  datos 1.63e-03  pde 8.22e-04  lambda1 0.7996  nu 0.00520  (39s)
+[L-BFGS] it      0  loss 2.441e-03  datos 1.64e-03  pde 8.02e-04  lambda1 0.7996  nu 0.00520  (39s)
+[L-BFGS] it   1000  loss 1.168e-04  datos 5.73e-05  pde 5.95e-05  lambda1 0.9972  nu 0.00358  (78s)
+[L-BFGS] it   2000  loss 6.227e-05  datos 4.31e-05  pde 1.92e-05  lambda1 0.9984  nu 0.00335  (118s)
+[L-BFGS] it   3000  loss 4.817e-05  datos 3.86e-05  pde 9.55e-06  lambda1 0.9996  nu 0.00328  (158s)
+[L-BFGS] it   4000  loss 4.302e-05  datos 3.74e-05  pde 5.61e-06  lambda1 0.9997  nu 0.00327  (197s)
+[L-BFGS final] it   4866  loss 4.090e-05  datos 3.73e-05  pde 3.64e-06  lambda1 1.0003  nu 0.00323  (232s)
+Training time: 232.1s
+
+Ruido 1 %, 500 medidas
+lambda1 = 1.00027 (real 1)        -> error 0.03 %
+nu      = 0.003235 (real 0.003183) -> error 1.62 %
+Error L2 relativo de la solución reconstruida: 2.57e-03
+{"lambda1_err_pct": 0.02689361572265625, "nu_err_pct": 1.6239157868584764, "l2": 0.002567912657765027, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [58/68] etapa 2: original/n500/ruido1/seed9
+[Adam] it      0  loss 5.810e-01  datos 4.12e-01  pde 1.69e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.083e-02  datos 6.74e-03  pde 4.10e-03  lambda1 0.5479  nu 0.00469  (21s)
+[Adam] it   1999  loss 2.635e-03  datos 1.66e-03  pde 9.71e-04  lambda1 0.8032  nu 0.00617  (39s)
+[L-BFGS] it      0  loss 2.631e-03  datos 1.66e-03  pde 9.70e-04  lambda1 0.8032  nu 0.00617  (39s)
+[L-BFGS] it   1000  loss 9.575e-05  datos 4.64e-05  pde 4.94e-05  lambda1 0.9926  nu 0.00341  (82s)
+[L-BFGS] it   2000  loss 5.158e-05  datos 3.74e-05  pde 1.42e-05  lambda1 0.9957  nu 0.00328  (124s)
+[L-BFGS] it   3000  loss 4.253e-05  datos 3.62e-05  pde 6.35e-06  lambda1 0.9963  nu 0.00327  (166s)
+[L-BFGS] it   4000  loss 3.928e-05  datos 3.56e-05  pde 3.65e-06  lambda1 0.9981  nu 0.00324  (208s)
+[L-BFGS final] it   4217  loss 3.892e-05  datos 3.55e-05  pde 3.39e-06  lambda1 0.9981  nu 0.00324  (217s)
+Training time: 216.9s
+
+Ruido 1 %, 500 medidas
+lambda1 = 0.99815 (real 1)        -> error 0.19 %
+nu      = 0.003237 (real 0.003183) -> error 1.68 %
+Error L2 relativo de la solución reconstruida: 2.34e-03
+{"lambda1_err_pct": 0.1850605010986328, "nu_err_pct": 1.6845537412441003, "l2": 0.0023392599802615557, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [59/68] etapa 2: original/n1000/ruido1/seed0
+[Adam] it      0  loss 5.059e-01  datos 3.88e-01  pde 1.17e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 1.202e-02  datos 1.01e-02  pde 1.90e-03  lambda1 0.4548  nu 0.00323  (22s)
+[Adam] it   1999  loss 5.533e-03  datos 3.67e-03  pde 1.86e-03  lambda1 0.6963  nu 0.00406  (42s)
+[L-BFGS] it      0  loss 5.528e-03  datos 3.67e-03  pde 1.86e-03  lambda1 0.6963  nu 0.00406  (42s)
+[L-BFGS] it   1000  loss 1.278e-04  datos 5.95e-05  pde 6.83e-05  lambda1 1.0007  nu 0.00362  (84s)
+[L-BFGS] it   2000  loss 6.507e-05  datos 4.06e-05  pde 2.45e-05  lambda1 0.9994  nu 0.00326  (127s)
+[L-BFGS] it   3000  loss 4.819e-05  datos 3.79e-05  pde 1.03e-05  lambda1 1.0008  nu 0.00328  (171s)
+[L-BFGS final] it   3706  loss 4.472e-05  datos 3.71e-05  pde 7.63e-06  lambda1 1.0005  nu 0.00320  (201s)
+Training time: 200.7s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 1.00049 (real 1)        -> error 0.05 %
+nu      = 0.003200 (real 0.003183) -> error 0.55 %
+Error L2 relativo de la solución reconstruida: 1.98e-03
+{"lambda1_err_pct": 0.049424171447753906, "nu_err_pct": 0.5451453660260803, "l2": 0.0019817011211926043, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [60/68] etapa 2: original/n1000/ruido1/seed1
+[Adam] it      0  loss 5.626e-01  datos 4.58e-01  pde 1.05e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.265e-03  datos 6.50e-03  pde 1.76e-03  lambda1 0.5431  nu 0.00419  (23s)
+[Adam] it   1999  loss 2.685e-03  datos 1.87e-03  pde 8.10e-04  lambda1 0.7830  nu 0.00550  (42s)
+[L-BFGS] it      0  loss 2.678e-03  datos 1.87e-03  pde 8.05e-04  lambda1 0.7830  nu 0.00550  (42s)
+[L-BFGS] it   1000  loss 9.673e-05  datos 5.21e-05  pde 4.47e-05  lambda1 0.9919  nu 0.00323  (84s)
+[L-BFGS] it   2000  loss 5.070e-05  datos 3.98e-05  pde 1.09e-05  lambda1 0.9992  nu 0.00324  (126s)
+[L-BFGS] it   3000  loss 4.383e-05  datos 3.96e-05  pde 4.22e-06  lambda1 0.9997  nu 0.00321  (168s)
+[L-BFGS final] it   3948  loss 4.199e-05  datos 3.93e-05  pde 2.64e-06  lambda1 0.9993  nu 0.00321  (207s)
+Training time: 207.4s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99934 (real 1)        -> error 0.07 %
+nu      = 0.003205 (real 0.003183) -> error 0.70 %
+Error L2 relativo de la solución reconstruida: 1.94e-03
+{"lambda1_err_pct": 0.06568431854248047, "nu_err_pct": 0.701560567061325, "l2": 0.0019362941230035, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [61/68] etapa 2: original/n1000/ruido1/seed2
+[Adam] it      0  loss 3.219e-01  datos 3.20e-01  pde 1.72e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.992e-03  datos 6.07e-03  pde 3.93e-03  lambda1 0.5432  nu 0.00365  (20s)
+[Adam] it   1999  loss 1.141e-02  datos 1.47e-03  pde 9.94e-03  lambda1 0.8041  nu 0.00467  (38s)
+[L-BFGS] it      0  loss 4.295e-03  datos 1.46e-03  pde 2.84e-03  lambda1 0.8041  nu 0.00467  (38s)
+[L-BFGS] it   1000  loss 9.711e-05  datos 4.96e-05  pde 4.75e-05  lambda1 0.9908  nu 0.00336  (80s)
+[L-BFGS] it   2000  loss 4.987e-05  datos 3.87e-05  pde 1.12e-05  lambda1 0.9966  nu 0.00322  (121s)
+[L-BFGS] it   3000  loss 4.168e-05  datos 3.59e-05  pde 5.79e-06  lambda1 0.9978  nu 0.00317  (161s)
+[L-BFGS] it   4000  loss 3.904e-05  datos 3.55e-05  pde 3.53e-06  lambda1 0.9986  nu 0.00315  (204s)
+[L-BFGS] it   5000  loss 3.753e-05  datos 3.55e-05  pde 2.07e-06  lambda1 0.9980  nu 0.00316  (245s)
+[L-BFGS final] it   5046  loss 3.749e-05  datos 3.55e-05  pde 2.04e-06  lambda1 0.9980  nu 0.00316  (247s)
+Training time: 247.4s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99802 (real 1)        -> error 0.20 %
+nu      = 0.003159 (real 0.003183) -> error 0.75 %
+Error L2 relativo de la solución reconstruida: 1.81e-03
+{"lambda1_err_pct": 0.19820928573608398, "nu_err_pct": 0.7452946716954811, "l2": 0.0018112136748641196, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [62/68] etapa 2: original/n1000/ruido1/seed3
+[Adam] it      0  loss 4.586e-01  datos 3.24e-01  pde 1.35e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.186e-03  datos 5.66e-03  pde 1.53e-03  lambda1 0.5984  nu 0.00509  (24s)
+[Adam] it   1999  loss 2.494e-03  datos 1.70e-03  pde 7.93e-04  lambda1 0.8309  nu 0.00617  (43s)
+[L-BFGS] it      0  loss 2.490e-03  datos 1.70e-03  pde 7.91e-04  lambda1 0.8309  nu 0.00617  (43s)
+[L-BFGS] it   1000  loss 1.038e-04  datos 5.22e-05  pde 5.15e-05  lambda1 0.9954  nu 0.00344  (84s)
+[L-BFGS] it   2000  loss 5.243e-05  datos 3.92e-05  pde 1.32e-05  lambda1 0.9996  nu 0.00323  (124s)
+[L-BFGS] it   3000  loss 4.357e-05  datos 3.71e-05  pde 6.52e-06  lambda1 0.9996  nu 0.00321  (165s)
+[L-BFGS] it   4000  loss 4.059e-05  datos 3.65e-05  pde 4.04e-06  lambda1 0.9994  nu 0.00317  (206s)
+[L-BFGS final] it   4097  loss 4.043e-05  datos 3.65e-05  pde 3.92e-06  lambda1 0.9993  nu 0.00317  (211s)
+Training time: 210.6s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99935 (real 1)        -> error 0.07 %
+nu      = 0.003173 (real 0.003183) -> error 0.32 %
+Error L2 relativo de la solución reconstruida: 1.61e-03
+{"lambda1_err_pct": 0.06510019302368164, "nu_err_pct": 0.32450822996547163, "l2": 0.0016051453637740169, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [63/68] etapa 2: original/n1000/ruido1/seed4
+[Adam] it      0  loss 4.399e-01  datos 3.25e-01  pde 1.15e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 7.650e-03  datos 5.36e-03  pde 2.28e-03  lambda1 0.6241  nu 0.00419  (21s)
+[Adam] it   1999  loss 1.833e-03  datos 1.23e-03  pde 6.04e-04  lambda1 0.8727  nu 0.00496  (39s)
+[L-BFGS] it      0  loss 1.854e-03  datos 1.23e-03  pde 6.27e-04  lambda1 0.8727  nu 0.00496  (39s)
+[L-BFGS] it   1000  loss 8.363e-05  datos 4.35e-05  pde 4.01e-05  lambda1 0.9923  nu 0.00315  (79s)
+[L-BFGS] it   2000  loss 5.014e-05  datos 3.64e-05  pde 1.37e-05  lambda1 0.9984  nu 0.00323  (119s)
+[L-BFGS] it   3000  loss 4.189e-05  datos 3.55e-05  pde 6.43e-06  lambda1 0.9991  nu 0.00318  (158s)
+[L-BFGS] it   4000  loss 3.868e-05  datos 3.53e-05  pde 3.40e-06  lambda1 0.9995  nu 0.00319  (200s)
+[L-BFGS final] it   4549  loss 3.773e-05  datos 3.52e-05  pde 2.52e-06  lambda1 0.9999  nu 0.00317  (223s)
+Training time: 222.8s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99993 (real 1)        -> error 0.01 %
+nu      = 0.003173 (real 0.003183) -> error 0.31 %
+Error L2 relativo de la solución reconstruida: 1.48e-03
+{"lambda1_err_pct": 0.007450580596923828, "nu_err_pct": 0.30848927699749623, "l2": 0.0014796400446703286, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [64/68] etapa 2: original/n1000/ruido1/seed5
+[Adam] it      0  loss 3.461e-01  datos 3.45e-01  pde 1.55e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.875e-03  datos 7.29e-03  pde 1.59e-03  lambda1 0.5048  nu 0.00351  (22s)
+[Adam] it   1999  loss 3.081e-03  datos 2.16e-03  pde 9.22e-04  lambda1 0.7550  nu 0.00500  (42s)
+[L-BFGS] it      0  loss 3.078e-03  datos 2.16e-03  pde 9.22e-04  lambda1 0.7550  nu 0.00500  (42s)
+[L-BFGS] it   1000  loss 9.740e-05  datos 4.74e-05  pde 5.00e-05  lambda1 0.9974  nu 0.00361  (84s)
+[L-BFGS] it   2000  loss 5.192e-05  datos 3.86e-05  pde 1.33e-05  lambda1 0.9992  nu 0.00327  (126s)
+[L-BFGS final] it   2533  loss 4.681e-05  datos 3.78e-05  pde 8.98e-06  lambda1 0.9996  nu 0.00327  (149s)
+Training time: 148.5s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99957 (real 1)        -> error 0.04 %
+nu      = 0.003267 (real 0.003183) -> error 2.63 %
+Error L2 relativo de la solución reconstruida: 2.55e-03
+{"lambda1_err_pct": 0.04253983497619629, "nu_err_pct": 2.6250198868625794, "l2": 0.002545067638991842, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [65/68] etapa 2: original/n1000/ruido1/seed6
+[Adam] it      0  loss 4.239e-01  datos 3.54e-01  pde 7.01e-02  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 9.480e-03  datos 7.31e-03  pde 2.17e-03  lambda1 0.5730  nu 0.00492  (21s)
+[Adam] it   1999  loss 4.267e-03  datos 2.95e-03  pde 1.32e-03  lambda1 0.7555  nu 0.00518  (41s)
+[L-BFGS] it      0  loss 4.263e-03  datos 2.95e-03  pde 1.31e-03  lambda1 0.7555  nu 0.00518  (41s)
+[L-BFGS] it   1000  loss 1.099e-04  datos 5.71e-05  pde 5.28e-05  lambda1 0.9957  nu 0.00329  (80s)
+[L-BFGS] it   2000  loss 6.086e-05  datos 4.41e-05  pde 1.67e-05  lambda1 0.9992  nu 0.00326  (119s)
+[L-BFGS] it   3000  loss 5.102e-05  datos 4.16e-05  pde 9.45e-06  lambda1 1.0008  nu 0.00321  (160s)
+[L-BFGS] it   4000  loss 4.646e-05  datos 4.12e-05  pde 5.27e-06  lambda1 1.0004  nu 0.00320  (201s)
+[L-BFGS final] it   4173  loss 4.602e-05  datos 4.12e-05  pde 4.84e-06  lambda1 1.0003  nu 0.00319  (209s)
+Training time: 208.8s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 1.00026 (real 1)        -> error 0.03 %
+nu      = 0.003193 (real 0.003183) -> error 0.31 %
+Error L2 relativo de la solución reconstruida: 1.91e-03
+{"lambda1_err_pct": 0.025761127471923828, "nu_err_pct": 0.30714322371010616, "l2": 0.0019069883051207844, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [66/68] etapa 2: original/n1000/ruido1/seed7
+[Adam] it      0  loss 3.585e-01  datos 3.57e-01  pde 1.43e-03  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.345e-03  datos 6.80e-03  pde 1.54e-03  lambda1 0.5335  nu 0.00314  (21s)
+[Adam] it   1999  loss 2.518e-03  datos 1.61e-03  pde 9.12e-04  lambda1 0.7890  nu 0.00384  (39s)
+[L-BFGS] it      0  loss 2.515e-03  datos 1.60e-03  pde 9.12e-04  lambda1 0.7890  nu 0.00384  (39s)
+[L-BFGS] it   1000  loss 1.034e-04  datos 5.48e-05  pde 4.87e-05  lambda1 0.9913  nu 0.00335  (82s)
+[L-BFGS] it   2000  loss 5.268e-05  datos 3.97e-05  pde 1.30e-05  lambda1 0.9989  nu 0.00326  (123s)
+[L-BFGS] it   3000  loss 4.350e-05  datos 3.82e-05  pde 5.34e-06  lambda1 0.9994  nu 0.00322  (164s)
+[L-BFGS] it   4000  loss 4.067e-05  datos 3.75e-05  pde 3.17e-06  lambda1 0.9996  nu 0.00319  (203s)
+[L-BFGS final] it   4329  loss 4.020e-05  datos 3.74e-05  pde 2.80e-06  lambda1 1.0000  nu 0.00319  (217s)
+Training time: 216.5s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99996 (real 1)        -> error 0.00 %
+nu      = 0.003190 (real 0.003183) -> error 0.22 %
+Error L2 relativo de la solución reconstruida: 1.34e-03
+{"lambda1_err_pct": 0.00407099723815918, "nu_err_pct": 0.21855621942008333, "l2": 0.0013417815298618135, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [67/68] etapa 2: original/n1000/ruido1/seed8
+[Adam] it      0  loss 9.661e-01  datos 3.94e-01  pde 5.72e-01  lambda1 -0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.897e-03  datos 7.24e-03  pde 1.66e-03  lambda1 0.5601  nu 0.00448  (22s)
+[Adam] it   1999  loss 2.550e-03  datos 1.68e-03  pde 8.68e-04  lambda1 0.8129  nu 0.00503  (41s)
+[L-BFGS] it      0  loss 2.546e-03  datos 1.65e-03  pde 8.92e-04  lambda1 0.8129  nu 0.00503  (41s)
+[L-BFGS] it   1000  loss 1.272e-04  datos 6.33e-05  pde 6.40e-05  lambda1 0.9932  nu 0.00336  (81s)
+[L-BFGS] it   2000  loss 6.871e-05  datos 4.74e-05  pde 2.13e-05  lambda1 0.9979  nu 0.00324  (123s)
+[L-BFGS] it   3000  loss 5.127e-05  datos 4.03e-05  pde 1.09e-05  lambda1 0.9983  nu 0.00322  (165s)
+[L-BFGS] it   4000  loss 4.479e-05  datos 3.88e-05  pde 5.98e-06  lambda1 0.9993  nu 0.00320  (208s)
+[L-BFGS final] it   4189  loss 4.418e-05  datos 3.87e-05  pde 5.51e-06  lambda1 0.9989  nu 0.00319  (216s)
+Training time: 216.2s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99894 (real 1)        -> error 0.11 %
+nu      = 0.003193 (real 0.003183) -> error 0.33 %
+Error L2 relativo de la solución reconstruida: 2.27e-03
+{"lambda1_err_pct": 0.10592341423034668, "nu_err_pct": 0.32613190037899387, "l2": 0.0022732062632584943, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+===== [68/68] etapa 2: original/n1000/ruido1/seed9
+[Adam] it      0  loss 5.840e-01  datos 4.16e-01  pde 1.68e-01  lambda1 0.0010  nu 0.00248  (2s)
+[Adam] it   1000  loss 8.226e-03  datos 6.73e-03  pde 1.50e-03  lambda1 0.5373  nu 0.00449  (20s)
+[Adam] it   1999  loss 2.293e-03  datos 1.58e-03  pde 7.08e-04  lambda1 0.8119  nu 0.00555  (38s)
+[L-BFGS] it      0  loss 2.287e-03  datos 1.57e-03  pde 7.19e-04  lambda1 0.8119  nu 0.00555  (38s)
+[L-BFGS] it   1000  loss 9.321e-05  datos 4.42e-05  pde 4.90e-05  lambda1 0.9928  nu 0.00335  (78s)
+[L-BFGS] it   2000  loss 5.220e-05  datos 3.74e-05  pde 1.48e-05  lambda1 0.9961  nu 0.00324  (119s)
+[L-BFGS] it   3000  loss 4.357e-05  datos 3.70e-05  pde 6.60e-06  lambda1 0.9976  nu 0.00323  (160s)
+[L-BFGS] it   4000  loss 4.068e-05  datos 3.66e-05  pde 4.07e-06  lambda1 0.9982  nu 0.00321  (201s)
+[L-BFGS final] it   4598  loss 3.946e-05  datos 3.65e-05  pde 2.99e-06  lambda1 0.9984  nu 0.00320  (224s)
+Training time: 224.1s
+
+Ruido 1 %, 1000 medidas
+lambda1 = 0.99839 (real 1)        -> error 0.16 %
+nu      = 0.003199 (real 0.003183) -> error 0.49 %
+Error L2 relativo de la solución reconstruida: 1.46e-03
+{"lambda1_err_pct": 0.16050934791564941, "nu_err_pct": 0.48570700446545567, "l2": 0.0014630523110426372, "meta": {"device": "NVIDIA GeForce RTX 3060 Ti", "torch": "2.11.0+cu128"}}
+
+Estudio de robustez de la fase 3 (generado por comparacion/robustez_fase3.py)
+Entorno: {'device': 'NVIDIA GeForce RTX 3060 Ti', 'torch': '2.11.0+cu128', 'adam_iters': 2000, 'lbfgs_iters': 8000, 'n_f': 10000, 'un proceso por ejecución': True}
+
+Error en ν (%) y en λ1 (%) por condición. RIC = rango intercuartílico (percentiles 25–75).
+
+[etapa 1] original ruido 0 %, N = 2000
+    ν : n = 10  mediana  0.513  RIC  0.190 –  0.618  rango  0.008 –  2.576
+    λ1: n = 10  mediana  0.034  RIC  0.022 –  0.053  rango  0.005 –  0.078
+    ν por semilla: s0 2.58, s1 0.0078, s2 0.491, s3 0.535, s4 0.0937, s5 0.0604, s6 0.479, s7 0.721, s8 0.637, s9 0.561
+[etapa 1] original ruido 1 %, N = 2000
+    ν : n = 10  mediana  0.527  RIC  0.158 –  1.273  rango  0.086 –  2.826
+    λ1: n = 10  mediana  0.082  RIC  0.052 –  0.121  rango  0.005 –  0.217
+    ν por semilla: s0 2.83, s1 0.897, s2 0.0863, s3 0.211, s4 0.141, s5 1.93, s6 0.128, s7 0.836, s8 0.218, s9 1.4
+[etapa 1] original ruido 5 %, N = 2000
+    ν : n = 10  mediana  1.153  RIC  0.692 –  4.355  rango  0.081 –  6.575
+    λ1: n = 10  mediana  0.188  RIC  0.088 –  0.519  rango  0.056 –  0.733
+    ν por semilla: s0 1.15, s1 5.27, s2 1.67, s3 0.0808, s4 0.705, s5 6.58, s6 1.15, s7 0.688, s8 0.554, s9 5.25
+[etapa 3] rad      ruido 1 %, N = 2000
+    ν : n = 10  mediana  0.985  RIC  0.206 –  1.375  rango  0.052 –  3.387
+    λ1: n = 10  mediana  0.079  RIC  0.035 –  0.122  rango  0.006 –  0.249
+    ν por semilla: s0 2.51, s1 1.38, s2 0.891, s3 0.052, s4 0.132, s5 3.39, s6 0.428, s7 1.08, s8 0.123, s9 1.35
+[etapa 2] original ruido 1 %, N = 250
+    ν : n = 10  mediana  2.683  RIC  0.780 –  6.526  rango  0.302 – 26.054
+    λ1: n = 10  mediana  0.181  RIC  0.122 –  0.234  rango  0.012 –  0.308
+    ν por semilla: s0 0.362, s1 5.99, s2 0.302, s3 0.742, s4 0.894, s5 26.1, s6 1.73, s7 13.1, s8 3.64, s9 6.71
+[etapa 2] original ruido 1 %, N = 500
+    ν : n = 10  mediana  1.269  RIC  0.588 –  1.759  rango  0.103 –  4.101
+    λ1: n = 10  mediana  0.106  RIC  0.039 –  0.171  rango  0.006 –  0.457
+    ν por semilla: s0 0.732, s1 1.78, s2 0.914, s3 0.54, s4 0.103, s5 4.1, s6 0.528, s7 3.7, s8 1.62, s9 1.68
+[etapa 2] original ruido 1 %, N = 1000
+    ν : n = 10  mediana  0.406  RIC  0.312 –  0.662  rango  0.219 –  2.625
+    λ1: n = 10  mediana  0.057  RIC  0.030 –  0.096  rango  0.004 –  0.198
+    ν por semilla: s0 0.545, s1 0.702, s2 0.745, s3 0.325, s4 0.308, s5 2.63, s6 0.307, s7 0.219, s8 0.326, s9 0.486
+
+RAD frente a original (ruido 1 %, N = 2000), emparejado por semilla (10 semillas):
+    RAD da menos error en ν en 5 de 10 semillas
+    mediana de (RAD − original): +0.117 puntos porcentuales
+    prueba de Wilcoxon de rangos con signo (bilateral): p = 0.322
+

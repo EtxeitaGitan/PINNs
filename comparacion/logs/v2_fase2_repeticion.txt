@@ -1,0 +1,15 @@
+
+===== Semilla 0 (1/1) =====
+.venv\Lib\site-packages\torch\autograd\graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\cuda\CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[Adam] it      0  loss 3.929e-01  pde 1.16e-01  ic/bc 2.76e-01  (2s)
+[Adam] it   1000  loss 2.772e-02  pde 9.69e-03  ic/bc 1.80e-02  (21s)
+[Adam] it   1999  loss 7.420e-03  pde 3.55e-03  ic/bc 3.87e-03  (41s)
+[L-BFGS] it      0  loss 8.212e-03  pde 4.31e-03  ic/bc 3.90e-03  (41s)
+[L-BFGS] it   1000  loss 8.986e-05  pde 8.04e-05  ic/bc 9.42e-06  (75s)
+[L-BFGS] it   2000  loss 1.264e-05  pde 1.14e-05  ic/bc 1.26e-06  (111s)
+[L-BFGS] it   3000  loss 4.541e-06  pde 4.26e-06  ic/bc 2.84e-07  (146s)
+[L-BFGS] it   4000  loss 2.178e-06  pde 2.07e-06  ic/bc 1.03e-07  (182s)
+[L-BFGS final] it   4858  loss 1.437e-06  pde 1.34e-06  ic/bc 9.67e-08  (211s)
+Training time: 211.4s
+Error L2 relativo frente a la solución exacta: 4.28e-04

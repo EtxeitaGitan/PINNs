@@ -1,0 +1,30 @@
+
+===== Semilla 0 (1/1) =====
+[Adam] it      0  loss 1.434e+00  bc 1.03e-01  mom 2.55e-01  cont 5.77e-02  p0 8.68e-02  (3s)
+[Adam] it    500  loss 1.355e-01  bc 1.28e-02  mom 5.57e-03  cont 1.51e-03  p0 3.23e-07  (22s)
+[Adam] it   1000  loss 8.772e-02  bc 7.67e-03  mom 8.50e-03  cont 2.48e-03  p0 3.13e-07  (42s)
+[Adam] it   1500  loss 8.004e-02  bc 6.99e-03  mom 7.66e-03  cont 2.48e-03  p0 6.60e-07  (61s)
+[Adam] it   2000  loss 7.492e-02  bc 6.28e-03  mom 1.00e-02  cont 2.03e-03  p0 4.18e-05  (80s)
+[Adam] it   2500  loss 6.918e-02  bc 5.70e-03  mom 9.85e-03  cont 2.26e-03  p0 1.09e-05  (101s)
+[Adam] it   2999  loss 6.149e-02  bc 5.04e-03  mom 8.70e-03  cont 2.36e-03  p0 2.27e-07  (120s)
+[L-BFGS] it      0  loss 6.148e-02  bc 5.05e-03  mom 8.66e-03  cont 2.35e-03  p0 4.36e-08  (120s)
+[L-BFGS] it    500  loss 1.535e-02  bc 1.23e-03  mom 2.24e-03  cont 7.96e-04  p0 4.53e-06  (149s)
+[L-BFGS] it   1000  loss 6.562e-03  bc 4.14e-04  mom 1.75e-03  cont 6.74e-04  p0 4.60e-06  (181s)
+[L-BFGS] it   1500  loss 1.855e-03  bc 8.96e-05  mom 6.90e-04  cont 2.69e-04  p0 1.68e-08  (211s)
+[L-BFGS] it   2000  loss 8.088e-04  bc 3.71e-05  mom 3.25e-04  cont 1.12e-04  p0 5.01e-08  (241s)
+[L-BFGS] it   2500  loss 4.394e-04  bc 1.70e-05  mom 2.18e-04  cont 5.16e-05  p0 4.78e-09  (270s)
+[L-BFGS] it   3000  loss 2.732e-04  bc 8.83e-06  mom 1.44e-04  cont 4.09e-05  p0 2.36e-08  (300s)
+[L-BFGS] it   3500  loss 1.999e-04  bc 6.02e-06  mom 1.10e-04  cont 3.00e-05  p0 5.54e-09  (327s)
+[L-BFGS] it   4000  loss 1.529e-04  bc 3.79e-06  mom 9.10e-05  cont 2.39e-05  p0 9.52e-09  (354s)
+[L-BFGS] it   4500  loss 1.146e-04  bc 2.34e-06  mom 7.16e-05  cont 1.95e-05  p0 5.68e-14  (381s)
+[L-BFGS] it   5000  loss 9.043e-05  bc 1.77e-06  mom 5.53e-05  cont 1.74e-05  p0 1.85e-09  (407s)
+[L-BFGS] it   5500  loss 7.480e-05  bc 1.51e-06  mom 4.58e-05  cont 1.39e-05  p0 9.66e-10  (434s)
+[L-BFGS] it   6000  loss 6.301e-05  bc 1.38e-06  mom 3.83e-05  cont 1.09e-05  p0 2.18e-09  (461s)
+[L-BFGS final] it   6419  loss 5.426e-05  bc 1.29e-06  mom 3.25e-05  cont 8.86e-06  p0 1.42e-11  (484s)
+Training time: 484.1s
+{
+  "L2 rel. u": "3.36e-02",
+  "L2 rel. v": "6.21e-02",
+  "max|u-Ghia|": "0.009",
+  "max|v-Ghia|": "0.007"
+}
